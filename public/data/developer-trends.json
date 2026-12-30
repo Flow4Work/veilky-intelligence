@@ -4,8 +4,8 @@
   "sourceUrl": "https://trends.google.com/trends/explore",
   "geo": "Worldwide",
   "title": {
-    "en": "Newly Emerging AI Hiring Agent Searches",
-    "ko": "새로 떠오르는 AI 채용 에이전트 검색어"
+    "en": "AI Interview Prep Search Interest",
+    "ko": "AI 면접 준비 검색 관심도"
   },
   "window": {
     "last": [
@@ -17,69 +17,45 @@
       "2026-11-29"
     ]
   },
-  "metric": "Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day average",
-  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 최근 60일 최고치=100), 30일 평균",
-  "tested": 326,
-  "note": "Google Trends daily search interest, worldwide, English queries, one 5-keyword joint run (Sep 29 - Dec 29, 2026 series; each query indexed to its 60-day peak = 100). Average of the last 30 complete days (Nov 30 - Dec 29, 2026) vs the previous 30 days (Oct 31 - Nov 29, 2026). 326 queries were checked around what Veilky runs - a Windows AI interview copilot and interview-practice app - plus rising related-query sweeps. Candidate-side interview head terms were flat or down over the Christmas window (ai interview -19%, ai mock interview -50%, interview copilot -37%, cluely -21%, ai interviewer -35%) and low-volume queries whose prior 30 days are zero-filled (interviews start Dec 15) were dropped. One cluster jumped on Dec 16 and held for two weeks: the employer-side AI hiring agent wave (Saramin Talent Pool Agent Dec 15, Recruitable Wiz AI 4.0 Dec 15, Coactivy Dec 16, Workable 360 Agent Dec 21, VARIETAS AI Native ATS and PeopleX AI interviewer Dec 23). AI hiring tool (+2090.3%), AI hiring agents (+959.1%), AI hiring agent (+711.8%), AI hiring tools (+708.9%) and AI hiring software (+172.2%) all rose 3-20x and stayed at their three-month high through Dec 29 - the buying side of the table Veilky interviews against.",
+  "metric": "Google Trends search interest index (three queries compared, peak of the Sep 29 - Dec 29, 2026 series = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(3개 키워드 비교, 2026년 9월 29일~12월 29일 시리즈 최고치=100), 30일 평균",
+  "tested": 3,
+  "note": "Google Trends daily search interest, worldwide, English queries, one 3-keyword joint run (Sep 29 - Dec 29, 2026 series). Average of the last 30 complete days (Nov 30 - Dec 29, 2026) vs the previous 30 days (Oct 31 - Nov 29, 2026). Candidate-side interview queries moved down over the last 30 days: ai interview assistant -28.5%, interview copilot -9.1%, ai mock interview -61.2%. Before Dec 16 these low-volume queries show several zero days where Google Trends had too few searches to report, so the averages include zero days.",
   "fields": [
     {
       "id": "field-1",
-      "query": "ai hiring tool",
-      "en": "AI hiring tool",
-      "ko": "AI 채용 도구",
-      "shortEn": "AI hiring tool",
-      "shortKo": "AI 채용 도구",
-      "prev": 1.03,
-      "last": 22.63,
-      "growth": 2090.3,
+      "query": "ai interview assistant",
+      "en": "AI interview assistant",
+      "ko": "AI 면접 어시스턴트",
+      "shortEn": "AI interview assistant",
+      "shortKo": "AI 면접 어시스턴트",
+      "prev": 35.07,
+      "last": 25.07,
+      "growth": -28.5,
       "breakout": false
     },
     {
       "id": "field-2",
-      "query": "ai hiring agents",
-      "en": "AI hiring agents",
-      "ko": "AI hiring agents",
-      "shortEn": "AI hiring agents",
-      "shortKo": "AI 채용 에이전트(복수)",
-      "prev": 2.2,
-      "last": 23.3,
-      "growth": 959.1,
+      "query": "interview copilot",
+      "en": "Interview copilot",
+      "ko": "면접 코파일럿",
+      "shortEn": "interview copilot",
+      "shortKo": "면접 코파일럿",
+      "prev": 17.53,
+      "last": 15.93,
+      "growth": -9.1,
       "breakout": false
     },
     {
       "id": "field-3",
-      "query": "ai hiring agent",
-      "en": "AI hiring agent",
-      "ko": "AI hiring agent",
-      "shortEn": "AI hiring agent",
-      "shortKo": "AI 채용 에이전트",
-      "prev": 2.83,
-      "last": 23,
-      "growth": 711.8,
-      "breakout": false
-    },
-    {
-      "id": "field-4",
-      "query": "ai hiring tools",
-      "en": "AI hiring tools",
-      "ko": "AI 채용 툴",
-      "shortEn": "AI hiring tools",
-      "shortKo": "AI 채용 툴",
-      "prev": 3,
-      "last": 24.27,
-      "growth": 708.9,
-      "breakout": false
-    },
-    {
-      "id": "field-5",
-      "query": "ai hiring software",
-      "en": "AI hiring software",
-      "ko": "AI 채용 소프트웨어",
-      "shortEn": "AI hiring software",
-      "shortKo": "AI 채용 소프트웨어",
-      "prev": 10.3,
-      "last": 28.03,
-      "growth": 172.2,
+      "query": "ai mock interview",
+      "en": "AI mock interview",
+      "ko": "AI 모의 면접",
+      "shortEn": "AI mock interview",
+      "shortKo": "AI 모의 면접",
+      "prev": 34.57,
+      "last": 13.4,
+      "growth": -61.2,
       "breakout": false
     }
   ]

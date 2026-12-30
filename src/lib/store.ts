@@ -140,7 +140,7 @@ export function getWorkspace(actor:Actor):Workspace {
   void hash;
   return { ...entry, fields };
  });
- return { actor,name:setting?.value||'Veilky Intelligence',records };
+ return { actor,name:setting?.value||'Veilky Product Plan',records };
 }
 export function latestAgentRuns() {
  const latest = db().prepare(`SELECT * FROM entries WHERE kind='agentRun' AND deleted=0

@@ -14,45 +14,32 @@
   },
   "rows": [
     {
-      "query": "ai hiring tool",
-      "en": "AI hiring tool",
-      "ko": "AI 채용 도구",
-      "prior": 1.03,
-      "recent": 22.63,
-      "change": 21.6
+      "query": "ai interview assistant",
+      "en": "AI interview assistant",
+      "ko": "AI 면접 어시스턴트",
+      "prior": 35.07,
+      "recent": 25.07,
+      "change": -10,
+      "growth": -28.5
     },
     {
-      "query": "ai hiring agents",
-      "en": "AI hiring agents",
-      "ko": "AI 채용 에이전트(복수)",
-      "prior": 2.2,
-      "recent": 23.3,
-      "change": 21.1
+      "query": "interview copilot",
+      "en": "Interview copilot",
+      "ko": "면접 코파일럿",
+      "prior": 17.53,
+      "recent": 15.93,
+      "change": -1.6,
+      "growth": -9.1
     },
     {
-      "query": "ai hiring agent",
-      "en": "AI hiring agent",
-      "ko": "AI 채용 에이전트",
-      "prior": 2.83,
-      "recent": 23,
-      "change": 20.2
-    },
-    {
-      "query": "ai hiring tools",
-      "en": "AI hiring tools",
-      "ko": "AI 채용 툴",
-      "prior": 3,
-      "recent": 24.27,
-      "change": 21.3
-    },
-    {
-      "query": "ai hiring software",
-      "en": "AI hiring software",
-      "ko": "AI 채용 소프트웨어",
-      "prior": 10.3,
-      "recent": 28.03,
-      "change": 17.7
+      "query": "ai mock interview",
+      "en": "AI mock interview",
+      "ko": "AI 모의 면접",
+      "prior": 34.57,
+      "recent": 13.4,
+      "change": -21.17,
+      "growth": -61.2
     }
   ],
-  "note": "Same five queries as the top-left demand card: Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day averages."
+  "note": "Same three queries as the top-left demand card: Google Trends search interest index (three queries compared, Sep 29 - Dec 29, 2026 series peak = 100), 30-day averages."
 }

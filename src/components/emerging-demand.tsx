@@ -12,7 +12,7 @@ const { fields, source, sourceUrl, window: period, title } = trends;
 const maxValue = Math.max(1, ...fields.flatMap(({ prev, last }) => [prev, last]));
 
 function formatGrowth(growth: number) {
- return `${growth >= 0 ? '+' : ''}${growth.toFixed(Math.abs(growth) >= 10 ? 0 : 1)}%`;
+ return `${growth >= 0 ? '+' : ''}${growth.toFixed(Math.abs(growth) >= 100 ? 0 : 1)}%`;
 }
 
 export function EmergingDemand() {

@@ -251,23 +251,24 @@ export const initial:Task[]=[
     ]
   },
   {
-    "id": "demo-video",
+    "id": "feature-priority",
     "phase": 1,
     "start": 20,
     "end": 30,
-    "kind": "video",
-    "en": "Record a two minute product demo",
-    "ko": "2분 데모 영상 제작",
+    "kind": "planning",
+    "en": "Rank next features by user impact and effort",
+    "ko": "다음 기능을 사용자 임팩트·노력 순으로 정하기",
     "channels": [
-      "youtube"
+      "product",
+      "docs"
     ],
     "steps": [
-      "Show one mock interview from setup to a saved answer.",
-      "Keep it on the Windows app and the always-on-top view."
+      "List the next feature requests from support tickets, reviews and interview notes.",
+      "Score each by user impact and build effort with engineering, then rank the top five."
     ],
     "stepsKo": [
-      "준비부터 답변 저장까지 모의 면접 한 번을 시연",
-      "윈도우 앱과 항상 위에 뜨는 화면 중심으로 구성"
+      "지원 문의·리뷰·사용자 인터뷰 메모에서 다음 기능 후보를 모두 뽑기",
+      "엔지니어링과 함께 사용자 임팩트·개발 노력 점수를 매겨 상위 5개 순위 정하기"
     ],
     "status": "planned",
     "done": false,
@@ -276,28 +277,29 @@ export const initial:Task[]=[
     ]
   },
   {
-    "id": "seo-titles",
+    "id": "release-milestones",
     "phase": 1,
     "start": 15,
     "end": 26,
-    "kind": "growth",
-    "en": "Rewrite page titles for search",
-    "ko": "검색용 페이지 제목 다듬기",
+    "kind": "planning",
+    "en": "Set release milestones for AI features",
+    "ko": "AI 기능 릴리스 마일스톤 정하기",
     "channels": [
-      "searchconsole"
+      "docs",
+      "github"
     ],
     "steps": [
-      "Rewrite titles and descriptions on seven resource pages.",
-      "Lead each title with the query it should answer."
+      "List every AI feature planned for the next two releases.",
+      "Set a target date, owner and done criterion for each milestone."
     ],
     "stepsKo": [
-      "리소스 페이지 7개 제목·설명을 검색 의도에 맞게 수정",
-      "각 페이지가 답해야 할 검색어를 제목 앞에 배치"
+      "다음 두 릴리스에 들어갈 AI 기능을 모두 나열",
+      "각 마일스톤에 목표일·담당자·완료 기준 정하기"
     ],
     "status": "planned",
     "done": false,
     "dependsOn": [
-      "keyword-clusters"
+      "roadmap-board"
     ]
   },
   {
@@ -327,31 +329,30 @@ export const initial:Task[]=[
     ]
   },
   {
-    "id": "community-seed",
+    "id": "user-interviews",
     "phase": 1,
     "start": 24,
     "end": 45,
-    "kind": "seeding",
-    "en": "Share prep notes in communities",
-    "ko": "커뮤니티에 준비 노트 공유",
+    "kind": "research",
+    "en": "Interview ten users about live interview problems",
+    "ko": "실제 면접 문제 사용자 10명 인터뷰",
     "channels": [
-      "reddit",
-      "x"
+      "product",
+      "docs"
     ],
     "steps": [
-      "Post one honest practice thread a week on Reddit.",
-      "Answer questions first, mention Veilky only when it fits."
+      "Interview ten people who used an interview copilot or practiced for interviews about what went wrong in live interviews.",
+      "Record the problems in their own words and mark which ones repeat across interviews."
     ],
     "stepsKo": [
-      "레딧에 솔직한 면접 준비 글을 매주 1건 게시",
-      "질문에 먼저 답하고 필요할 때만 Veilky 언급"
+      "인터뷰 코파일럿을 쓰거나 면접을 연습한 사람 10명을 인터뷰해 실전 면접에서 무엇이 막혔는지 묻기",
+      "그들이 쓴 표현 그대로 문제를 기록하고 여러 인터뷰에서 반복되는 문제를 표시"
     ],
     "status": "planned",
     "done": false,
     "dependsOn": [
-      "keyword-clusters"
-    ],
-    "repeatEvery": 7
+      "product-preview"
+    ]
   },
   {
     "id": "weekly-growth-review",
@@ -541,7 +542,7 @@ export const initial:Task[]=[
   }
 ];
 
-const roadmapVersion = "20261230-veilky-v1";
+const roadmapVersion = "20261230-veilky-v2";
 
 /** Reads the saved plan only when it belongs to this roadmap revision; otherwise restores the generated defaults. */
 export function readStoredStrategyTasks(): Task[] {
@@ -688,33 +689,33 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "gateKo": "",
     "url": "/market-research/search"
   },
-  "demo-video": {
+  "feature-priority": {
     "priority": "P1",
     "evidence": "",
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Veilky is a Windows desktop workspace with live transcription, screenshots and saved answers, which is easier to show than describe. One short screen recording gives every channel a single link to share.",
-    "briefKo": "Veilky는 실시간 전사·스크린샷·답변 저장을 갖춘 윈도우 데스크톱 작업 공간이라 설명보다 시연이 빠릅니다. 2분 내외 화면 녹화 하나로 모든 채널이 같은 링크를 공유하게 합니다.",
-    "kpi": "One published video under two minutes with a tracked signup link",
-    "kpiKo": "2분 이내 영상 1건 게시 및 추적 가능한 가입 링크 연결",
-    "gate": "",
-    "gateKo": "",
+    "brief": "Engineering time is the limit for a small AI team, so the roadmap needs an explicit ranking of what comes next. Turn support tickets, reviews and the user interviews into one list scored by user impact and build effort, and agree the top five with engineering.",
+    "briefKo": "작은 AI 팀은 개발 시간이 한정돼 있어 다음에 무엇을 만들지 명시적인 우선순위가 필요합니다. 지원 문의·리뷰·사용자 인터뷰를 하나의 목록으로 모아 사용자 임팩트와 개발 노력으로 점수를 매기고, 상위 5개를 엔지니어링과 함께 확정합니다.",
+    "kpi": "Top five next features scored for user impact and build effort, with one owner per item",
+    "kpiKo": "사용자 임팩트·개발 노력 점수가 붙은 다음 기능 상위 5개와 담당자 지정",
+    "gate": "Ranking reviewed with engineering and the product lead",
+    "gateKo": "엔지니어링·제품 리드와 우선순위 검토 완료",
     "url": "/plan"
   },
-  "seo-titles": {
+  "release-milestones": {
     "priority": "P1",
     "evidence": "",
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Veilky already publishes seven resource pages, from AI interview copilot to typing simulation. Aligning titles and meta descriptions with the keyword clusters is a cheap way to earn search impressions.",
-    "briefKo": "Veilky는 AI interview copilot부터 typing simulation까지 리소스 페이지 7개를 이미 운영합니다. 제목과 메타 설명을 검색어 클러스터에 맞추는 것은 비용이 적게 드는 노출 확대 방법입니다.",
-    "kpi": "All seven resource titles updated and indexed",
-    "kpiKo": "리소스 페이지 7개 제목 수정 및 색인 확인",
-    "gate": "Search Console shows the updated titles",
-    "gateKo": "서치 콘솔에 새 제목 반영 확인",
-    "url": "/market-research/search"
+    "brief": "The role turns product priorities into milestones and release plans. For the next two releases, list every AI feature and give each milestone a target date, an owner and a clear done criterion so engineering and leadership share one schedule.",
+    "briefKo": "이 역할은 제품 우선순위를 마일스톤과 릴리스 계획으로 바꿉니다. 다음 두 릴리스에 들어갈 AI 기능을 모두 나열하고, 각 마일스톤에 목표일·담당자·명확한 완료 기준을 붙여 엔지니어링과 리더십이 같은 일정을 보게 합니다.",
+    "kpi": "Every AI feature in the next two releases has a dated milestone, an owner and a done criterion",
+    "kpiKo": "다음 두 릴리스의 모든 AI 기능에 날짜·담당자·완료 기준이 있는 마일스톤 지정",
+    "gate": "Milestones shared with engineering and leadership",
+    "gateKo": "엔지니어링·리더십에 마일스톤 공유 완료",
+    "url": "/plan"
   },
   "ai-referral-tracking": {
     "priority": "P1",
@@ -730,19 +731,19 @@ export const planDetails:Record<string,{priority:string;evidence:string;evidence
     "gateKo": "",
     "url": "/"
   },
-  "community-seed": {
-    "priority": "P2",
+  "user-interviews": {
+    "priority": "P1",
     "evidence": "",
     "evidenceKo": "",
     "hypothesis": "",
     "hypothesisKo": "",
-    "brief": "Search suggestions show people asking about AI interview copilots on Reddit. Weekly, non-promotional threads build the trust that a paid desktop tool needs before anyone installs it.",
-    "briefKo": "검색 자동완성에 AI interview copilot reddit 같은 질의가 보일 만큼 사람들이 레딧에서 묻고 있습니다. 홍보가 아닌 주간 준비 글은 유료 데스크톱 도구가 설치 전에 필요로 하는 신뢰를 쌓습니다.",
-    "kpi": "Four threads posted with replies answered within a day",
-    "kpiKo": "게시글 4건 및 24시간 내 답글 응대",
-    "gate": "No removed posts or community warnings",
-    "gateKo": "삭제·경고 없이 게시 유지",
-    "url": "/market-research/channels"
+    "brief": "Product decisions should start from the job seekers Veilky serves. Interview ten people who used an interview copilot or practiced for interviews, ask what broke down in live interviews, and log the repeated problems in their own words to feed the roadmap.",
+    "briefKo": "제품 결정은 Veilky가 돕는 구직자에서 출발해야 합니다. 인터뷰 코파일럿을 쓰거나 면접을 연습한 사람 10명을 인터뷰해 실전 면접에서 무엇이 막혔는지 묻고, 반복되는 문제를 그들의 표현대로 기록해 로드맵에 반영합니다.",
+    "kpi": "Ten interviews completed and a ranked list of repeated live-interview problems",
+    "kpiKo": "인터뷰 10건 완료와 실전 면접에서 반복된 문제 순위 목록",
+    "gate": "Findings shared with product and engineering",
+    "gateKo": "조사 결과를 제품·엔지니어링에 공유 완료",
+    "url": "/plan"
   },
   "weekly-growth-review": {
     "priority": "P0",
