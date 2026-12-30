@@ -1,0 +1,127 @@
+{
+  "period": "2026-10",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Veilky",
+      "domain": "veilky.com",
+      "visits": 0,
+      "mom": 0,
+      "search": 0,
+      "direct": 0,
+      "source": "https://vaneform.com/e/veilky-com",
+      "period": "2026-10",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Parakeet AI",
+      "domain": "parakeet-ai.com",
+      "visits": 958200,
+      "mom": -12.48,
+      "search": 34.5,
+      "direct": 50,
+      "source": "https://vaneform.com/e/parakeet-ai-com",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "Real-time AI interview assistant (desktop, macOS/Windows) that suggests answers from your resume and job description; site claims 1.5M+ users and 10 free sessions. Traffic is 3.8x the 250K baseline; Vaneform lists 1.09M visits for 2026-10."
+    },
+    {
+      "name": "Cluely",
+      "domain": "cluely.com",
+      "visits": 466710,
+      "mom": -5.58,
+      "search": 59.1,
+      "direct": 29,
+      "source": "https://vaneform.com/e/cluely-com",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "Undetectable AI notetaker and meeting/interview copilot; sells a tier that is hidden from screen-sharing software and claims 500,000+ users. 1.9x the baseline and the closest catch-up rival in the 1.5-3x band."
+    },
+    {
+      "name": "Big Interview",
+      "domain": "biginterview.com",
+      "visits": 389670,
+      "mom": -11.29,
+      "search": 18.1,
+      "direct": 55.6,
+      "source": "https://vaneform.com/e/biginterview-com",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "Job-interview training platform with an AI interviewer simulator, VideoAI feedback and resume review; sold to job seekers, career centers and workforce agencies. 1.6x the baseline."
+    },
+    {
+      "name": "Yoodli",
+      "domain": "yoodli.ai",
+      "visits": 322990,
+      "mom": -7.1,
+      "search": 24.9,
+      "direct": 57.5,
+      "source": "https://vaneform.com/e/yoodli-ai",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "AI speech and interview coach (interview prep, public speaking, pitch practice) for individuals, plus roleplay analytics for teams. 1.3x the baseline."
+    },
+    {
+      "name": "LockedIn AI",
+      "domain": "lockedinai.com",
+      "visits": 307710,
+      "mom": -8.91,
+      "search": 35.9,
+      "direct": 40,
+      "source": "https://vaneform.com/e/lockedinai-com",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "AI interview assistant and meeting copilot: live answers while the question is asked, coding-interview help, online-assessment help, AI mock interviews, Windows/macOS desktop and iOS/Android apps. Pricing loads client-side and was not captured. 1.2x the baseline."
+    },
+    {
+      "name": "Final Round AI",
+      "domain": "finalroundai.com",
+      "visits": 304920,
+      "mom": -23.34,
+      "search": 56.8,
+      "direct": 24.8,
+      "source": "https://vaneform.com/e/finalroundai-com",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "Interview CoPilot that hears live interview questions and privately suggests answers, with AI mock interviews, stealth mode and macOS/Windows apps; site claims 10M+ job seekers. 1.2x the baseline; search-heavy (56.8%) and down 23% MoM."
+    },
+    {
+      "name": "StrataScratch",
+      "domain": "stratascratch.com",
+      "visits": 184160,
+      "mom": -19.61,
+      "search": 20.7,
+      "direct": 56.2,
+      "source": "https://vaneform.com/e/stratascratch-com",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "Data-science and AI interview-prep platform (SQL/Python interview questions, AI credits). The only interview-prep rival found in the 0.70-0.90x band (0.74x the baseline)."
+    },
+    {
+      "name": "interviewing.io",
+      "domain": "interviewing.io",
+      "visits": 157320,
+      "mom": -12.76,
+      "search": 35.4,
+      "direct": 49.8,
+      "source": "https://vaneform.com/e/interviewing-io",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "Anonymous mock technical interviews with FAANG/ex-FAANG interviewers plus company interview guides for software engineers. 0.63x the baseline; closest smaller rival after the 0.70-0.90x band."
+    },
+    {
+      "name": "Interview Sidekick",
+      "domain": "interviewsidekick.com",
+      "visits": 87810,
+      "mom": -21.02,
+      "search": 67.3,
+      "direct": 20.1,
+      "source": "https://vaneform.com/e/interviewsidekick-com",
+      "period": "2026-10",
+      "group": "competitor",
+      "note": "Real-time AI interview assistant that feeds answers during coding, behavioral and technical interviews, plus AI mock interviews with a 22,000+ question bank; free tier plus 'Ultimate Sidekick' paid plan (prices rendered dynamically, not captured). Same product category as Veilky's live copilot; 0.35x the baseline."
+    }
+  ]
+}

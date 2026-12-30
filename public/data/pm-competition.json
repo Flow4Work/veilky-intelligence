@@ -1,0 +1,330 @@
+{
+  "checkedAt": "2026-12-30",
+  "collectedAt": "2026-12-30",
+  "ownId": "veilky",
+  "title": {
+    "benchmark": {
+      "en": "Product Benchmark",
+      "ko": "제품 벤치마크"
+    },
+    "demand": {
+      "en": "AI Hiring Agent Demand",
+      "ko": "AI 채용 에이전트 수요"
+    }
+  },
+  "benchmark": {
+    "columns": [
+      {
+        "id": "veilky",
+        "name": "Veilky",
+        "own": true
+      },
+      {
+        "id": "parakeet",
+        "name": "Parakeet AI"
+      },
+      {
+        "id": "cluely",
+        "name": "Cluely"
+      },
+      {
+        "id": "biginterview",
+        "name": "Big Interview"
+      }
+    ],
+    "rows": [
+      {
+        "id": "own-api-key",
+        "label": "Your own API key",
+        "labelKo": "내 API 키 사용",
+        "cells": {
+          "veilky": {
+            "v": "yes",
+            "note": "Every plan runs on the user's own OpenAI API key with no markup; AI usage is billed separately by OpenAI.",
+            "noteKo": "모든 요금제가 본인 OpenAI API 키로 동작한다. 마크업이 없고 AI 사용료는 OpenAI가 별도 청구한다.",
+            "sourceUrl": "https://veilky.com/pricing"
+          },
+          "parakeet": {
+            "v": "no",
+            "note": "AI runs on Parakeet's bundled OpenAI, Anthropic and Google models picked from a model dropdown; no bring-your-own-key option is listed.",
+            "noteKo": "OpenAI·Anthropic·구글 모델을 자체 제공하고 드롭다운에서 고른다. 내 키를 쓰는 옵션은 없다.",
+            "sourceUrl": "https://www.parakeet-ai.com/pricing"
+          },
+          "cluely": {
+            "v": "no",
+            "note": "AI is bundled in the plans (Starter free, Pro $24.99/mo, Pro + Undetectability $79.99/mo, billed yearly); no bring-your-own-key option is listed.",
+            "noteKo": "요금제에 AI가 포함된다(무료·Pro 월 $24.99·Pro+언디텍터빌리티 월 $79.99, 연 결제). 내 키 옵션은 없다.",
+            "sourceUrl": "https://www.cluely.com/pricing"
+          },
+          "biginterview": {
+            "v": "no",
+            "note": "Membership is a flat subscription ($39/mo, $99 for 3 months or $299 lifetime) with AI tools bundled; no bring-your-own-key option is listed.",
+            "noteKo": "정액 구독(월 $39·3개월 $99·평생 $299)에 AI 도구가 포함된다. 내 키를 쓰는 옵션은 없다.",
+            "sourceUrl": "https://biginterview.com/pricing"
+          }
+        }
+      },
+      {
+        "id": "unlimited-sessions",
+        "label": "Unlimited sessions",
+        "labelKo": "세션 무제한",
+        "cells": {
+          "veilky": {
+            "v": "yes",
+            "note": "Every plan ($12/week, $39/mo, $99/3 months) lists 'No Veilky session caps' and unlimited recording hours.",
+            "noteKo": "모든 요금제(주 $12·월 $39·3개월 $99)에 '세션 상한 없음'과 무제한 녹음 시간이 명시된다.",
+            "sourceUrl": "https://veilky.com/pricing"
+          },
+          "parakeet": {
+            "v": "partial",
+            "note": "Free gives 10 live sessions of up to 10 minutes; paid plans add Unlimited Interview Assistant, or credits where each 30-minute block uses 0.5 credit.",
+            "noteKo": "무료는 10분짜리 10회. 유료는 무제한 구독 또는 크레딧(30분당 0.5) 중 선택이다.",
+            "sourceUrl": "https://www.parakeet-ai.com/pricing"
+          },
+          "cluely": {
+            "v": "partial",
+            "note": "Starter is free with limited AI responses and notetaking; unlimited responses and notetaking start on Pro at $24.99/mo billed yearly.",
+            "noteKo": "무료 Starter는 응답·노트가 제한된다. 무제한은 연 결제 월 $24.99 Pro부터다.",
+            "sourceUrl": "https://www.cluely.com/pricing"
+          },
+          "biginterview": {
+            "v": "yes",
+            "note": "All plans give unlimited access: $39/mo for 30 days, $99 for 3 months, or $299 lifetime 'unlimited access to everything inside Big Interview'.",
+            "noteKo": "모든 플랜이 무제한 이용이다. 월 $39(30일)·3개월 $99·평생 $299 '모든 기능 무제한'.",
+            "sourceUrl": "https://biginterview.com/pricing"
+          }
+        }
+      },
+      {
+        "id": "mac-mobile-apps",
+        "label": "Mac & mobile apps",
+        "labelKo": "맥·모바일 지원",
+        "cells": {
+          "veilky": {
+            "v": "no",
+            "note": "Windows 10/11 64-bit desktop app only; the download page offers a single Windows .exe and no macOS, iOS or Android app.",
+            "noteKo": "Windows 10/11 64비트 전용이다. 다운로드 페이지엔 Windows .exe만 있고 macOS·iOS·안드로이드 앱은 없다.",
+            "sourceUrl": "https://veilky.com/download"
+          },
+          "parakeet": {
+            "v": "yes",
+            "note": "Desktop app runs on Windows and macOS 13+, the web app works in any browser, and iPhone and Android apps are on the App Store and Google Play.",
+            "noteKo": "데스크톱은 Windows·macOS 13+, 웹 앱은 아무 브라우저, iPhone·안드로이드 앱은 앱스토어·구글플레이에 있다.",
+            "sourceUrl": "https://www.parakeet-ai.com/pricing"
+          },
+          "cluely": {
+            "v": "yes",
+            "note": "Desktop app for macOS 10.15+ and Windows 11, plus a separate iPhone app on the App Store; no Android app is offered.",
+            "noteKo": "macOS 10.15+·Windows 11 데스크톱 앱과 별도 iPhone 앱이 있다. 안드로이드 앱은 없다.",
+            "sourceUrl": "https://www.cluely.com/download"
+          },
+          "biginterview": {
+            "v": "partial",
+            "note": "Browser-based training platform that lists no desktop, iOS or Android app; access is sold as web subscriptions only.",
+            "noteKo": "브라우저 기반 플랫폼으로 데스크톱·iOS·안드로이드 앱이 없다. 웹 구독만 판매한다.",
+            "sourceUrl": "https://biginterview.com/pricing"
+          }
+        }
+      },
+      {
+        "id": "undetectable-mode",
+        "label": "Undetectable mode",
+        "labelKo": "화면 공유에 숨김",
+        "cells": {
+          "veilky": {
+            "v": "no",
+            "note": "Offers an always-on-top window and simulated typing, but no official page claims it stays hidden from screen sharing or recording.",
+            "noteKo": "항상 위 창과 시뮬레이티드 타이핑은 있지만, 화면 공유·녹화에 안 보인다는 공식 설명은 없다.",
+            "sourceUrl": "https://veilky.com/resources/type-simulation"
+          },
+          "parakeet": {
+            "v": "yes",
+            "note": "Marketed as 'Completely undetectable': invisible on screen share, in the Dock, in Activity Monitor and to tab switching.",
+            "noteKo": "'완전 탐지 불가'를 내세운다. 화면 공유·Dock·활동 모니터·탭 전환에서 보이지 않는다고 설명한다.",
+            "sourceUrl": "https://www.parakeet-ai.com/"
+          },
+          "cluely": {
+            "v": "partial",
+            "note": "Hidden from meeting screen-sharing software only on the Pro + Undetectability tier at $79.99/mo (billed yearly); Pro and Starter do not include it.",
+            "noteKo": "화면 공유 숨김은 연 결제 월 $79.99 Pro+언디텍터빌리티 전용이다. Pro·Starter에는 없다.",
+            "sourceUrl": "https://www.cluely.com/pricing"
+          },
+          "biginterview": {
+            "v": "no",
+            "note": "A training platform with courses, an Interview Simulator and VideoAI feedback; no live stealth or screen-share hiding feature is listed.",
+            "noteKo": "강의·면접 시뮬레이터·VideoAI 피드백을 제공하는 연습 플랫폼으로, 실시간 숨김 기능은 없다.",
+            "sourceUrl": "https://biginterview.com/"
+          }
+        }
+      },
+      {
+        "id": "ai-mock-interviews",
+        "label": "AI mock interviews",
+        "labelKo": "AI 모의면접",
+        "cells": {
+          "veilky": {
+            "v": "partial",
+            "note": "A mock interview is prompt-based AI chat where you ask the model to act as the interviewer; Veilky calls it not a separate automated assessment product.",
+            "noteKo": "면접관 역할을 요청하는 프롬프트 기반 AI 채팅이다. Veilky는 별도 자동 평가 제품이 아니라고 명시한다.",
+            "sourceUrl": "https://veilky.com/resources/mock-interview"
+          },
+          "parakeet": {
+            "v": "yes",
+            "note": "Mock Interview mode lets you practice against an AI interviewer; the first mock interview is free and paid subscriptions include unlimited mock interviews.",
+            "noteKo": "AI 면접관과 연습하는 'Mock Interview' 모드가 있다. 첫 모의면접은 무료이고 유료 플랜은 무제한이다.",
+            "sourceUrl": "https://www.parakeet-ai.com/pricing"
+          },
+          "cluely": {
+            "v": "no",
+            "note": "Marketed as an undetectable notetaker and interview assistant with live answers and notes; no mock-interview or practice mode is listed.",
+            "noteKo": "실시간 답변·노트 중심의 탐지 불가 노트테이커다. 모의면접·연습 모드는 안내되어 있지 않다.",
+            "sourceUrl": "https://www.cluely.com/"
+          },
+          "biginterview": {
+            "v": "yes",
+            "note": "Practice with the Interview Simulator to rehearse realistic questions and conditions, then get instant AI feedback on delivery and clarity from VideoAI.",
+            "noteKo": "면접 시뮬레이터로 실제 같은 질문·상황을 연습하고, VideoAI가 전달력·명료도 피드백을 준다.",
+            "sourceUrl": "https://biginterview.com/"
+          }
+        }
+      }
+    ]
+  },
+  "basis": "Every cell comes from an official page fetched on 2026-12-30 (see cells.<company>.sourceUrl); yes = stated on an official page; partial = offered with a named limitation; no = not offered on the official pages checked.",
+  "checkedPages": {
+    "veilky": [
+      "https://veilky.com/",
+      "https://veilky.com/pricing",
+      "https://veilky.com/support",
+      "https://veilky.com/download",
+      "https://veilky.com/privacy",
+      "https://veilky.com/resources/ai-interview-copilot",
+      "https://veilky.com/resources/interview-practice",
+      "https://veilky.com/resources/mock-interview",
+      "https://veilky.com/resources/coding-interview-assistant",
+      "https://veilky.com/resources/behavioral-interview-practice",
+      "https://veilky.com/resources/windows-desktop-app",
+      "https://veilky.com/resources/type-simulation"
+    ],
+    "parakeet": [
+      "https://www.parakeet-ai.com/",
+      "https://www.parakeet-ai.com/pricing",
+      "https://www.parakeet-ai.com/features"
+    ],
+    "cluely": [
+      "https://www.cluely.com/",
+      "https://www.cluely.com/pricing",
+      "https://www.cluely.com/download",
+      "https://www.cluely.com/mobile"
+    ],
+    "biginterview": [
+      "https://biginterview.com/",
+      "https://biginterview.com/pricing"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://veilky.com/pricing",
+      "title": "Veilky Pricing Plans & Features",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://veilky.com/download",
+      "title": "Download Veilky (Windows)",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://veilky.com/support",
+      "title": "Veilky Support & Help Center",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://veilky.com/resources/mock-interview",
+      "title": "AI Mock Interview Practice for Your Target Role | Veilky",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://veilky.com/resources/type-simulation",
+      "title": "Typing Simulation for Copied Text on Windows | Veilky",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://veilky.com/resources/windows-desktop-app",
+      "title": "Windows Desktop AI Interview Assistant | Veilky",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://www.parakeet-ai.com/",
+      "title": "ParakeetAI: #1 AI Interview Assistant With Real-Time Answers",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://www.parakeet-ai.com/pricing",
+      "title": "ParakeetAI Pricing",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://www.cluely.com/pricing",
+      "title": "Cluely Pricing",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://www.cluely.com/download",
+      "title": "Download Cluely for Mac & Windows",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://www.cluely.com/mobile",
+      "title": "Cluely Mobile | iPhone app",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://biginterview.com/",
+      "title": "Big Interview - #1 Job Interview Training Platform",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://biginterview.com/pricing",
+      "title": "Big Interview Pricing For Job Seekers",
+      "collectedAt": "2026-12-30",
+      "kind": "official"
+    },
+    {
+      "url": "https://vaneform.com/e/parakeet-ai-com",
+      "title": "Vaneform: parakeet-ai.com traffic 958.2K (2026-11)",
+      "collectedAt": "2026-12-30",
+      "kind": "estimate"
+    },
+    {
+      "url": "https://vaneform.com/e/cluely-com",
+      "title": "Vaneform: cluely.com traffic 466.71K (2026-11)",
+      "collectedAt": "2026-12-30",
+      "kind": "estimate"
+    },
+    {
+      "url": "https://vaneform.com/e/biginterview-com",
+      "title": "Vaneform: biginterview.com traffic 389.67K (2026-11)",
+      "collectedAt": "2026-12-30",
+      "kind": "estimate"
+    },
+    {
+      "url": "https://vaneform.com/e/veilky-com",
+      "title": "Vaneform: veilky.com traffic 0 (2026-10, domain registered 2026-10-02)",
+      "collectedAt": "2026-12-30",
+      "kind": "estimate"
+    }
+  ],
+  "notes": "Columns are the three larger direct competitors from .research/a1-company.json sorted by Vaneform monthly visits (Parakeet AI 958.2K, Cluely 466.71K, Big Interview 389.67K) against Veilky's 0-visit Vaneform estimate. Parakeet's site is a single-page app; all three of its URLs returned the same HTML containing the pricing, FAQ and features text. Veilky's privacy policy says content sent for AI answers may be processed by OpenAI, so the product is local-saved but not offline. No official Veilky page claims screen-share stealth; earlier draft rows on coding-round coverage were dropped because only one rival (Parakeet) states a coding feature."
+}

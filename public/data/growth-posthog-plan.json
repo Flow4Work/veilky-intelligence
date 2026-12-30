@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://wellfound.com/jobs/5135314-ai-project-manager-remote",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "landing_view",
+      "First landing page shown in a session",
+      "client",
+      "locale,utm_source,referrer_channel"
+    ],
+    [
+      "resource_page_view",
+      "One of the seven resource pages opened",
+      "client",
+      "page_slug,query_cluster"
+    ],
+    [
+      "signup_started",
+      "Visitor begins the free account form",
+      "client",
+      "locale,utm_source"
+    ],
+    [
+      "signup_completed",
+      "Free account created",
+      "server",
+      "method,locale,utm_source"
+    ],
+    [
+      "download_clicked",
+      "Windows installer download started",
+      "client",
+      "os_version,referrer_channel"
+    ],
+    [
+      "first_session_started",
+      "First practice session begun in the desktop app",
+      "server",
+      "session_mode,minutes_since_signup"
+    ],
+    [
+      "first_answer_saved",
+      "First answer saved to notes",
+      "server",
+      "feature,minutes_since_signup"
+    ],
+    [
+      "api_key_connected",
+      "User saves their own OpenAI API key",
+      "server",
+      "model_selected,success"
+    ],
+    [
+      "checkout_started",
+      "Stripe checkout opened from pricing",
+      "client",
+      "plan,price_usd,experiment_variant"
+    ],
+    [
+      "subscription_started",
+      "Stripe subscription becomes active",
+      "server",
+      "plan,price_usd,experiment_variant"
+    ],
+    [
+      "assistant_referral_visit",
+      "Session arrives from an AI assistant referrer",
+      "client",
+      "assistant,landing_path"
+    ],
+    [
+      "experiment_exposed",
+      "Visitor sees a pricing or onboarding variant",
+      "client",
+      "experiment_id,variant"
+    ]
+  ]
+}

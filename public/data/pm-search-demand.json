@@ -1,0 +1,153 @@
+{
+  "checkedAt": "2026-12-30",
+  "source": "Google Keyword Planner",
+  "sourceUrl": "https://www.wordstream.com/keywords",
+  "readVia": "WordStream Free Keyword Tool (Google Ads search volume), United States, 2026-12-30",
+  "geo": "US",
+  "unit": "monthly searches",
+  "unitKo": "월평균 검색량",
+  "title": {
+    "en": "Top Interview Prep Searches",
+    "ko": "인기 면접 준비 검색어"
+  },
+  "note": "Avg. monthly U.S. searches for interview-prep terms.",
+  "rows": [
+    {
+      "keyword": "interview questions",
+      "keywordKo": "면접 질문",
+      "volume": 246000,
+      "display": "246,000"
+    },
+    {
+      "keyword": "star method",
+      "keywordKo": "STAR 기법",
+      "volume": 60500,
+      "display": "60,500"
+    },
+    {
+      "keyword": "interview preparation",
+      "keywordKo": "면접 준비",
+      "volume": 18100,
+      "display": "18,100"
+    },
+    {
+      "keyword": "behavioral interview questions",
+      "keywordKo": "행동 면접 질문",
+      "volume": 14800,
+      "display": "14,800"
+    },
+    {
+      "keyword": "mock interview",
+      "keywordKo": "모의 면접",
+      "volume": 14800,
+      "display": "14,800"
+    },
+    {
+      "keyword": "ai interview assistant",
+      "keywordKo": "AI 면접 어시스턴트",
+      "volume": 2400,
+      "display": "2,400"
+    },
+    {
+      "keyword": "interview copilot",
+      "keywordKo": "면접 코파일럿",
+      "volume": 880,
+      "display": "880"
+    }
+  ],
+  "measuredNotShown": [
+    {
+      "keyword": "job interview tips",
+      "volume": 165000,
+      "reason": "generic advice query, not an interview-prep format"
+    },
+    {
+      "keyword": "questions to ask in an interview",
+      "volume": 49500,
+      "reason": "candidate questions for the employer"
+    },
+    {
+      "keyword": "interview questions and answers",
+      "volume": 40500,
+      "reason": "same keyword group as interview questions"
+    },
+    {
+      "keyword": "star interview technique",
+      "volume": 33100,
+      "reason": "same keyword group as star method"
+    },
+    {
+      "keyword": "interview advice",
+      "volume": 22200,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "interview prep",
+      "volume": 8100,
+      "reason": "same group as interview preparation, row budget is 7"
+    },
+    {
+      "keyword": "practice interview",
+      "volume": 3600,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "mock interview practice",
+      "volume": 2900,
+      "reason": "same group as mock interview"
+    },
+    {
+      "keyword": "ai interview practice",
+      "volume": 2400,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "ai mock interview",
+      "volume": 1000,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "ai interview copilot",
+      "volume": 480,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "interview cheat sheet",
+      "volume": 320,
+      "reason": "low volume"
+    }
+  ],
+  "excluded": [
+    {
+      "keyword": "interview",
+      "volume": 165000,
+      "reason": "single head word, broader than interview prep"
+    },
+    {
+      "keyword": "star for interviewing techniques",
+      "volume": 33100,
+      "reason": "reworded variant of star method"
+    },
+    {
+      "keyword": "artificial intelligence interview",
+      "volume": 22200,
+      "reason": "ambiguous: AI-role interviews vs AI interviewers"
+    },
+    {
+      "keyword": "interview assistant",
+      "volume": 480,
+      "reason": "Google Ads returns only assistant-role job interview queries (administrative assistant, nursing assistant)"
+    }
+  ],
+  "seeds": [
+    "interview questions",
+    "star method",
+    "interview preparation",
+    "behavioral interview questions",
+    "mock interview",
+    "ai interview assistant",
+    "interview copilot"
+  ],
+  "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-30. Different keyword groups: the interview-prep questions people already search, next to the two AI-assistant terms the company sells.",
+  "show": 7
+}

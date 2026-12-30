@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "brand": "Veilky",
+    "role": "AI Project Manager (Remote)",
+    "roleKo": "AI 프로젝트 매니저 (원격)",
+    "updatedAt": "2026-12-30",
+    "roleFocus": [
+      {
+        "en": "Own the roadmap: turn priorities into tasks, milestones and release plans",
+        "ko": "로드맵 운영: 우선순위를 작업·마일스톤·릴리스 계획으로 정리"
+      },
+      {
+        "en": "Keep AI integration, model usage and privacy-conscious design aligned",
+        "ko": "AI 연동·모델 사용·프라이버시 설계 정렬"
+      },
+      {
+        "en": "Track risks, surface blockers early and drive releases live",
+        "ko": "리스크 추적, 병목 조기 공유, 릴리스 완주"
+      },
+      {
+        "en": "Hands-on specs and action plans in a remote team",
+        "ko": "원격 팀에서 직접 쓰는 명세서와 실행 계획"
+      }
+    ],
+    "facts": [
+      {
+        "en": "Plans cost $12 per week, $39 per month or $99 every three months; the weekly plan leaves out simulated typing, Topics with prepared answers and the Notes panel.",
+        "ko": "요금제는 주 $12, 월 $39, 3개월 $99이며, 주간 플랜에는 모의 타이핑, 준비 답변을 담는 주제, 노트 패널이 빠집니다."
+      },
+      {
+        "en": "AI answers run on the user's own OpenAI API key; OpenAI usage is billed separately from the Veilky subscription.",
+        "ko": "AI 답변은 사용자 본인의 OpenAI API 키로 돌아가며, OpenAI 사용료는 Veilky 구독료와 별도로 청구됩니다."
+      },
+      {
+        "en": "Veilky is a Windows desktop app for 64-bit Windows 10 and 11 that uses the Microsoft Edge WebView2 Runtime.",
+        "ko": "Veilky는 64비트 윈도우 10·11용 데스크톱 앱이며 Microsoft Edge WebView2 런타임을 사용합니다."
+      },
+      {
+        "en": "Vaneform estimates 0 monthly visits for veilky.com in October 2026 and lists the domain as registered on 2026-10-02.",
+        "ko": "Vaneform은 2026년 10월 veilky.com의 월 방문을 0으로 추정하며, 도메인 등록일을 2026-10-02로 적고 있습니다."
+      },
+      {
+        "en": "Veilky claimed its Trustpilot profile in November 2026 and still shows 0 reviews.",
+        "ko": "Veilky는 2026년 11월 트러스트파일럿 프로필을 등록했고, 아직 리뷰는 0건입니다."
+      }
+    ]
+  }
+}

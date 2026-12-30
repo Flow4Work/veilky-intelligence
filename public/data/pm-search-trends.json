@@ -1,0 +1,58 @@
+{
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "Worldwide",
+  "collectedAt": "2026-12-30",
+  "periods": {
+    "prior": {
+      "start": "2026-10-31",
+      "end": "2026-11-29"
+    },
+    "recent": {
+      "start": "2026-11-30",
+      "end": "2026-12-29"
+    }
+  },
+  "rows": [
+    {
+      "query": "ai hiring tool",
+      "en": "AI hiring tool",
+      "ko": "AI 채용 도구",
+      "prior": 1.03,
+      "recent": 22.63,
+      "change": 21.6
+    },
+    {
+      "query": "ai hiring agents",
+      "en": "AI hiring agents",
+      "ko": "AI 채용 에이전트(복수)",
+      "prior": 2.2,
+      "recent": 23.3,
+      "change": 21.1
+    },
+    {
+      "query": "ai hiring agent",
+      "en": "AI hiring agent",
+      "ko": "AI 채용 에이전트",
+      "prior": 2.83,
+      "recent": 23,
+      "change": 20.2
+    },
+    {
+      "query": "ai hiring tools",
+      "en": "AI hiring tools",
+      "ko": "AI 채용 툴",
+      "prior": 3,
+      "recent": 24.27,
+      "change": 21.3
+    },
+    {
+      "query": "ai hiring software",
+      "en": "AI hiring software",
+      "ko": "AI 채용 소프트웨어",
+      "prior": 10.3,
+      "recent": 28.03,
+      "change": 17.7
+    }
+  ],
+  "note": "Same five queries as the top-left demand card: Google Trends search interest index (five queries compared, 60-day peak = 100), 30-day averages."
+}

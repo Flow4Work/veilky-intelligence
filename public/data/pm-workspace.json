@@ -1,0 +1,2166 @@
+{
+  "briefing": {},
+  "proposals": [
+    {
+      "id": "honest-checkout",
+      "topic": {
+        "en": "Billing trust",
+        "ko": "결제 신뢰"
+      },
+      "title": {
+        "en": "See the exact price before you pay",
+        "ko": "결제 전에 실제 금액 확인"
+      },
+      "problem": {
+        "en": "Interview-copilot buyers are billed for a full year they did not pick, then cannot find a cancel button.",
+        "ko": "면접 코파일럿을 샀는데 원치 않은 연간 요금이 먼저 청구되고, 해지 버튼도 찾기 어렵습니다."
+      },
+      "feature": {
+        "en": "Checkout shows the exact charge and renewal date, and one button in the app cancels the plan.",
+        "ko": "결제 화면에 실제 청구액과 갱신일을 보여 주고, 앱 안 버튼 하나로 해지합니다."
+      },
+      "how": [
+        {
+          "en": "Before payment, show today's total and the next charge date.",
+          "ko": "결제 전에 오늘 결제액, 다음 청구일, 플랜에서 빠지는 기능을 보여 줍니다."
+        },
+        {
+          "en": "A Cancel plan button in the app and in every receipt stops the next charge.",
+          "ko": "앱과 모든 영수증의 해지 버튼이 다음 결제를 바로 멈춥니다."
+        }
+      ],
+      "flow": {
+        "en": "Pick a plan → See the exact charge → Cancel in one click",
+        "ko": "요금제 선택 → 실제 금액 확인 → 원클릭 해지"
+      },
+      "success": {
+        "en": "Cancellations completed",
+        "ko": "해지 완료율"
+      },
+      "validation": {
+        "en": "Price quiz test, 2 weeks",
+        "ko": "요금 이해도 테스트 2주"
+      },
+      "planTask": {
+        "id": "pm-honest-checkout",
+        "en": "Add a one-click cancel and a clear price summary",
+        "ko": "원클릭 해지와 요금 요약 추가",
+        "kind": "building",
+        "phase": 0,
+        "start": 8,
+        "end": 22,
+        "stepsEn": [
+          "Write the checkout line with today's total and the next charge date.",
+          "Add a Cancel plan button in the app and receipt email.",
+          "Test the cancel path with ten buyers before release."
+        ],
+        "stepsKo": [
+          "오늘 결제액과 다음 청구일을 담은 결제 줄을 만듭니다.",
+          "앱과 영수증 메일에 해지 버튼을 넣습니다.",
+          "배포 전 구매자 10명과 해지 경로를 시험합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "I canceled through the website before the renewal date, but was charged $150 and another $150.",
+            "ko": "갱신일 전에 웹사이트에서 해지했는데 150달러가 두 번 청구됐습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6ad970d792b4755d9f8201b9",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Simply clicking 'Cancel' in their UI is not enough. They hide a rule that you must email them within 72 hours.",
+            "ko": "화면에서 '해지'를 누르는 것만으로는 부족하고, 72시간 안에 메일을 보내라는 규칙이 숨어 있습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6a85831dd30ea20ac82d723f",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "There is no clear or functional 'Cancel Subscription' button provided anywhere in the user portal.",
+            "ko": "사용자 화면 어디에도 제대로 작동하는 '구독 해지' 버튼이 없습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6a5e5a953f586a7fcaefe33e",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Cancelled my account and asked for a refund within minutes of cancelled payment still going through.",
+            "ko": "계정을 해지하고 몇 분 안에 환불을 요청했는데 결제는 그대로 진행됐습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b24247dbb75f813e7639379",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Almost impossible to cancel - the docs are out of date and do not reflect the actual way to cancel",
+            "ko": "해지가 거의 불가능합니다. 안내 문서도 실제 해지 방법과 다릅니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6a71a208e709da60d0b4c37f",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Upfront, honest billing",
+          "ko": "미리 보는 결제·해지"
+        },
+        "problem": {
+          "en": "Billed for a full year they did not pick, no cancel.",
+          "ko": "원치 않은 연간 요금이 청구되고 해지도 어렵습니다."
+        },
+        "opportunity": {
+          "en": "See the exact charge and renewal date, cancel anytime.",
+          "ko": "실제 금액과 갱신일을 보고 원클릭으로 해지합니다."
+        },
+        "detail": {
+          "en": "Users posted they were billed for a full year and could not cancel. With the exact charge shown before payment, they can stop the next charge in one click.",
+          "ko": "유저들은 연간 요금이 먼저 청구된 뒤 해지도 못 했다고 게시했습니다. 이에 따라, 결제 전 실제 금액과 갱신일을 보여 주는 해결책을 통해 원치 않는 다음 결제를 멈출 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-card.svg",
+      "competitors": [
+        {
+          "name": "Final Round AI",
+          "domain": "finalroundai.com",
+          "logo": ""
+        },
+        {
+          "name": "LockedIn AI",
+          "domain": "lockedinai.com",
+          "logo": ""
+        },
+        {
+          "name": "Cluely",
+          "domain": "cluely.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Upfront checkout",
+            "ko": "투명 결제"
+          },
+          "sub": {
+            "en": "the price and cancel button",
+            "ko": "금액과 해지 버튼"
+          },
+          "activity": {
+            "en": "Shows the exact charge and renewal date before payment and lets a subscriber cancel in one click.",
+            "ko": "결제 전에 실제 청구액과 갱신일을 보여 주고, 앱이나 영수증에서 버튼 한 번으로 해지하게 합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "price-summary",
+            "name": {
+              "en": "Price summary",
+              "ko": "요금 요약"
+            },
+            "activity": {
+              "en": "Builds the checkout line: total today, next charge date and what each plan leaves out.",
+              "ko": "오늘 결제액, 다음 청구일, 플랜에서 빠지는 기능을 한 줄로 정리합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "cancel-button",
+            "name": {
+              "en": "Cancel button",
+              "ko": "해지 버튼"
+            },
+            "activity": {
+              "en": "Puts a Cancel plan button in the app and every receipt email that stops the next charge.",
+              "ko": "앱과 모든 영수증 메일에 다음 결제를 멈추는 해지 버튼을 넣습니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "charge-log",
+            "name": {
+              "en": "Charge log",
+              "ko": "청구 기록"
+            },
+            "activity": {
+              "en": "Records each cancel click with a time so support can reverse a wrong charge.",
+              "ko": "해지 클릭을 시각과 함께 기록해 상담원이 확인하고 잘못된 청구를 되돌립니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "cancel-receipt",
+            "name": {
+              "en": "Cancellation email",
+              "ko": "해지 확인 메일"
+            },
+            "activity": {
+              "en": "Sends a plain confirmation when a plan ends, with a restart link.",
+              "ko": "해지되면 마지막 결제일과 다시 시작 링크를 담은 확인 메일을 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Price line at checkout and a working cancel button.",
+              "ko": "결제 화면 요금 줄과 작동하는 해지 버튼입니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Week 1–2",
+              "ko": "1–2주차"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Price and cancel",
+              "ko": "요금·해지"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Exact total and renewal date before payment",
+                  "ko": "결제 전 총액·갱신일 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Cancel plan button inside the app",
+                  "ko": "앱 안 해지 버튼"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Cancel link in every receipt email",
+                  "ko": "영수증마다 해지 링크"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Pause a plan for 30 days",
+                  "ko": "30일 일시정지"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of cancel clicks that end in a confirmed cancellation.",
+              "ko": "해지 클릭이 확인된 해지로 이어지는 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "80% finish in one visit",
+              "ko": "한 번 방문 80% 완료"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Cancel completion",
+              "ko": "해지 완료율"
+            },
+            "cardDesc": {
+              "en": "One number, one rule",
+              "ko": "지표 하나, 규칙 하나"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "80% of cancel clicks finish in one visit",
+                  "ko": "해지 클릭 80%가 한 번에 완료"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Count a finish when the email arrives",
+                  "ko": "확인 메일이 도착하면 완료로 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Read it weekly for the first month",
+                  "ko": "첫 달은 매주 확인합니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Ask buyers what they will be charged next before they pay.",
+              "ko": "결제 전에 다음에 얼마가 나가는지 구매자에게 묻습니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2-week checkout test",
+              "ko": "2주 결제 화면 실험"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Price quiz",
+              "ko": "요금 이해도"
+            },
+            "cardDesc": {
+              "en": "20 buyers, two wordings",
+              "ko": "구매자 20명, 문구 두 가지"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Ask 20 buyers what they will be charged next",
+                  "ko": "구매자 20명에게 다음 결제액 질문"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Change the price line, compare wrong answers",
+                  "ko": "요금 줄을 바꿔 오답 수를 비교합니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship when wrong answers fall under 1 in 10",
+                  "ko": "오답이 10명 중 1명 미만이면 배포"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Cancel button buried by vendor",
+              "ko": "결제사 화면에 해지 버튼이 묻힘"
+            },
+            "fix": {
+              "en": "Put the button in our app and receipt too",
+              "ko": "앱과 영수증에도 버튼을 둡니다"
+            }
+          },
+          {
+            "risk": {
+              "en": "Weekly users cancel by mistake",
+              "ko": "주간 이용자가 실수로 해지"
+            },
+            "fix": {
+              "en": "Show the next charge date before confirming",
+              "ko": "확정 전에 다음 결제일을 보여 줍니다"
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A buyer sees the exact charge and renewal date, and can stop the next payment in one click.",
+          "ko": "구매자가 실제 청구액과 갱신일을 보고 한 번에 다음 결제를 멈춥니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Open the billing page",
+              "ko": "결제 화면 열기"
+            },
+            "description": {
+              "en": "The buyer sees the plan, today's total and the date of the next charge on one line before paying.",
+              "ko": "구매자가 결제 전에 플랜, 오늘 결제액, 다음 청구일을 한 줄에서 봅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Find the cancel button",
+              "ko": "해지 버튼 찾기"
+            },
+            "description": {
+              "en": "If the button is not in the app, the same cancel link sits at the top of every receipt email, so nobody has to write to support.",
+              "ko": "앱에 버튼이 없어도 모든 영수증 메일 맨 위에 같은 해지 링크가 있어, 고객이 따로 문의할 필요가 없습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Cancel and stop the charge",
+              "ko": "해지하고 결제 멈추기"
+            },
+            "description": {
+              "en": "One click stops the next charge, a short log records when it happened and a confirmation email follows.",
+              "ko": "클릭 한 번으로 다음 결제가 멈추고, 기록이 남고, 확인 메일이 이어집니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Billing page",
+              "ko": "결제 화면"
+            },
+            "note": {
+              "en": "Plan, next charge date",
+              "ko": "플랜·다음 청구일"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q1",
+            "type": "logic",
+            "label": {
+              "en": "Cancel button?",
+              "ko": "해지 버튼?"
+            },
+            "note": {
+              "en": "In the app and receipt",
+              "ko": "앱·영수증에 표시"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Plan cancelled",
+              "ko": "해지 완료"
+            },
+            "note": {
+              "en": "Next charge stopped",
+              "ko": "다음 결제 중지"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Charge log",
+              "ko": "청구 기록"
+            },
+            "note": {
+              "en": "Saves the click time",
+              "ko": "클릭 시각 저장"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side1",
+            "type": "page",
+            "label": {
+              "en": "Receipt email",
+              "ko": "영수증 메일"
+            },
+            "note": {
+              "en": "Cancel link at the top",
+              "ko": "맨 위 해지 링크"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "side2",
+            "type": "action",
+            "label": {
+              "en": "Tap cancel link",
+              "ko": "해지 링크 클릭"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "side3",
+            "type": "logic",
+            "label": {
+              "en": "Cancelled?",
+              "ko": "해지 확인?"
+            },
+            "note": {
+              "en": "No email needed",
+              "ko": "메일 불필요"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "fallback",
+            "type": "page",
+            "label": {
+              "en": "Support reply",
+              "ko": "상담 답변"
+            },
+            "note": {
+              "en": "Within one day",
+              "ko": "하루 안 응답"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "q1"
+          },
+          {
+            "from": "q1",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "q1",
+            "to": "side1",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side1",
+            "to": "side2"
+          },
+          {
+            "from": "side2",
+            "to": "side3"
+          },
+          {
+            "from": "side2",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          },
+          {
+            "from": "side3",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "side3",
+            "to": "fallback",
+            "tone": "fail",
+            "mark": "no"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-honest-checkout",
+          "name": {
+            "en": "Cancellations completed",
+            "ko": "해지 완료율"
+          },
+          "activity": {
+            "en": "Share of people who open Cancel and finish it at once.",
+            "ko": "해지 화면을 연 사람 중 한 번에 끝낸 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-checkout-views",
+            "name": {
+              "en": "Price summary views",
+              "ko": "요금 요약 조회"
+            },
+            "activity": {
+              "en": "Count checkout pages that show the full price line.",
+              "ko": "전체 요금 줄이 보인 결제 화면 수를 셉니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-cancel-clicks",
+            "name": {
+              "en": "Cancel button clicks",
+              "ko": "해지 버튼 클릭"
+            },
+            "activity": {
+              "en": "Log each click with the plan and the time it happened.",
+              "ko": "플랜과 시각을 함께 클릭마다 기록합니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "tr-refund-mails",
+            "name": {
+              "en": "Refund requests",
+              "ko": "환불 요청"
+            },
+            "activity": {
+              "en": "Compare weekly refund emails with cancel clicks.",
+              "ko": "주간 환불 메일 수를 해지 클릭과 비교합니다."
+            },
+            "icon": "funnel"
+          },
+          {
+            "id": "tr-ab-copy",
+            "name": {
+              "en": "Price copy A/B",
+              "ko": "요금 문구 A/B"
+            },
+            "activity": {
+              "en": "Test plain-language price copy against today's wording for two weeks.",
+              "ko": "쉬운 요금 문구와 기존 문구를 2주간 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-weekly-billing",
+            "name": {
+              "en": "Weekly billing review",
+              "ko": "주간 결제 점검"
+            },
+            "activity": {
+              "en": "Post cancel and refund numbers to the team channel every Monday.",
+              "ko": "매주 월요일 해지·환불 수치를 팀 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "session-stays-alive",
+      "topic": {
+        "en": "Session reliability",
+        "ko": "세션 안정성"
+      },
+      "title": {
+        "en": "Keep working when the AI stops",
+        "ko": "AI가 멈춰도 세션 유지"
+      },
+      "problem": {
+        "en": "A paid plan turns free after an update, or the user's own OpenAI key fails, right before the call.",
+        "ko": "업데이트 후 유료가 무료로 바뀌거나 내 OpenAI 키가 멈춰, 면접 직전 답변이 끊깁니다."
+      },
+      "feature": {
+        "en": "Ten seconds of checks on plan, key and mic, a 24-hour grace window and a backup model.",
+        "ko": "요금제·키·마이크 10초 점검, 24시간 유예 기간, 예비 모델로 계속 답합니다."
+      },
+      "how": [
+        {
+          "en": "Before the call, test the plan, the OpenAI key balance and the microphone.",
+          "ko": "통화 전에 요금제, OpenAI 키 잔액, 마이크를 시험합니다."
+        },
+        {
+          "en": "If a check fails, keep paid features on for 24 hours and use a backup model.",
+          "ko": "점검이 실패하면 24시간 유료 기능을 유지하고 예비 모델로 바꿉니다."
+        }
+      ],
+      "flow": {
+        "en": "Start session → Pre-flight check → Grace window, backup model",
+        "ko": "세션 시작 → 사전 점검 → 유예·예비 모델"
+      },
+      "success": {
+        "en": "Sessions without failure",
+        "ko": "무장애 세션 비율"
+      },
+      "validation": {
+        "en": "Pre-flight pilot, 2 weeks",
+        "ko": "사전 점검 파일럿 2주"
+      },
+      "planTask": {
+        "id": "pm-session-stays-alive",
+        "en": "Run a pre-flight check before every session",
+        "ko": "매 세션 전 사전 점검 실행",
+        "kind": "building",
+        "phase": 0,
+        "start": 10,
+        "end": 24,
+        "stepsEn": [
+          "List every error that stopped a session in the last month.",
+          "Build a ten-second check for plan, key and microphone.",
+          "Turn on the 24-hour grace window and backup model."
+        ],
+        "stepsKo": [
+          "지난달 세션을 멈춘 오류를 모두 정리합니다.",
+          "요금제·키·마이크 10초 점검을 만듭니다.",
+          "24시간 유예 기간과 예비 모델을 켭니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "After the v3 update on November 30, the app showed my account as Free and I could not use the product at all.",
+            "ko": "11월 30일 업데이트 후 앱이 내 계정을 무료로 표시해 전혀 쓸 수 없었습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6b155a04bc746ac0cfbeff88",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "On Dec 1 the service locked me to the free tier on the morning of an important interview.",
+            "ko": "중요한 면접이 있던 날 아침, 서비스가 제 계정을 무료 등급으로 바꿔 버렸습니다."
+          },
+          "source": "Trustpilot · 2/5",
+          "url": "https://www.trustpilot.com/reviews/6b2952ab9d1846c65e749b2a",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Buggy, stops working and receiving answers from LLM halfway through.",
+            "ko": "버그가 많고, 대화 도중에 답변이 멈춥니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6a481ff0df3858d6b2381b1c",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "I got stuck when I wanted to upgrade to paid version. App didnt work anymore after that.",
+            "ko": "유료로 바꾸려다 막혔고, 그 뒤로 앱이 아예 작동하지 않았습니다."
+          },
+          "source": "Trustpilot · 3/5",
+          "url": "https://www.trustpilot.com/reviews/6b08889fab757447c6104411",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "The live interview copilot either freezes, provides delayed responses, or gives completely irrelevant suggestions.",
+            "ko": "실시간 코파일럿이 멈추거나 답이 늦고, 엉뚱한 제안만 내놓습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6aa04caa9a5519d40aff26c7",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "A session that stays alive",
+          "ko": "끊기지 않는 세션"
+        },
+        "problem": {
+          "en": "Paid access drops mid-call after an update or a key error.",
+          "ko": "업데이트나 키 오류로 면접 중 유료 기능이 끊깁니다."
+        },
+        "opportunity": {
+          "en": "A pre-flight check and backup model keep answers coming.",
+          "ko": "사전 점검·유예 기간·예비 모델로 답변을 이어 갑니다."
+        },
+        "detail": {
+          "en": "Users posted that a paid plan showed as free on the morning of an interview. With a pre-flight check and a backup model, they can keep getting answers.",
+          "ko": "유저들은 업데이트 후 요금제가 무료로 바뀌어 면접 당일 답이 끊겼다고 게시했습니다. 이에 따라, 사전 점검과 예비 모델을 두는 해결책을 통해 면접이 끝날 때까지 답변을 받을 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Final Round AI",
+          "domain": "finalroundai.com",
+          "logo": ""
+        },
+        {
+          "name": "LockedIn AI",
+          "domain": "lockedinai.com",
+          "logo": ""
+        },
+        {
+          "name": "Cluely",
+          "domain": "cluely.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Always-ready session",
+            "ko": "끊김 없는 세션"
+          },
+          "sub": {
+            "en": "an answer that works live",
+            "ko": "실전에서 작동하는 답변"
+          },
+          "activity": {
+            "en": "Checks the plan, the OpenAI key and the mic before a session, then keeps the app working when one fails.",
+            "ko": "세션 전에 요금제·OpenAI 키·마이크를 점검하고 장애에도 앱이 계속 작동하게 합니다."
+          }
+        },
+        "children": [
+          {
+            "id": "preflight",
+            "name": {
+              "en": "Pre-flight check",
+              "ko": "사전 점검"
+            },
+            "activity": {
+              "en": "Runs a ten-second test of the active plan, the OpenAI key balance and the microphone.",
+              "ko": "요금제, OpenAI 키 잔액, 마이크를 10초 동안 시험합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "grace-window",
+            "name": {
+              "en": "Grace window",
+              "ko": "유예 기간"
+            },
+            "activity": {
+              "en": "If the plan check cannot reach the server, keeps paid features on for 24 hours.",
+              "ko": "요금제 확인이 서버에 닿지 않으면 24시간 유료 기능을 유지하고 배너를 띄웁니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "backup-model",
+            "name": {
+              "en": "Backup model",
+              "ko": "예비 모델"
+            },
+            "activity": {
+              "en": "Switches to a second AI model when the first one times out so answers keep arriving.",
+              "ko": "첫 모델이 응답하지 않으면 두 번째 모델로 바꿔 답이 계속 오게 합니다."
+            },
+            "icon": "agent"
+          },
+          {
+            "id": "key-helper",
+            "name": {
+              "en": "Key helper",
+              "ko": "키 도우미"
+            },
+            "activity": {
+              "en": "Explains a failed key in plain words and links to the OpenAI key page to paste a new one.",
+              "ko": "실패한 키를 쉬운 말로 설명하고 새 키를 넣을 OpenAI 페이지로 안내합니다."
+            },
+            "icon": "file"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Ten-second check, a 24-hour grace window and one backup model.",
+              "ko": "10초 점검, 24시간 유예 기간, 예비 모델 하나입니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Week 2–3",
+              "ko": "2–3주차"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Ready before the call",
+              "ko": "통화 전 점검"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Check plan, key and mic before a session",
+                  "ko": "세션 전 요금제·키 잔액·마이크 확인"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Keep paid features on for 24 hours offline",
+                  "ko": "오프라인에도 24시간 유료 기능 유지"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Switch to a backup model on timeout",
+                  "ko": "응답 지연 시 예비 모델로 전환"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "A second backup model for transcription",
+                  "ko": "전사용 두 번째 예비 모델"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of sessions that run from Start to Stop with no error.",
+              "ko": "시작부터 종료까지 오류 없이 진행된 세션 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "19 of 20 sessions clean",
+              "ko": "세션 20개 중 19개 정상"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Clean sessions",
+              "ko": "정상 세션 비율"
+            },
+            "cardDesc": {
+              "en": "One number, one rule",
+              "ko": "지표 하나, 규칙 하나"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "19 of 20 sessions end with no error",
+                  "ko": "20개 중 19개 세션 무오류 종료"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Count a session from Start to Stop",
+                  "ko": "시작부터 종료까지를 한 세션으로 셈"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Read it daily for the first two weeks",
+                  "ko": "첫 2주는 매일 확인합니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Ask ten users to start a session with an empty OpenAI key.",
+              "ko": "사용자 10명에게 빈 OpenAI 키로 세션을 시작하게 합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2-week pre-flight pilot",
+              "ko": "2주 사전 점검 파일럿"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Empty-key test",
+              "ko": "빈 키 테스트"
+            },
+            "cardDesc": {
+              "en": "10 users, two screens",
+              "ko": "사용자 10명, 화면 두 가지"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Ten users start a session with an empty key",
+                  "ko": "사용자 10명이 빈 키로 세션 시작"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Half see the old error, half the new check",
+                  "ko": "절반은 기존 오류, 절반은 새 점검"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship when 8 of 10 fix it without support",
+                  "ko": "10명 중 8명이 스스로 고치면 배포"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Backup model costs more per answer",
+              "ko": "예비 모델은 답변당 비용이 높음"
+            },
+            "fix": {
+              "en": "Use it only after a timeout and say so",
+              "ko": "지연 때만 쓰고 화면에 표시합니다"
+            }
+          },
+          {
+            "risk": {
+              "en": "Grace window reused after cancel",
+              "ko": "해지한 플랜이 유예 기간을 재사용"
+            },
+            "fix": {
+              "en": "One 24-hour window per device, never renewed",
+              "ko": "기기당 24시간 한 번, 연장 없음"
+            }
+          },
+          {
+            "risk": {
+              "en": "Users ignore the warning card",
+              "ko": "사용자가 경고 카드를 무시"
+            },
+            "fix": {
+              "en": "Show it inside the chat, not in settings",
+              "ko": "설정이 아니라 채팅 안에 표시합니다"
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A session starts with a plan, key and microphone that all work, and a backup model takes over if one fails.",
+          "ko": "요금제·키·마이크가 모두 작동하는 상태로 세션을 시작하고, 실패하면 예비 모델이 이어 받습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Start the session",
+              "ko": "세션 시작"
+            },
+            "description": {
+              "en": "The user presses Start. Before any audio is captured, the app tests the active plan, the OpenAI key balance and the microphone.",
+              "ko": "사용자가 시작을 누릅니다. 음성을 받기 전에 앱이 요금제, OpenAI 키 잔액, 마이크를 시험합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Checks pass or fail",
+              "ko": "점검 통과 여부"
+            },
+            "description": {
+              "en": "When all three pass the answer box opens. When one fails, a warning card names the cause in plain words instead of a silent error.",
+              "ko": "셋 다 통과하면 답변 창이 열립니다. 하나라도 실패하면 조용한 오류 대신 경고 카드가 원인을 쉬운 말로 알려 줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Fix it or keep going",
+              "ko": "고치거나 계속하기"
+            },
+            "description": {
+              "en": "The user pastes a new key or skips the warning. Skipping hands the call to the backup model; the grace window keeps paid features on offline.",
+              "ko": "사용자가 새 키를 넣거나 경고를 건너뜁니다. 건너뛰면 예비 모델이 세션을 잇고, 요금제 확인이 오프라인이면 유예가 유료 기능을 지킵니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Session start",
+              "ko": "세션 시작"
+            },
+            "note": {
+              "en": "Start button pressed",
+              "ko": "시작 버튼 클릭"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q1",
+            "type": "logic",
+            "label": {
+              "en": "Checks pass?",
+              "ko": "점검 통과?"
+            },
+            "note": {
+              "en": "Plan, key, microphone",
+              "ko": "요금제·키·마이크"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Live answers",
+              "ko": "실시간 답변"
+            },
+            "note": {
+              "en": "Model stays connected",
+              "ko": "모델 연결 유지"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Backup model",
+              "ko": "예비 모델"
+            },
+            "note": {
+              "en": "Takes over on timeout",
+              "ko": "지연 시 대체"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side1",
+            "type": "page",
+            "label": {
+              "en": "Warning card",
+              "ko": "경고 카드"
+            },
+            "note": {
+              "en": "Names the cause",
+              "ko": "원인 표시"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "side2",
+            "type": "action",
+            "label": {
+              "en": "Fix or skip",
+              "ko": "고치기·건너뛰기"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "side3",
+            "type": "logic",
+            "label": {
+              "en": "Fixed?",
+              "ko": "해결됨?"
+            },
+            "note": {
+              "en": "Key accepted",
+              "ko": "키 승인됨"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "fallback",
+            "type": "page",
+            "label": {
+              "en": "Help request",
+              "ko": "도움 요청"
+            },
+            "note": {
+              "en": "Key setup steps",
+              "ko": "키 설정 안내"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "q1"
+          },
+          {
+            "from": "q1",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "q1",
+            "to": "side1",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side1",
+            "to": "side2"
+          },
+          {
+            "from": "side2",
+            "to": "side3"
+          },
+          {
+            "from": "side2",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          },
+          {
+            "from": "side3",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "side3",
+            "to": "fallback",
+            "tone": "fail",
+            "mark": "no"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-session-stays-alive",
+          "name": {
+            "en": "Clean sessions",
+            "ko": "정상 세션 비율"
+          },
+          "activity": {
+            "en": "Share of sessions with no plan, key or model error.",
+            "ko": "요금제·키·모델 오류 없이 끝난 세션 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-preflight-results",
+            "name": {
+              "en": "Pre-flight results",
+              "ko": "사전 점검 결과"
+            },
+            "activity": {
+              "en": "Log pass or fail for plan, key and microphone at every session start.",
+              "ko": "세션을 시작할 때마다 요금제·키·마이크 통과 여부를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-grace-usage",
+            "name": {
+              "en": "Grace window use",
+              "ko": "유예 기간 사용"
+            },
+            "activity": {
+              "en": "Count sessions that continued while the plan check was offline.",
+              "ko": "요금제 확인이 오프라인이어도 이어진 세션을 셉니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "tr-backup-switch",
+            "name": {
+              "en": "Backup model switches",
+              "ko": "예비 모델 전환"
+            },
+            "activity": {
+              "en": "Log each switch to the backup model and how long the wait was.",
+              "ko": "예비 모델로 바뀐 횟수와 기다린 시간을 기록합니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "tr-ab-wording",
+            "name": {
+              "en": "Warning wording A/B",
+              "ko": "경고 문구 A/B"
+            },
+            "activity": {
+              "en": "Compare two ways of warning before a session for two weeks.",
+              "ko": "세션 전 경고 문구 두 가지를 2주간 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-alerts",
+            "name": {
+              "en": "Failure alerts",
+              "ko": "장애 알림"
+            },
+            "activity": {
+              "en": "Alert the team channel when failures pass one in twenty sessions.",
+              "ko": "세션 20개 중 1개 넘게 실패하면 팀 채널에 알립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "notes-grounded-answers",
+      "topic": {
+        "en": "Answer quality",
+        "ko": "답변 품질"
+      },
+      "title": {
+        "en": "Answers built from your own notes",
+        "ko": "내 경험을 담은 맞춤 답변"
+      },
+      "problem": {
+        "en": "Copilot answers repeat the same generic text and ignore the résumé and notes the candidate uploaded.",
+        "ko": "코파일럿 답변이 같은 말만 반복하고, 지원자가 올린 이력서·메모·경험을 쓰지 않습니다."
+      },
+      "feature": {
+        "en": "Each answer uses your saved notes, shows the lines it came from and works with streaming on.",
+        "ko": "저장한 메모로 답하고 근거가 된 줄을 표시하며, 실시간 전사 중에도 작동합니다."
+      },
+      "how": [
+        {
+          "en": "Before answering, match the question to the user's own notes and past answers.",
+          "ko": "답하기 전에 질문을 내 메모·이력서·이전 답변과 맞춰 봅니다."
+        },
+        {
+          "en": "Show the two or three note lines behind each answer so the user can correct it.",
+          "ko": "답변마다 근거가 된 메모 두세 줄을 보여 주어 바로 고치게 합니다."
+        }
+      ],
+      "flow": {
+        "en": "Question arrives → Match your notes → Answer with source lines",
+        "ko": "질문 도착 → 내 메모 대조 → 근거와 함께 답변"
+      },
+      "success": {
+        "en": "Answers using notes",
+        "ko": "메모 반영 답변"
+      },
+      "validation": {
+        "en": "Blind answer rating, 2 weeks",
+        "ko": "블라인드 답변 평가 2주"
+      },
+      "planTask": {
+        "id": "pm-notes-grounded-answers",
+        "en": "Ground each answer in the user's own notes",
+        "ko": "내 메모로 답변 근거 만들기",
+        "kind": "building",
+        "phase": 0,
+        "start": 12,
+        "end": 26,
+        "stepsEn": [
+          "Connect Topics and Notes to the answer step.",
+          "Show the note lines used under each answer.",
+          "Make prepared answers work with streaming transcription on."
+        ],
+        "stepsKo": [
+          "주제·메모를 답변 단계와 연결합니다.",
+          "답변 아래에 사용한 메모 줄을 표시합니다.",
+          "전사가 켜져도 준비 답변이 작동하게 합니다."
+        ]
+      },
+      "reviews": [
+        {
+          "quote": {
+            "en": "The response generation is so bad that it's better to answer it yourself than read this nonsense.",
+            "ko": "답변 품질이 너무 나빠서 읽느니 직접 답하는 편이 낫습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6a6b19062f197876f730112a",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "The AI endlessly repeats the same information & same responses to every question type.",
+            "ko": "AI가 어떤 질문에도 같은 정보와 같은 답변만 끝없이 반복합니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6af68eadaebe9c4b82a0ff6d",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "It sometimes responded too quickly, had difficulty recognizing when the interviewer had finished speaking.",
+            "ko": "면접관이 말을 마쳤는지 알아채지 못하고 너무 빨리 답한 적이 있습니다."
+          },
+          "source": "Trustpilot · 2/5",
+          "url": "https://www.trustpilot.com/reviews/6a5557560915af7a492020d5",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "Subscribed to the Max plan because they advertised access to the latest AI models. No latest models were available.",
+            "ko": "최신 AI 모델을 쓴다고 해서 맥스 플랜을 샀는데, 고를 수 있는 최신 모델이 없었습니다."
+          },
+          "source": "Trustpilot · 1/5",
+          "url": "https://www.trustpilot.com/reviews/6a7112ff44e274b3299181e2",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        },
+        {
+          "quote": {
+            "en": "The answers are very personalized too. They're actually relevant to the experience I put in.",
+            "ko": "답변이 아주 개인화되어 있고, 제가 입력한 경험과 실제로 맞습니다."
+          },
+          "source": "Trustpilot · 5/5",
+          "url": "https://www.trustpilot.com/reviews/6b0cfc2a46965bf4dff9e135",
+          "domain": "trustpilot.com",
+          "logo": "/brands/pm/logo-trustpilot-com.png"
+        }
+      ],
+      "opportunity": {
+        "heading": {
+          "en": "Answers from your own notes",
+          "ko": "내 메모로 만든 답변"
+        },
+        "problem": {
+          "en": "Answers sound generic and skip the user's own experience.",
+          "ko": "코파일럿 답변이 뻔한 말만 반복하고 올린 경험을 쓰지 않습니다."
+        },
+        "opportunity": {
+          "en": "Match each answer to saved notes and show the lines used.",
+          "ko": "저장한 메모에서 답을 찾고 근거 줄을 함께 보여 줍니다."
+        },
+        "detail": {
+          "en": "Reviewers say copilot answers repeat the same text whatever résumé they upload. With answers matched to saved notes and cited, they can sound like themselves.",
+          "ko": "리뷰를 보면 AI 답변이 이력서와 상관없이 같은 말만 반복한다고 합니다. 이에 따라, 저장한 메모로 답을 찾아 근거 줄을 보여 주는 해결책을 통해 내 경험을 담은 답변을 받을 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "Final Round AI",
+          "domain": "finalroundai.com",
+          "logo": ""
+        },
+        {
+          "name": "Verve AI",
+          "domain": "vervecopilot.com",
+          "logo": ""
+        },
+        {
+          "name": "LockedIn AI",
+          "domain": "lockedinai.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Grounded answers",
+            "ko": "내 경험 기반 답변"
+          },
+          "sub": {
+            "en": "answers built from saved notes",
+            "ko": "메모로 만든 답변"
+          },
+          "activity": {
+            "en": "Matches each question to the notes and past answers a user saved, then shows which lines the answer used.",
+            "ko": "면접 질문을 사용자가 저장한 메모·이력서·이전 답변과 맞춰 보고, 답변이 쓴 근거 줄을 보여 줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "note-match",
+            "name": {
+              "en": "Note matching",
+              "ko": "메모 대조"
+            },
+            "activity": {
+              "en": "Finds the three or four saved notes that best fit the question before the AI writes.",
+              "ko": "AI가 답을 쓰기 전에 질문과 가장 잘 맞는 메모 세네 개를 찾습니다."
+            },
+            "icon": "funnel"
+          },
+          {
+            "id": "source-lines",
+            "name": {
+              "en": "Source lines",
+              "ko": "근거 줄"
+            },
+            "activity": {
+              "en": "Shows the note lines behind each answer under the text so the user can keep or fix them.",
+              "ko": "답변 아래에 근거가 된 메모 줄을 보여 사용자가 고치게 합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "streaming-safe",
+            "name": {
+              "en": "Streaming-safe answers",
+              "ko": "전사 중 답변"
+            },
+            "activity": {
+              "en": "Keeps prepared answers working while streaming transcription is on.",
+              "ko": "실시간 전사가 켜져 있어도 준비한 답변이 작동하게 합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "weekly-topics",
+            "name": {
+              "en": "Topics on every plan",
+              "ko": "모든 플랜에 주제"
+            },
+            "activity": {
+              "en": "Lets weekly subscribers save notes and prepared answers, today monthly-only.",
+              "ko": "월간 전용인 메모·준비 답변 저장을 주간 이용자에게도 엽니다."
+            },
+            "icon": "wallet"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Cited answers from saved notes that work with streaming on.",
+              "ko": "전사가 켜져 있어도 저장한 메모로 근거 있는 답변을 만듭니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Week 2–4",
+              "ko": "2–4주차"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Your notes, cited",
+              "ko": "메모 인용"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Match each question to saved notes first",
+                  "ko": "답변 전 질문을 저장 메모와 대조"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Show the note lines used under each answer",
+                  "ko": "답변 아래에 쓴 메모 줄 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Prepared answers work with streaming on",
+                  "ko": "전사 켜짐에도 준비 답변 작동"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Import notes from a résumé file",
+                  "ko": "이력서 파일에서 메모 가져오기"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of answers that show a note line as their source.",
+              "ko": "답변 중 근거로 메모 줄을 하나 이상 보여 주는 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "4 in 5 answers cite a note",
+              "ko": "답변 5개 중 4개 근거 인용"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Cited answers",
+              "ko": "근거 있는 답변"
+            },
+            "cardDesc": {
+              "en": "One number, one rule",
+              "ko": "지표 하나, 규칙 하나"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "4 of 5 answers cite a note line",
+                  "ko": "5개 중 4개 답변에 메모 근거 표시"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Count only answers that show a source line",
+                  "ko": "근거 줄이 보인 답변만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Read it weekly next to answer rating",
+                  "ko": "주간 답변 평가와 함께 확인합니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Users rate answers from their own notes and a stranger's.",
+              "ko": "내 메모와 남의 메모로 받은 답변을 비교 평가합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2-week blind rating",
+              "ko": "2주 블라인드 평가"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Note swap test",
+              "ko": "메모 교체 실험"
+            },
+            "cardDesc": {
+              "en": "12 users, two note sets",
+              "ko": "사용자 12명, 메모 두 벌"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "12 users try their notes and a stranger's",
+                  "ko": "12명이 내 메모와 남의 메모로 연습"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "They rate which answers sound like them",
+                  "ko": "어느 답변이 자기처럼 들리는지 평가"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship when 9 of 12 pick their own notes",
+                  "ko": "9명이 내 메모 답변을 고르면 배포"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Long notes slow the answer down",
+              "ko": "메모가 길면 답변이 느려짐"
+            },
+            "fix": {
+              "en": "Match only the top four lines per question",
+              "ko": "질문마다 상위 4줄만 대조합니다"
+            }
+          },
+          {
+            "risk": {
+              "en": "Users paste private client details",
+              "ko": "고객 기밀 정보를 붙여넣음"
+            },
+            "fix": {
+              "en": "Warn before saving and mask names in lines",
+              "ko": "저장 전 경고하고 근거 줄 이름을 가립니다"
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "An answer arrives with the note lines it came from, so the user can trust it or correct it on the spot.",
+          "ko": "답변과 함께 근거가 된 메모 줄이 표시되어, 바로 믿거나 고칠 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A question arrives",
+              "ko": "질문 도착"
+            },
+            "description": {
+              "en": "The interviewer asks a question and the app looks through the notes, résumé lines and past answers the user saved.",
+              "ko": "면접관이 질문하면 앱이 사용자가 저장한 메모, 이력서 줄, 이전 답변을 찾아봅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Notes are matched or missing",
+              "ko": "메모 발견 여부"
+            },
+            "description": {
+              "en": "When four or more note lines fit, the answer is written from them and shows the lines underneath. When nothing fits, the app says so.",
+              "ko": "맞는 메모 줄이 네 개 이상이면 그것으로 답을 쓰고 아래에 근거를 보여 줍니다. 없으면 없다고 알려 줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Cited answer or plain answer",
+              "ko": "근거 답변 또는 일반 답변"
+            },
+            "description": {
+              "en": "The user reads the cited answer and keeps or edits it. With no note saved, one line is added and the next answer is cited; until then it has no source.",
+              "ko": "사용자가 근거 있는 답변을 읽고 고칩니다. 저장된 메모가 없으면 한 줄을 추가해 다음 답변부터 근거를 붙이고, 그전까지는 근거 없음으로 표시합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Question arrives",
+              "ko": "질문 도착"
+            },
+            "note": {
+              "en": "From mic or transcript",
+              "ko": "마이크·전사에서"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q1",
+            "type": "logic",
+            "label": {
+              "en": "Notes found?",
+              "ko": "메모 발견?"
+            },
+            "note": {
+              "en": "Best four saved lines",
+              "ko": "저장 메모 4줄"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Cited answer",
+              "ko": "근거 답변"
+            },
+            "note": {
+              "en": "Shows the lines used",
+              "ko": "근거 줄 표시"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Note index",
+              "ko": "메모 색인"
+            },
+            "note": {
+              "en": "Re-indexes the note",
+              "ko": "메모 다시 색인"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side1",
+            "type": "page",
+            "label": {
+              "en": "No notes yet",
+              "ko": "메모 없음"
+            },
+            "note": {
+              "en": "Asks for one line",
+              "ko": "한 줄 요청"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "side2",
+            "type": "action",
+            "label": {
+              "en": "Add a note",
+              "ko": "메모 추가"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "side3",
+            "type": "logic",
+            "label": {
+              "en": "Line saved?",
+              "ko": "저장됨?"
+            },
+            "note": {
+              "en": "Note usable now",
+              "ko": "메모 사용 가능"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "fallback",
+            "type": "page",
+            "label": {
+              "en": "Plain answer",
+              "ko": "일반 답변"
+            },
+            "note": {
+              "en": "Marked as no source",
+              "ko": "근거 없음 표시"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "q1"
+          },
+          {
+            "from": "q1",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "q1",
+            "to": "side1",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side1",
+            "to": "side2"
+          },
+          {
+            "from": "side2",
+            "to": "side3"
+          },
+          {
+            "from": "side2",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          },
+          {
+            "from": "side3",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "side3",
+            "to": "fallback",
+            "tone": "fail",
+            "mark": "no"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-notes-grounded-answers",
+          "name": {
+            "en": "Answers using notes",
+            "ko": "메모 반영률"
+          },
+          "activity": {
+            "en": "Share of answers that cite at least one saved note line.",
+            "ko": "저장한 메모 줄을 하나 이상 인용한 답변 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-citation-rate",
+            "name": {
+              "en": "Cited answer rate",
+              "ko": "근거 인용률"
+            },
+            "activity": {
+              "en": "Measure per answer how often a source line is shown underneath.",
+              "ko": "답변마다 근거 줄이 표시된 비율을 측정합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-edit-rate",
+            "name": {
+              "en": "Answer edits",
+              "ko": "답변 수정률"
+            },
+            "activity": {
+              "en": "Count how often users change an answer after seeing its source lines.",
+              "ko": "근거 줄을 본 뒤 답변을 고친 횟수를 셉니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "tr-streaming-on",
+            "name": {
+              "en": "Streaming-on answers",
+              "ko": "전사 켜짐 답변"
+            },
+            "activity": {
+              "en": "Track sessions with streaming transcription on that still use prepared answers.",
+              "ko": "전사가 켜진 세션에서 준비 답변이 쓰인 빈도를 봅니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "tr-ab-grounded",
+            "name": {
+              "en": "Grounded answers A/B",
+              "ko": "근거 답변 A/B"
+            },
+            "activity": {
+              "en": "Compare cited answers with plain ones on answer rating for two weeks.",
+              "ko": "근거 표시 답변과 일반 답변을 2주간 평가 점수로 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-weekly-report",
+            "name": {
+              "en": "Weekly answer report",
+              "ko": "주간 답변 리포트"
+            },
+            "activity": {
+              "en": "Email the team a short Friday note on citation and edit rates.",
+              "ko": "매주 금요일 인용률과 수정률을 팀에 메일로 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "checkedAt": "2026-12-30",
+  "contentPages": [
+    [
+      "Home - Interview preparation & real-time AI interview assistant",
+      "홈 - 면접 준비 및 실시간 AI 면접 어시스턴트",
+      "https://veilky.com/"
+    ],
+    [
+      "Pricing - Weekly $12, Monthly $39, 3 Months $99",
+      "요금제 - 주 $12, 월 $39, 3개월 $99",
+      "https://veilky.com/pricing"
+    ],
+    [
+      "Download Veilky for Windows (10/11 64-bit .exe)",
+      "Windows용 Veilky 다운로드(10/11 64비트 .exe)",
+      "https://veilky.com/download"
+    ],
+    [
+      "AI Interview Copilot for Windows",
+      "Windows용 AI 면접 코파일럿",
+      "https://veilky.com/resources/ai-interview-copilot"
+    ],
+    [
+      "Interview Practice with Chat and Saved Answers",
+      "채팅과 저장된 답변으로 하는 면접 연습",
+      "https://veilky.com/resources/interview-practice"
+    ],
+    [
+      "AI Mock Interview Practice for Your Target Role",
+      "지원 직무별 AI 모의 면접 연습",
+      "https://veilky.com/resources/mock-interview"
+    ],
+    [
+      "Coding Interview Assistant for Images and Code Reasoning",
+      "이미지와 코드 추론을 위한 코딩 면접 어시스턴트",
+      "https://veilky.com/resources/coding-interview-assistant"
+    ],
+    [
+      "Behavioral Interview Practice and STAR Answers",
+      "행동 면접 연습과 STAR 답변",
+      "https://veilky.com/resources/behavioral-interview-practice"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Parakeet AI",
+      "price": "—",
+      "free": [
+        "Real-time AI interview assistant (desktop, macOS/Windows) that suggests answers from your resume and job description; site claims 1.5M+ users and 10 free sessions. Traffic is 3.8x the 250K baseline; Vaneform lists 1.09M visits for 2026-10.",
+        "이력서·채용공고를 바탕으로 실시간 답변을 제시하는 AI 면접 어시스턴트(데스크톱). 사이트는 150만+ 사용자와 무료 10회 세션을 내세운다. 트래픽은 250K 기준의 3.8배."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.parakeet-ai.com/",
+      "note": [
+        "Real-time AI interview assistant (desktop, macOS/Windows) that suggests answers from your resume and job description; site claims 1.5M+ users and 10 free sessions. Traffic is 3.8x the 250K baseline; Vaneform lists 1.09M visits for 2026-10.",
+        "이력서·채용공고를 바탕으로 실시간 답변을 제시하는 AI 면접 어시스턴트(데스크톱). 사이트는 150만+ 사용자와 무료 10회 세션을 내세운다. 트래픽은 250K 기준의 3.8배."
+      ]
+    },
+    {
+      "name": "Cluely",
+      "price": "Free Starter; Pro $24.99/mo (billed annually, regular $66.99); Pro + Undetectability $79.99/mo (billed annually, regular $249.99)",
+      "free": [
+        "Undetectable AI notetaker and meeting/interview copilot; sells a tier that is hidden from screen-sharing software and claims 500,000+ users. 1.9x the baseline and the closest catch-up rival in the 1.5-3x band.",
+        "화면 공유에 잡히지 않는 '언디텍터블' AI 회의·면접 코파일럿. 무료 Starter와 화면 공유에 숨는 유료 티어를 팔고 50만+ 사용자를 내세운다. 250K 기준의 1.9배로 1.5~3배 구간의 핵심 추격 대상."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://cluely.com/pricing",
+      "note": [
+        "Undetectable AI notetaker and meeting/interview copilot; sells a tier that is hidden from screen-sharing software and claims 500,000+ users. 1.9x the baseline and the closest catch-up rival in the 1.5-3x band.",
+        "화면 공유에 잡히지 않는 '언디텍터블' AI 회의·면접 코파일럿. 무료 Starter와 화면 공유에 숨는 유료 티어를 팔고 50만+ 사용자를 내세운다. 250K 기준의 1.9배로 1.5~3배 구간의 핵심 추격 대상."
+      ]
+    },
+    {
+      "name": "Big Interview",
+      "price": "$39/mo Interview BootCamp (30-day); $99 Interview Accelerator (3 months); $299 Interview Pro (lifetime)",
+      "free": [
+        "Job-interview training platform with an AI interviewer simulator, VideoAI feedback and resume review; sold to job seekers, career centers and workforce agencies. 1.6x the baseline.",
+        "AI 면접 시뮬레이터, 영상 기반 피드백, 이력서 리뷰를 묶은 면접 훈련 플랫폼. 구직자·대학 취업센터·고용지원기관에 판매한다. 250K 기준의 1.6배."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.biginterview.com/pricing/personal",
+      "note": [
+        "Job-interview training platform with an AI interviewer simulator, VideoAI feedback and resume review; sold to job seekers, career centers and workforce agencies. 1.6x the baseline.",
+        "AI 면접 시뮬레이터, 영상 기반 피드백, 이력서 리뷰를 묶은 면접 훈련 플랫폼. 구직자·대학 취업센터·고용지원기관에 판매한다. 250K 기준의 1.6배."
+      ]
+    },
+    {
+      "name": "Yoodli",
+      "price": "Individual Pro $8/mo billed annually; Advanced $20/mo billed annually; free tier; team/enterprise per seat",
+      "free": [
+        "AI speech and interview coach (interview prep, public speaking, pitch practice) for individuals, plus roleplay analytics for teams. 1.3x the baseline.",
+        "개인용 AI 말하기·면접 코치(면접 연습, 발표, 피치)이자 팀용 롤플레이 분석 플랫폼. 250K 기준의 1.3배."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://yoodli.ai/pricing",
+      "note": [
+        "AI speech and interview coach (interview prep, public speaking, pitch practice) for individuals, plus roleplay analytics for teams. 1.3x the baseline.",
+        "개인용 AI 말하기·면접 코치(면접 연습, 발표, 피치)이자 팀용 롤플레이 분석 플랫폼. 250K 기준의 1.3배."
+      ]
+    },
+    {
+      "name": "LockedIn AI",
+      "price": "—",
+      "free": [
+        "AI interview assistant and meeting copilot: live answers while the question is asked, coding-interview help, online-assessment help, AI mock interviews, Windows/macOS desktop and iOS/Android apps. Pricing loads client-side and was not captured. 1.2x the baseline.",
+        "질문이 끝나기 전에 답변을 띄우는 AI 면접 어시스턴트·미팅 코파일럿. 코딩 면접 도우미, 온라인 평가 도움, AI 모의면접, Windows/macOS·iOS/Android 앱을 제공한다. 가격은 클라이언트에서 렌더링되어 확인하지 못했다. 250K 기준의 1.2배."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.lockedinai.com/pricing",
+      "note": [
+        "AI interview assistant and meeting copilot: live answers while the question is asked, coding-interview help, online-assessment help, AI mock interviews, Windows/macOS desktop and iOS/Android apps. Pricing loads client-side and was not captured. 1.2x the baseline.",
+        "질문이 끝나기 전에 답변을 띄우는 AI 면접 어시스턴트·미팅 코파일럿. 코딩 면접 도우미, 온라인 평가 도움, AI 모의면접, Windows/macOS·iOS/Android 앱을 제공한다. 가격은 클라이언트에서 렌더링되어 확인하지 못했다. 250K 기준의 1.2배."
+      ]
+    },
+    {
+      "name": "Final Round AI",
+      "price": "Free $0; Pro $25+/mo",
+      "free": [
+        "Interview CoPilot that hears live interview questions and privately suggests answers, with AI mock interviews, stealth mode and macOS/Windows apps; site claims 10M+ job seekers. 1.2x the baseline; search-heavy (56.8%) and down 23% MoM.",
+        "실제 면접 질문을 듣고 답변을 제안하는 인터뷰 코파일럿. AI 모의면접, 스텔스 모드, macOS/Windows 앱을 제공하고 1,000만+ 구직자를 내세운다. 250K 기준의 1.2배이며 검색 유입 비중 56.8%, 전월 대비 23% 감소."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.finalroundai.com/pricing",
+      "note": [
+        "Interview CoPilot that hears live interview questions and privately suggests answers, with AI mock interviews, stealth mode and macOS/Windows apps; site claims 10M+ job seekers. 1.2x the baseline; search-heavy (56.8%) and down 23% MoM.",
+        "실제 면접 질문을 듣고 답변을 제안하는 인터뷰 코파일럿. AI 모의면접, 스텔스 모드, macOS/Windows 앱을 제공하고 1,000만+ 구직자를 내세운다. 250K 기준의 1.2배이며 검색 유입 비중 56.8%, 전월 대비 23% 감소."
+      ]
+    },
+    {
+      "name": "StrataScratch",
+      "price": "Free $0; $24/mo; $11.58/mo billed annually ($139/yr); $289 lifetime",
+      "free": [
+        "Data-science and AI interview-prep platform (SQL/Python interview questions, AI credits). The only interview-prep rival found in the 0.70-0.90x band (0.74x the baseline).",
+        "SQL·Python 면접 문제와 AI 크레딧을 제공하는 데이터 사이언스·AI 면접 준비 플랫폼. 0.70~0.90배 구간에서 확인된 유일한 면접 준비 경쟁사(250K 기준 0.74배)."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.stratascratch.com/pricing",
+      "note": [
+        "Data-science and AI interview-prep platform (SQL/Python interview questions, AI credits). The only interview-prep rival found in the 0.70-0.90x band (0.74x the baseline).",
+        "SQL·Python 면접 문제와 AI 크레딧을 제공하는 데이터 사이언스·AI 면접 준비 플랫폼. 0.70~0.90배 구간에서 확인된 유일한 면접 준비 경쟁사(250K 기준 0.74배)."
+      ]
+    },
+    {
+      "name": "interviewing.io",
+      "price": "—",
+      "free": [
+        "Anonymous mock technical interviews with FAANG/ex-FAANG interviewers plus company interview guides for software engineers. 0.63x the baseline; closest smaller rival after the 0.70-0.90x band.",
+        "FAANG 출신 면접관과의 익명 모의 기술 면접과 기업별 면접 가이드를 제공하는 엔지니어용 면접 준비 플랫폼. 250K 기준 0.63배로, 0.70~0.90배 구간 다음으로 가까운 소형 경쟁사."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://interviewing.io/",
+      "note": [
+        "Anonymous mock technical interviews with FAANG/ex-FAANG interviewers plus company interview guides for software engineers. 0.63x the baseline; closest smaller rival after the 0.70-0.90x band.",
+        "FAANG 출신 면접관과의 익명 모의 기술 면접과 기업별 면접 가이드를 제공하는 엔지니어용 면접 준비 플랫폼. 250K 기준 0.63배로, 0.70~0.90배 구간 다음으로 가까운 소형 경쟁사."
+      ]
+    },
+    {
+      "name": "Interview Sidekick",
+      "price": "—",
+      "free": [
+        "Real-time AI interview assistant that feeds answers during coding, behavioral and technical interviews, plus AI mock interviews with a 22,000+ question bank; free tier plus 'Ultimate Sidekick' paid plan (prices rendered dynamically, not captured). Same product category as Veilky's live copilot; 0.35x the baseline.",
+        "코딩·행동·기술 면접 중 실시간 답변을 띄우는 AI 면접 어시스턴트. 2만2천+ 문제은행 기반 AI 모의면접도 제공한다. 무료 티어와 'Ultimate Sidekick' 유료 플랜이 있다(가격은 동적 렌더링으로 확인 못 함). Veilky의 실시간 코파일럿과 같은 제품군이며 250K 기준 0.35배."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://interviewsidekick.com/pricing",
+      "note": [
+        "Real-time AI interview assistant that feeds answers during coding, behavioral and technical interviews, plus AI mock interviews with a 22,000+ question bank; free tier plus 'Ultimate Sidekick' paid plan (prices rendered dynamically, not captured). Same product category as Veilky's live copilot; 0.35x the baseline.",
+        "코딩·행동·기술 면접 중 실시간 답변을 띄우는 AI 면접 어시스턴트. 2만2천+ 문제은행 기반 AI 모의면접도 제공한다. 무료 티어와 'Ultimate Sidekick' 유료 플랜이 있다(가격은 동적 렌더링으로 확인 못 함). Veilky의 실시간 코파일럿과 같은 제품군이며 250K 기준 0.35배."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "Veilky: Interview Practice & AI Assistance (Product Hunt launch)",
+        "Veilky: Interview Practice & AI Assistance (Product Hunt launch)"
+      ],
+      "url": "https://www.producthunt.com/products/veilky",
+      "note": [
+        "Veilky launch page shows 14 points, 12 followers and no user reviews; the only comment is from maker Miguel Chumillas asking for feedback (launch date 2026-10-27 per Nicheloom listing).",
+        "Veilky 런칭 페이지는 14포인트, 팔로워 12명, 사용자 리뷰 없음. 메이커 Miguel Chumillas의 피드백 요청 댓글 하나만 있음(런칭일은 Nicheloom 목록 기준 2026-10-27)."
+      ]
+    },
+    {
+      "title": [
+        "Show HN: SyntaxCue – local-first AI interview copilot (whisper.cpp and BYOK)",
+        "Show HN: SyntaxCue – local-first AI interview copilot (whisper.cpp and BYOK)"
+      ],
+      "url": "https://news.ycombinator.com/item?id=49738454",
+      "note": [
+        "Show HN for a local-first interview copilot using whisper.cpp and the user's own API key, a direct alternative to Veilky's Windows copilot.",
+        "whisper.cpp와 사용자 API 키를 쓰는 로컬 우선 면접 코파일럿 Show HN으로, Veilky의 윈도우 코파일럿과 직접 겹치는 대안."
+      ]
+    },
+    {
+      "title": [
+        "A desktop AI copilot for interview questions and coding screenshots",
+        "A desktop AI copilot for interview questions and coding screenshots"
+      ],
+      "url": "https://news.ycombinator.com/item?id=49295041",
+      "note": [
+        "Show HN for another desktop interview copilot handling questions and coding screenshots.",
+        "면접 질문과 코딩 스크린샷을 다루는 데스크톱 면접 코파일럿 Show HN."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/veilky",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/_veilky",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@veilky-app",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/veilky",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/jobs/5135314-ai-project-manager-remote",
+      "kind": [
+        "Hiring profile",
+        "채용 프로필"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Lead pricing with the weekly plan",
+        "가격 페이지에서 주간 요금제 앞세우기"
+      ],
+      "body": [
+        "Veilky's homepage argues other copilots sell months while Veilky starts at $12 a week, yet the pricing page badges the $39 monthly plan as Best Value with 25% off and gives the weekly plan no badge. The company's stated difference is low commitment, and the page does not frame it as the default.",
+        "Veilky 홈페이지는 다른 코파일럿이 몇 달치를 판다고 말하면서 Veilky는 주 12달러부터 시작한다고 강조합니다. 그러나 가격 페이지는 월 39달러 요금제에 25% 할인과 Best Value 배지를 붙이고 주간 요금제에는 배지가 없습니다. 회사가 내세우는 차별점은 부담 없는 기간인데 페이지는 그것을 기본값으로 보여 주지 않습니다."
+      ],
+      "hypothesis": [
+        "Framing the weekly plan as the default for one interview cycle will raise checkout starts per pricing-page visitor, mostly among first-time visitors.",
+        "주간 요금제를 면접 한 사이클용 기본 선택으로 보여 주면 가격 페이지 방문당 결제 시작이 늘고, 특히 첫 방문자에서 효과가 클 것입니다."
+      ],
+      "test": [
+        "A/B on /pricing for 14 days or 200 visitors per variant, 50/50: current layout versus a weekly-first headline and badge with the same three plans and prices.",
+        "가격 페이지에서 14일 또는 안별 200명 방문까지 50/50 A/B: 현재 배치와 주간 우선 헤드라인·배지(요금제 3개와 가격은 동일)를 비교합니다."
+      ],
+      "kpi": [
+        "Checkout starts per pricing-page visitor",
+        "가격 페이지 방문당 결제 시작 수"
+      ],
+      "guardrail": [
+        "Refunds and support tickets stay flat and the monthly plan share of checkouts falls no more than 10%.",
+        "환불·지원 문의가 늘지 않고 월간 요금제 결제 비중이 10% 이상 줄지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-weekly-framing"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "keywords": 3,
+        "competitors": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Guide buyers through their API key",
+        "구매자의 API 키 연결 안내"
+      ],
+      "body": [
+        "All three plans list the buyer's own OpenAI API key with no markup, so the first useful AI answer depends on a setup step Veilky does not control, and the public pages do not walk a new user through it.",
+        "세 요금제 모두 구매자 자신의 OpenAI API 키를 마크업 없이 요구합니다. 첫 AI 답변을 받으려면 Veilky가 통제하지 않는 설정 단계를 거쳐야 하는데, 공개 페이지에는 그 안내가 없습니다."
+      ],
+      "hypothesis": [
+        "A short first-run checklist that helps users connect an OpenAI key before the first session will lift the share of signups who finish a first session.",
+        "첫 세션 전에 OpenAI 키 연결을 안내하는 짧은 체크리스트를 주면 가입자 중 첫 세션을 마치는 비율이 오를 것입니다."
+      ],
+      "test": [
+        "A/B on new signups for 14 days or 500 signups, 50/50: current first run versus a three-step checklist (get key, paste it, run one question).",
+        "신규 가입자 대상 14일 또는 500명 규모 50/50 A/B: 현재 첫 실행 화면과 3단계 체크리스트(키 발급, 붙여넣기, 질문 1회)를 비교합니다."
+      ],
+      "kpi": [
+        "Share of signups completing a first session within 48 hours",
+        "가입 후 48시간 내 첫 세션 완료 비율"
+      ],
+      "guardrail": [
+        "API key support requests do not rise.",
+        "API 키 관련 문의가 늘지 않아야 합니다."
+      ],
+      "evidence": {
+        "reviewTopics": [
+          "pricing",
+          "setup"
+        ],
+        "keywords": 3,
+        "competitors": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Answer pricing searches with one comparison page",
+        "가격 비교 페이지 한 장으로 검색 답하기"
+      ],
+      "body": [
+        "Search suggestions for ai interview copilot lean toward free, open-source and browser-extension queries, while Veilky's seven resource pages describe features and none of its ten blog posts compares prices or alternatives.",
+        "ai interview copilot 검색 자동완성은 무료·오픈소스·브라우저 확장 쪽에 몰려 있습니다. Veilky의 리소스 페이지 7개는 기능만 설명하고 블로그 글 10개 중 가격이나 대안을 비교하는 글은 없습니다."
+      ],
+      "hypothesis": [
+        "One page that answers interview copilot pricing questions plainly will earn assistant citations and AI referral visits within 30 days.",
+        "인터뷰 코파일럿 가격 질문에 솔직하게 답하는 페이지 하나를 두면 30일 안에 AI 도우미 인용과 AI 유입이 생길 것입니다."
+      ],
+      "test": [
+        "Quasi-test over 30 days: publish one comparison page with a tagged link and compare its AI referral visits and assistant mentions with the existing resource pages.",
+        "30일 비교 관찰: 추적 링크를 단 비교 페이지 1장을 배포하고 기존 리소스 페이지와 AI 유입·AI 도우미 언급 횟수를 비교합니다."
+      ],
+      "kpi": [
+        "AI referral visits landing on the comparison page",
+        "비교 페이지로 들어온 AI 유입 방문"
+      ],
+      "guardrail": [
+        "Existing resource pages keep their impressions.",
+        "기존 리소스 페이지 노출 수가 유지돼야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "no-comparison-page"
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Test a three email onboarding",
+        "온보딩 이메일 3통 실험"
+      ],
+      "body": [
+        "A signup ends at a free account and a Windows installer download, while the how-to knowledge sits in blog posts about notes, always-on-top and typing simulation published between Nov 13 and Dec 1, 2026.",
+        "가입은 무료 계정과 윈도우 설치 파일 다운로드로 끝나고, 사용법은 2026년 11월 13일부터 12월 1일 사이에 올라온 노트·항상 위 표시·타이핑 시뮬레이션 블로그 글에 흩어져 있습니다."
+      ],
+      "hypothesis": [
+        "Three short emails carrying a new signup to a first practiced answer will raise the first-session rate against no email.",
+        "새 가입자를 첫 연습 답변까지 이끄는 짧은 이메일 3통을 보내면 미발송 대비 첫 세션 비율이 오를 것입니다."
+      ],
+      "test": [
+        "A/B on new signups for 14 days, 50/50: no email versus three emails on day 0, 2 and 5.",
+        "신규 가입자 대상 14일 50/50 A/B: 이메일 미발송과 0·2·5일차 이메일 3통을 비교합니다."
+      ],
+      "kpi": [
+        "First session within 7 days per signup",
+        "가입 후 7일 내 첫 세션 비율"
+      ],
+      "guardrail": [
+        "Unsubscribe rate stays under 2%.",
+        "수신거부율이 2% 미만이어야 합니다."
+      ],
+      "evidence": {
+        "keywords": 3
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Rewrite resource titles for search",
+        "리소스 페이지 제목 검색 최적화"
+      ],
+      "body": [
+        "Seven resource pages already cover terms from AI interview copilot to coding interview assistant, but search suggestions show the demand is phrased as free, open-source and extension queries. Titles decide whether those pages are shown at all.",
+        "리소스 페이지 7개가 AI interview copilot부터 coding interview assistant까지 다루지만, 검색 자동완성은 무료·오픈소스·확장 프로그램 질의로 표현됩니다. 제목이 노출 여부를 좌우합니다."
+      ],
+      "hypothesis": [
+        "Titles that open with the query each page answers will raise impressions and click-through for the same clusters within 28 days.",
+        "각 페이지가 답하는 검색어를 제목 앞에 두면 28일 안에 같은 클러스터의 노출과 클릭률이 오를 것입니다."
+      ],
+      "test": [
+        "Before and after over 28 days: update seven titles and meta descriptions, then compare Search Console impressions and CTR, with at least 500 impressions.",
+        "28일 전후 비교: 제목·메타 설명 7개를 바꾼 뒤 서치 콘솔 노출과 클릭률을 비교합니다. 최소 500회 노출을 기준으로 합니다."
+      ],
+      "kpi": [
+        "Search impressions and CTR per keyword cluster",
+        "키워드 클러스터별 검색 노출과 클릭률"
+      ],
+      "guardrail": [
+        "Average position drops no more than two places.",
+        "평균 순위가 2계단 이상 내려가지 않아야 합니다."
+      ],
+      "evidence": {
+        "keywords": 3,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Seed honest practice threads on Reddit",
+        "레딧에 솔직한 면접 준비 글 시딩"
+      ],
+      "body": [
+        "Search suggestions include ai interview copilot reddit, ai mock interview reddit and ai interview copilot review, so Reddit is where buyers go to check interview tools before paying.",
+        "검색 자동완성에 ai interview copilot reddit, ai mock interview reddit, ai interview copilot review가 있어 구매자가 결제 전에 인터뷰 도구를 확인하는 곳이 레딧임을 보여 줍니다."
+      ],
+      "hypothesis": [
+        "Weekly non-promotional practice threads with a tracked link will bring visits that sign up at a higher rate than direct traffic.",
+        "추적 링크가 포함된 주간 비홍보 준비 글은 직접 유입보다 가입 전환율이 높은 방문을 만들 것입니다."
+      ],
+      "test": [
+        "Four weekly threads over 28 days with a utm link; compare reddit visits and signup rate against direct and search visits.",
+        "28일간 매주 1건, utm 링크를 붙여 게시하고 레딧 유입의 방문·가입률을 직접·검색 유입과 비교합니다."
+      ],
+      "kpi": [
+        "Reddit visits and signup rate per visit",
+        "레딧 유입 방문 수와 방문당 가입률"
+      ],
+      "guardrail": [
+        "Posts stay up and follow each community's rules.",
+        "게시글이 삭제되지 않고 각 커뮤니티 규칙을 지켜야 합니다."
+      ],
+      "evidence": {
+        "keywords": 3,
+        "demand": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "veilky"
+    },
+    {
+      "id": "copilot",
+      "name": [
+        "Interview copilot",
+        "인터뷰 코파일럿"
+      ],
+      "color": "#3f6fd8",
+      "match": "interview copilot|interview assistant|ai interview|interview ai|live interview"
+    },
+    {
+      "id": "practice",
+      "name": [
+        "Practice and mock interviews",
+        "면접 연습·모의면접"
+      ],
+      "color": "#7a5bd6",
+      "match": "mock interview|interview practice|practice interview|behavioral interview|star method|interview questions|interview prep"
+    },
+    {
+      "id": "coding",
+      "name": [
+        "Coding interviews",
+        "코딩 면접"
+      ],
+      "color": "#c2812f",
+      "match": "coding interview|leetcode|coding assessment|system design|algorithm"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing and alternatives",
+        "가격·대안"
+      ],
+      "color": "#b4553f",
+      "match": "price|pricing|cost|cheap|free|alternative|vs|review"
+    },
+    {
+      "id": "platform",
+      "name": [
+        "Windows and privacy",
+        "윈도우·개인정보"
+      ],
+      "color": "#5d8aa8",
+      "match": "windows|desktop app|desktop|offline|privacy|private|local|download"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#94a3b8",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "copilot",
+    "practice",
+    "coding",
+    "pricing",
+    "platform",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

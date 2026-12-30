@@ -1,0 +1,80 @@
+{
+  "collectedAt": "2026-12-30",
+  "period": "2026-10",
+  "source": "https://vaneform.com/e/veilky-com",
+  "crosscheck": "https://www.similarweb.com/website/veilky.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 0,
+      "mom": 0
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      0
+    ],
+    [
+      "Direct",
+      "직접 방문",
+      0
+    ],
+    [
+      "Referrals",
+      "추천 유입",
+      0
+    ],
+    [
+      "Email",
+      "이메일",
+      0
+    ],
+    [
+      "Social",
+      "소셜",
+      0
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      0
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      0
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0
+    ]
+  ],
+  "countries": [],
+  "engagement": {
+    "durationSeconds": 0,
+    "pagesPerVisit": 0,
+    "bounceRate": 0
+  },
+  "funnelSource": "https://wellfound.com/jobs/5135314-ai-project-manager-remote",
+  "terms": "https://veilky.com/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/veilky.com/overview/"
+  },
+  "targets": {
+    "visits": 30000,
+    "bounceRate": 45,
+    "referralAI": 8
+  },
+  "baselineVisits": 0
+}

@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-30",
+  "source": "https://veilky.com",
+  "sourceRead": "2026-12-30T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 36.5,
+  "perkOpens": 12,
+  "registeredUsers": 36.5,
+  "livePerks": 3,
+  "monthlyVisitors": 0,
+  "monthlyOpens": 0,
+  "catalogueCount": 6,
+  "top": [],
+  "issues": [
+    {
+      "id": "byok-hidden-cost",
+      "severity": "high",
+      "url": "https://veilky.com/pricing",
+      "title": "Price excludes the OpenAI API key that every plan requires",
+      "titleKo": "모든 요금제가 요구하는 OpenAI API 키 비용이 가격에 빠져 있다",
+      "reproduce": "Open https://veilky.com/pricing and read the feature table (row 'OpenAI API key'), then open https://veilky.com/support and read FAQ 'How do I start using the app?'.",
+      "reproduceKo": "veilky.com/pricing의 기능 비교표에서 'OpenAI API key' 행을 확인하고, 이어서 veilky support FAQ의 'How do I start using the app?' 항목을 읽는다.",
+      "observed": "Every plan row shows 'OpenAI API key — Your own, no markup', and the support FAQ says: 'Choose a paid plan, download the app, and sign in... Add your OpenAI API key in the app settings to start getting AI answers.' The Terms add that the subscription 'covers application access, not OpenAI API charges'. No example or estimate of OpenAI cost appears anywhere on the pricing page.",
+      "observedKo": "모든 요금제 행에 'OpenAI API key — Your own, no markup'이 표시되고, 지원 FAQ는 '유료 요금제를 선택하고 앱을 내려받아 로그인한 뒤 설정에서 OpenAI API 키를 입력하면 AI 답변을 받을 수 있다'고 안내한다. 약관은 구독이 '앱 접근 권한만 덮고 OpenAI API 요금은 포함하지 않는다'고 밝힌다. 요금제 페이지 어디에도 OpenAI 비용 예시나 추정치가 없다.",
+      "impact": "A non-technical job seeker cannot tell what Veilky really costs per month (subscription plus OpenAI usage) and must create and fund an OpenAI API account before the product works at all. That is a large drop-off point versus copilots that bundle AI usage into a flat monthly price (Final Round AI Pro $25/mo, LockedIn AI, Cluely Pro).",
+      "impactKo": "비개발 구직자는 월 실제 비용(구독료+OpenAI 사용료)을 알 수 없고, 제품을 쓰기 전에 OpenAI API 계정을 만들고 결제 수단을 등록해야 한다. AI 사용료가 정액제에 포함된 경쟁사(Final Round AI Pro 월 $25, LockedIn AI, Cluely Pro)와 비교할 때 큰 이탈 지점이다.",
+      "recommendation": "Put an indicative OpenAI cost next to each plan (for example 'typical 4-week prep: about $X in OpenAI usage') and add a 60-second 'connect your key' onboarding check, or sell an optional all-inclusive credit plan alongside BYOK.",
+      "recommendationKo": "요금제마다 예상 OpenAI 사용료(예: '4주 준비 시 OpenAI 사용료 약 $X')를 함께 표시하고, 키 연결을 60초 안에 끝내는 온보딩 점검을 넣거나, BYOK와 별도로 사용료 포함 크레딧 요금제를 선택지로 제공하라.",
+      "screenshot": null
+    },
+    {
+      "id": "no-free-trial",
+      "severity": "high",
+      "url": "https://veilky.com/pricing",
+      "title": "No free plan or trial: users must pay before they can open the app",
+      "titleKo": "무료 플랜·체험판 없음: 앱을 열어보기 전에 결제해야 한다",
+      "reproduce": "Open https://veilky.com/pricing and https://veilky.com/support FAQ 'How do I start using the app?'. Compare with https://cluely.com/pricing and https://www.finalroundai.com/pricing.",
+      "reproduceKo": "veilky.com/pricing와 support FAQ의 'How do I start using the app?'를 확인하고, cluely.com/pricing·finalroundai.com/pricing과 비교한다.",
+      "observed": "Pricing lists only Weekly $12, Monthly $39 and 3 Months $99. The FAQ states the start path is 'Choose a paid plan, download the app, and sign in'. The homepage's 'Register for free' only creates an account; no free session, trial or money-back badge is shown on the pricing page. Rivals I checked show a free entry: Cluely 'Starter Free', Final Round AI 'Free $0', Parakeet AI '10 free sessions... No card needed', Huru 'Free for everyone', StrataScratch 'Free $0'.",
+      "observedKo": "요금제는 주 $12, 월 $39, 3개월 $99 세 가지뿐이다. FAQ는 시작 절차를 '유료 요금제 선택 → 앱 다운로드 → 로그인'으로 안내한다. 홈의 'Register for free'는 계정 생성만 뜻하며, 요금제 페이지에는 무료 세션·체험판·환불 보장 표시가 없다. 확인한 경쟁사들은 모두 무료 진입점을 둔다(Cluely 무료 Starter, Final Round AI Free $0, Parakeet AI 무료 10회·카드 불필요, Huru 무료, StrataScratch Free $0).",
+      "impact": "A first-time visitor has to pay $12 and set up an OpenAI API key before seeing a single AI answer, so the product cannot be evaluated risk-free. In a category where free tiers are the norm, this suppresses sign-up conversion from organic and social traffic.",
+      "impactKo": "첫 방문자는 AI 답변을 한 번 보기도 전에 $12를 결제하고 OpenAI API 키까지 설정해야 하므로 위험 없이 제품을 평가할 수 없다. 무료 티어가 표준인 카테고리에서 신규 가입 전환을 크게 떨어뜨린다.",
+      "recommendation": "Add a no-card free trial (for example 3 sessions or 24 hours of full access) and state the refund policy next to the plans; let users connect their OpenAI key and try one answer before the paywall.",
+      "recommendationKo": "카드 없는 무료 체험(예: 세션 3회 또는 24시간 전체 기능)을 추가하고 요금제 옆에 환불 정책을 명시하라. 사용자가 OpenAI 키를 연결해 답변을 한 번 체험한 뒤 결제하도록 배치하라.",
+      "screenshot": null
+    },
+    {
+      "id": "practice-vs-live-positioning",
+      "severity": "medium",
+      "url": "https://veilky.com/",
+      "title": "'Private interview practice assistant' copy sits beside a live-interview headline and typing simulation",
+      "titleKo": "'비공개 면접 연습 어시스턴트' 문구가 실전 면접용 헤드라인·타이핑 시뮬레이션과 충돌한다",
+      "reproduce": "Open https://veilky.com/ and compare the browser title/meta description ('real-time AI interview assistant'), the hero ('get real-time help during interviews') and the 'What is Veilky?' paragraph ('a private interview practice assistant'). Then read https://veilky.com/terms ('provided solely for educational purposes and interview practice') and the support FAQ 'What is simulated typing?'.",
+      "reproduceKo": "veilky.com 홈에서 브라우저 제목·메타 설명('real-time AI interview assistant'), 히어로 문구('실제 면접 중 실시간 도움')와 'What is Veilky?' 문단('비공개 면접 연습 어시스턴트')을 비교한다. 이어서 약관('교육 및 면접 연습 목적으로만 제공')과 support FAQ의 'What is simulated typing?' 항목을 읽는다.",
+      "observed": "The homepage title and OG text say 'real-time AI interview assistant' and 'get real-time help during interviews', while the 'What is Veilky?' block calls it 'a private interview practice assistant'. The Terms say Veilky is 'provided solely for educational purposes and interview practice. It is not intended for undisclosed or unauthorized assistance during interviews.' Yet the support FAQ describes simulated typing as making text pasted from Veilky 'appear as though a person is typing it, rather than arriving all at once through a normal paste', and a resource page is titled 'AI Interview Copilot' with a section on 'permitted live use'.",
+      "observedKo": "홈 제목과 OG 문구는 '실시간 AI 면접 어시스턴트', '실제 면접 중 실시간 도움'을 말하지만 'What is Veilky?' 블록은 '비공개 면접 연습 어시스턴트'라고 소개한다. 약관은 Veilky가 '교육 및 면접 연습 목적으로만 제공되며, 알리지 않은 면접 지원 용도가 아니다'라고 못 박는다. 반면 지원 FAQ는 시뮬레이티드 타이핑이 Veilky에서 복사한 텍스트를 '일반 붙여넣기가 아니라 사람이 입력하는 것처럼' 보이게 한다고 설명하고, 리소스 페이지 제목은 'AI Interview Copilot'이며 '허용되는 실전 사용' 섹션을 둔다.",
+      "impact": "Buyers cannot tell whether Veilky is an ethical rehearsal tool or a stealth aid for live interviews, which weakens trust for the practice audience and creates policy risk for the live audience (employers and assessment providers ban undisclosed AI help). Messaging that leans on 'not being noticed' (simulated typing) can also get ads and payment accounts flagged.",
+      "impactKo": "구매자는 Veilky가 윤리적인 연습 도구인지 실전 면접용 몰래 쓰는 도구인지 구분할 수 없다. 연습 목적 사용자에게는 신뢰가 떨어지고, 실전 사용자에게는 정책 리스크(기업·평가기관의 미고지 AI 사용 금지)가 생긴다. '들키지 않기'(타이핑 시뮬레이션)에 기대는 메시지는 광고·결제 계정 제재 위험도 있다.",
+      "recommendation": "Pick one primary story (prepare and rehearse with AI) and make 'live use where the interviewer permits it' an explicitly secondary, consent-framed section; rename simulated typing to something outcome-based (e.g. 'natural paste pacing') or gate its marketing copy behind the consent disclaimer.",
+      "recommendationKo": "주 메시지를 하나로 정하고('AI로 면접을 준비하고 연습한다'), 실전 사용은 '면접관이 허용하는 경우'라는 동의 기반 섹션으로 명확히 분리하라. 시뮬레이티드 타이핑은 결과 중심 이름(예: '자연스러운 입력 페이스')으로 바꾸거나 동의 고지 뒤에서만 홍보하라.",
+      "screenshot": null
+    },
+    {
+      "id": "windows-only",
+      "severity": "medium",
+      "url": "https://veilky.com/download",
+      "title": "The only download is a Windows 10/11 64-bit .exe",
+      "titleKo": "다운로드가 Windows 10/11 64비트 .exe 하나뿐이다",
+      "reproduce": "Open https://veilky.com/download.",
+      "reproduceKo": "veilky.com/download 페이지를 연다.",
+      "observed": "The download page shows a single card: 'Windows — Windows 10 / 11 (64-bit) — Download .exe'. No macOS, web, iOS or Android option, waitlist or release date is offered. The compared copilots ship other platforms: Final Round AI 'Download the app for macOS and Windows', LockedIn AI 'Desktop App — Windows and macOS' and 'Mobile App — iOS and Android', Interview Sidekick a 'Desktop App'.",
+      "observedKo": "다운로드 페이지에는 'Windows — Windows 10 / 11 (64비트) — Download .exe' 카드 하나만 있다. macOS·웹·iOS·Android 옵션이나 대기자 명단, 출시 예정일 안내가 없다. 비교한 코파일럿들은 다른 플랫폼을 함께 제공한다(Final Round AI macOS·Windows, LockedIn AI Windows·macOS 데스크톱과 iOS·Android 모바일, Interview Sidekick 데스크톱 앱).",
+      "impact": "Mac users, a large share of the tech and product candidates the copy targets, cannot use Veilky at all and leave without any way for the company to capture them.",
+      "impactKo": "카피가 겨냥하는 개발·프로덕트 지원자 중 적지 않은 비중인 Mac 사용자는 Veilky를 아예 쓸 수 없고, 회사가 이들을 붙잡을 방법도 없이 이탈한다.",
+      "recommendation": "Add a 'Windows only for now — join the macOS waitlist' block with an email capture on /download, and state the macOS/web roadmap on the pricing page.",
+      "recommendationKo": "다운로드 페이지에 '현재 Windows 전용 — macOS 대기자 등록' 블록을 두고 이메일을 수집하며, 요금제 페이지에 macOS·웹 로드맵을 밝혀라.",
+      "screenshot": null
+    },
+    {
+      "id": "best-value-badge",
+      "severity": "low",
+      "url": "https://veilky.com/pricing",
+      "title": "'Best Value' badge is on Monthly even though 3 Months is cheaper per month",
+      "titleKo": "'Best Value' 배지가 월간에 붙어 있지만 3개월이 월 환산 더 싸다",
+      "reproduce": "Open https://veilky.com/ (pricing section) and https://veilky.com/pricing and compare the badge on Monthly ($39, '25% off') with the Every 3 Months card ($99, '36.5% off').",
+      "reproduceKo": "veilky.com 홈의 요금 섹션과 veilky.com/pricing를 열어, 'Best value' 배지가 붙은 Monthly($39, 25% 할인)와 Every 3 Months($99, 36.5% 할인) 카드를 비교한다.",
+      "observed": "Both pages tag Monthly ('$39 / 25% off') as 'Best value'/'Best Value', while Every 3 Months is '$99 / 36.5% off', i.e. $33 per month versus $39. In the comparison table the Weekly column is simply blank between 'Always on top of other apps' and 'Sessions', without a 'not included' marker for advanced settings, simulated typing, Topics and Notes (the support FAQ is where those exclusions are stated).",
+      "observedKo": "두 페이지 모두 Monthly($39, 25% 할인)에 'Best value'/'Best Value' 배지를 붙였지만 Every 3 Months는 $99(36.5% 할인)로 월 환산 $33이라 $39보다 싸다. 기능 비교표에서는 Weekly 열이 'Always on top of other apps'와 'Sessions' 사이가 그냥 비어 있어, 고급 설정·시뮬레이티드 타이핑·Topics·Notes가 제외된다는 표시가 없다(제외 사실은 지원 FAQ에만 있다).",
+      "impact": "The cheapest-per-month plan carries no badge, so the price anchor is muddled and buyers may overlook the 3-month plan or distrust the badge; blank Weekly cells read as included and can turn into feature complaints after purchase.",
+      "impactKo": "월 환산으로 가장 싼 요금제가 배지를 받지 못해 가격 앵커가 흐려지고, 사용자가 3개월 플랜의 가치를 놓치거나 배지가 부정확하다고 느낄 수 있다. 비교표의 빈칸은 포함으로 읽혀 Weekly 구매 후 기능 불만으로 이어질 수 있다.",
+      "recommendation": "Move 'Best Value' to the 3 Months plan or label it 'Most Popular' on Monthly, and mark excluded Weekly features with a dash/'Not included' in the comparison table.",
+      "recommendationKo": "'Best Value'를 3개월 플랜으로 옮기거나 Monthly에는 '가장 인기'로 바꾸고, 비교표의 Weekly 제외 기능에는 '미포함' 표시를 넣어라.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "Max prepay discount",
+      "labelKo": "최대 선결제 할인율",
+      "display": "36.5% off",
+      "value": 36.5,
+      "sourceUrl": "https://veilky.com/pricing",
+      "quote": "Every 3 Months $99 | 36.5% off"
+    },
+    {
+      "label": "Starting price",
+      "labelKo": "시작 요금",
+      "display": "$12/week",
+      "value": 12,
+      "sourceUrl": "https://veilky.com/",
+      "quote": "Veilky starts at only $12/week."
+    },
+    {
+      "label": "Paid plans",
+      "labelKo": "유료 요금제 수",
+      "display": "3 plans: $12/week, $39/month, $99/3 months",
+      "value": 3,
+      "sourceUrl": "https://veilky.com/pricing",
+      "quote": "Weekly $12 / Monthly $39 (25% off) / Every 3 Months $99 (36.5% off)"
+    },
+    {
+      "label": "Third-party analytics trackers",
+      "labelKo": "제3자 분석 트래커",
+      "display": "0",
+      "value": 0,
+      "sourceUrl": "https://veilky.com/privacy",
+      "quote": "The website does not currently use third-party analytics tracking."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "Max prepay discount",
+    "registeredUsersKo": "최대 선결제 할인율",
+    "perkOpensEn": "Starting price",
+    "perkOpensKo": "시작 요금",
+    "livePerksEn": "Paid plans",
+    "livePerksKo": "유료 요금제 수",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

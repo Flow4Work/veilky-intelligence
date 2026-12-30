@@ -1,0 +1,2628 @@
+{
+  "proposals": [
+    {
+      "id": "fix-it-before-ticket",
+      "topic": {
+        "en": "Self-service fixes",
+        "ko": "셀프 해결"
+      },
+      "title": {
+        "en": "Fix it in the app before you ask",
+        "ko": "문의 전에 앱에서 해결"
+      },
+      "problem": {
+        "en": "When a session fails, users get a looping help bot and wait days for a fix they could make themselves.",
+        "ko": "세션이 실패하면 같은 말만 반복하는 봇과 며칠의 대기를 견뎌야 합니다."
+      },
+      "feature": {
+        "en": "An error card that names the cause and gives one button to fix it in place.",
+        "ko": "원인(요금제·키·마이크)을 알려 주고 그 자리에서 고치는 버튼을 붙입니다."
+      },
+      "how": [
+        {
+          "en": "When a session fails, read the real error code and match it to one known cause.",
+          "ko": "세션이 실패하면 실제 오류 코드를 읽어 알려진 원인 하나와 맞춥니다."
+        },
+        {
+          "en": "Show the cause and a single fix button on the card, such as paste a new key.",
+          "ko": "카드에 원인과 새 키 넣기 같은 고침 버튼 하나를 보여 줍니다."
+        }
+      ],
+      "flow": {
+        "en": "Error → Cause named → One-tap fix",
+        "ko": "오류 → 원인 표시 → 한 번에 고치기"
+      },
+      "success": {
+        "en": "Errors fixed in app",
+        "ko": "앱 내 해결률"
+      },
+      "validation": {
+        "en": "Fix-card test, 2 weeks",
+        "ko": "고침 카드 실험 2주"
+      },
+      "planTask": {
+        "id": "pm-fix-it-before-ticket",
+        "en": "Add an in-app fix card for the ten most common errors",
+        "ko": "자주 나는 오류 10개에 고침 카드 추가",
+        "kind": "building",
+        "phase": 0,
+        "start": 14,
+        "end": 28,
+        "stepsEn": [
+          "Collect the top ten error messages users write to support about.",
+          "Write a plain cause and one fix button for each.",
+          "Show the card instead of the raw error in the app."
+        ],
+        "stepsKo": [
+          "지원 문의가 많은 오류 열 개를 모읍니다.",
+          "오류마다 쉬운 원인 설명과 고침 버튼을 만듭니다.",
+          "앱에서 원시 오류 대신 카드를 보여 줍니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Fix it without support",
+          "ko": "문의 없이 해결"
+        },
+        "problem": {
+          "en": "A failed session becomes a bot loop and days of waiting.",
+          "ko": "세션이 실패하면 반복 봇과 며칠의 대기가 이어집니다."
+        },
+        "opportunity": {
+          "en": "An error card names the cause and gives one fix button.",
+          "ko": "오류 카드가 원인을 알려 주고 고치는 버튼 하나를 줍니다."
+        },
+        "detail": {
+          "en": "Users posted that support is an AI bot that loops the same instructions. With an error card naming the cause and a fix, they can return to practice in a minute.",
+          "ko": "유저들은 지원이 같은 안내만 반복하는 AI봇이라고 게시했습니다. 이에 따라, 오류 원인과 고침 버튼을 한 화면에 보여 주는 해결책을 통해 문의 없이 1분 만에 연습을 이어갈 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-wrench.svg",
+      "competitors": [
+        {
+          "name": "Final Round AI",
+          "domain": "finalroundai.com",
+          "logo": ""
+        },
+        {
+          "name": "LockedIn AI",
+          "domain": "lockedinai.com",
+          "logo": ""
+        },
+        {
+          "name": "Cluely",
+          "domain": "cluely.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Fix it in the app",
+            "ko": "앱에서 고치기"
+          },
+          "sub": {
+            "en": "the user back at practice",
+            "ko": "연습으로 돌아가기"
+          },
+          "activity": {
+            "en": "Reads the real error when a session fails, names the cause in plain words and puts a fix button on the card.",
+            "ko": "세션이 실패하면 실제 오류를 읽어 원인을 쉬운 말로 알려 주고, 카드에 고침 버튼 하나를 답니다."
+          }
+        },
+        "children": [
+          {
+            "id": "error-map",
+            "name": {
+              "en": "Error map",
+              "ko": "오류 지도"
+            },
+            "activity": {
+              "en": "Lists the ten most common errors with one cause and one fix for each.",
+              "ko": "자주 나는 오류 열 개와 각각의 원인·고침을 정리합니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "fix-card",
+            "name": {
+              "en": "Fix card",
+              "ko": "고침 카드"
+            },
+            "activity": {
+              "en": "Replaces the raw error with a card that names the cause and offers one fix button.",
+              "ko": "원시 오류 대신 원인과 고침 버튼 하나를 담은 카드를 보여 줍니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "key-paste",
+            "name": {
+              "en": "Key paste link",
+              "ko": "키 붙여넣기"
+            },
+            "activity": {
+              "en": "Opens the settings field and the OpenAI key page in one step when the key is the cause.",
+              "ko": "원인이 키면 설정 칸과 OpenAI 키 페이지를 한 번에 엽니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "fix-logged",
+            "name": {
+              "en": "Fixed sessions",
+              "ko": "해결된 세션"
+            },
+            "activity": {
+              "en": "Records each fixed session so the team can see which card helped.",
+              "ko": "고쳐진 세션을 기록해 어떤 카드가 도움이 됐는지 봅니다."
+            },
+            "icon": "chart"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "Ten error cards with a cause and a single fix button each.",
+              "ko": "오류 카드 열 개와 각각의 원인·고침 버튼입니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Week 2–4",
+              "ko": "2–4주차"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Named errors",
+              "ko": "오류 이름 표시"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Top ten errors get a plain cause",
+                  "ko": "흔한 오류 10개에 쉬운 원인 설명"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One fix button on every card",
+                  "ko": "카드마다 고침 버튼 하나"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "A fixed session is logged",
+                  "ko": "고쳐진 세션 기록"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "A live chat fallback on the card",
+                  "ko": "카드에서 상담 연결"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of error cards after which the session runs normally.",
+              "ko": "오류 카드가 뜬 뒤 세션이 정상 작동한 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "3 in 5 cards fixed",
+              "ko": "카드 5개 중 3개 해결"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Card fix rate",
+              "ko": "카드 해결률"
+            },
+            "cardDesc": {
+              "en": "One number, one rule",
+              "ko": "지표 하나, 규칙 하나"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "3 of 5 error cards end in a working session",
+                  "ko": "카드 5개 중 3개가 해결로 이어짐"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Count only cards the user acted on",
+                  "ko": "사용자가 눌러 본 카드만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Read weekly with ticket volume",
+                  "ko": "주간 문의 수와 함께 확인합니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Trigger the top five errors for ten users and watch them.",
+              "ko": "사용자 10명에게 흔한 오류 다섯 개를 일으켜 행동을 봅니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2-week fix-card test",
+              "ko": "2주 고침 카드 실험"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Broken-key test",
+              "ko": "키 오류 실험"
+            },
+            "cardDesc": {
+              "en": "10 users, two messages",
+              "ko": "사용자 10명, 문구 두 가지"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Ten users hit the five most common errors",
+                  "ko": "사용자 10명이 흔한 오류 5개 경험"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Half see the card, half the old message",
+                  "ko": "절반은 카드, 절반은 기존 메시지"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship when card users finish 2x as often",
+                  "ko": "카드 사용자가 2배 자주 끝내면 배포"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Wrong cause shown on a card",
+              "ko": "카드에 잘못된 원인이 표시됨"
+            },
+            "fix": {
+              "en": "Show a second option when the first fix fails",
+              "ko": "첫 고침이 안 되면 다른 원인을 보여 줍니다"
+            }
+          },
+          {
+            "risk": {
+              "en": "Users skip the card and email us",
+              "ko": "카드를 건너뛰고 문의함"
+            },
+            "fix": {
+              "en": "Keep the support email one click away",
+              "ko": "카드에 지원 메일을 한 번에 열 수 있게 둡니다"
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A user whose session failed sees what went wrong and one button that fixes it, without writing to support.",
+          "ko": "세션이 실패한 사용자가 무엇이 잘못됐는지 보고 버튼 하나로 고친 뒤, 문의 없이 돌아갑니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A session fails",
+              "ko": "세션 실패"
+            },
+            "description": {
+              "en": "The app hits an error, such as a rejected key or a plan that is not active, and instead of a raw message it opens an error card.",
+              "ko": "앱이 키 거부나 비활성 요금제 같은 오류를 만나면 원시 메시지 대신 오류 카드를 엽니다."
+            }
+          },
+          {
+            "title": {
+              "en": "The cause is named",
+              "ko": "원인 표시"
+            },
+            "description": {
+              "en": "The card matches the error code to one known cause and offers a single button, such as pasting a new OpenAI key.",
+              "ko": "카드가 오류 코드를 알려진 원인 하나와 맞추고, 새 OpenAI 키 붙여넣기 같은 버튼 하나를 제시합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Fixed or handed on",
+              "ko": "해결 또는 연결"
+            },
+            "description": {
+              "en": "If the fix works the session resumes and the fix is logged. If it does not, the card offers the human request path instead of the looping bot.",
+              "ko": "고침이 되면 세션이 이어지고 기록이 남습니다. 안 되면 반복 봇 대신 사람에게 요청하는 길을 안내합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Session fails",
+              "ko": "세션 실패"
+            },
+            "note": {
+              "en": "Error code caught",
+              "ko": "오류 코드 감지"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q1",
+            "type": "logic",
+            "label": {
+              "en": "Known error?",
+              "ko": "알려진 오류?"
+            },
+            "note": {
+              "en": "Matches error map",
+              "ko": "오류 지도와 대조"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Session resumes",
+              "ko": "세션 재개"
+            },
+            "note": {
+              "en": "Fix logged",
+              "ko": "고침 기록"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Error map",
+              "ko": "오류 지도"
+            },
+            "note": {
+              "en": "Looks up the code",
+              "ko": "코드 조회"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side1",
+            "type": "page",
+            "label": {
+              "en": "Error card",
+              "ko": "오류 카드"
+            },
+            "note": {
+              "en": "Cause and fix button",
+              "ko": "원인·고침 버튼"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "side2",
+            "type": "action",
+            "label": {
+              "en": "Tap the fix",
+              "ko": "고침 실행"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "side3",
+            "type": "logic",
+            "label": {
+              "en": "Fixed?",
+              "ko": "해결됨?"
+            },
+            "note": {
+              "en": "Retest passes",
+              "ko": "재시험 통과"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "fallback",
+            "type": "page",
+            "label": {
+              "en": "Ask a person",
+              "ko": "사람에게 요청"
+            },
+            "note": {
+              "en": "One-day reply",
+              "ko": "하루 안 응답"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "q1"
+          },
+          {
+            "from": "q1",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "q1",
+            "to": "side1",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side1",
+            "to": "side2"
+          },
+          {
+            "from": "side2",
+            "to": "side3"
+          },
+          {
+            "from": "side2",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          },
+          {
+            "from": "side3",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "side3",
+            "to": "fallback",
+            "tone": "fail",
+            "mark": "no"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-fix-it-before-ticket",
+          "name": {
+            "en": "Errors fixed in app",
+            "ko": "앱 내 해결률"
+          },
+          "activity": {
+            "en": "Share of error cards that end in a working session.",
+            "ko": "오류 카드가 문의 없이 작동하는 세션으로 이어진 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-cards-shown",
+            "name": {
+              "en": "Fix cards shown",
+              "ko": "고침 카드 표시"
+            },
+            "activity": {
+              "en": "Count every error card the app shows and which error it names.",
+              "ko": "앱이 보여 준 카드 수와 오류 종류를 셉니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-card-fixed",
+            "name": {
+              "en": "Cards that fixed it",
+              "ko": "카드로 해결"
+            },
+            "activity": {
+              "en": "Log a fix when the next test in the same step passes.",
+              "ko": "같은 단계의 다음 시험이 통과하면 해결로 기록합니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "tr-tickets",
+            "name": {
+              "en": "Support tickets",
+              "ko": "지원 문의"
+            },
+            "activity": {
+              "en": "Compare weekly tickets about errors with cards shown.",
+              "ko": "오류 관련 주간 문의 수를 카드 표시 수와 비교합니다."
+            },
+            "icon": "funnel"
+          },
+          {
+            "id": "tr-ab-card",
+            "name": {
+              "en": "Card wording A/B",
+              "ko": "카드 문구 A/B"
+            },
+            "activity": {
+              "en": "Compare two cause wordings on fix rate for two weeks.",
+              "ko": "원인 문구 두 가지를 2주간 해결률로 비교합니다."
+            },
+            "icon": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "named-human-reply",
+      "topic": {
+        "en": "Human support",
+        "ko": "사람 지원"
+      },
+      "title": {
+        "en": "A named person answers in one day",
+        "ko": "하루 안에 사람이 답합니다"
+      },
+      "problem": {
+        "en": "Users with billing problems trade emails with a bot for days and never reach a person.",
+        "ko": "접속·결제 문제를 겪는 사용자가 며칠을 봇과 메일만 주고받고 사람을 만나지 못합니다."
+      },
+      "feature": {
+        "en": "Every ticket goes to a named person with a one-business-day reply promise shown inside the app.",
+        "ko": "모든 문의를 앱 안에 표시된 하루 응답 약속과 함께 담당자에게 배정합니다."
+      },
+      "how": [
+        {
+          "en": "Assign each ticket to a named person and show who it is and when they reply.",
+          "ko": "문의마다 담당자를 정하고 이름과 예상 응답 시간을 보여 줍니다."
+        },
+        {
+          "en": "Let the person refund or extend a plan in one screen so a fix ends the thread.",
+          "ko": "담당자가 한 화면에서 환불·연장을 처리해 고침으로 대화를 끝냅니다."
+        }
+      ],
+      "flow": {
+        "en": "Ticket opened → Named owner → Reply in one day",
+        "ko": "문의 접수 → 담당자 배정 → 하루 안 답변"
+      },
+      "success": {
+        "en": "Tickets answered in a day",
+        "ko": "하루 내 응답률"
+      },
+      "validation": {
+        "en": "Reply-promise pilot, 2 weeks",
+        "ko": "응답 약속 파일럿 2주"
+      },
+      "planTask": {
+        "id": "pm-named-human-reply",
+        "en": "Promise a named human reply within one business day",
+        "ko": "하루 안 사람이 답하는 지원 약속 만들기",
+        "kind": "building",
+        "phase": 0,
+        "start": 16,
+        "end": 30,
+        "stepsEn": [
+          "Name the person who owns each new ticket.",
+          "Show the owner and reply time inside the ticket card.",
+          "Give that person a one-screen refund and plan change tool."
+        ],
+        "stepsKo": [
+          "새 문의마다 담당자를 지정합니다.",
+          "문의 카드에 담당자와 응답 시간을 표시합니다.",
+          "담당자가 한 화면에서 환불·플랜 변경을 하게 합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "A person, not a bot",
+          "ko": "봇이 아닌 사람"
+        },
+        "problem": {
+          "en": "Tickets bounce through a bot with no person in reach.",
+          "ko": "문의가 며칠을 봇만 돌고 사람에게 닿지 않습니다."
+        },
+        "opportunity": {
+          "en": "A named owner and a one-day reply promise on every ticket.",
+          "ko": "모든 문의에 담당자와 하루 응답 약속을 답니다."
+        },
+        "detail": {
+          "en": "Users posted that support is an AI bot repeating the same instructions. With a named owner on every ticket, they can reach someone who can refund or unlock.",
+          "ko": "유저들은 사람은 없고 같은 안내만 반복하는 AI봇뿐이라고 게시했습니다. 이에 따라, 문의마다 담당자와 하루 응답 약속을 두는 해결책을 통해 환불을 맡을 사람에게 닿을 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-rocket.svg",
+      "competitors": [
+        {
+          "name": "Final Round AI",
+          "domain": "finalroundai.com",
+          "logo": ""
+        },
+        {
+          "name": "LockedIn AI",
+          "domain": "lockedinai.com",
+          "logo": ""
+        },
+        {
+          "name": "Cluely",
+          "domain": "cluely.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "A named human reply",
+            "ko": "사람이 답하는 지원"
+          },
+          "sub": {
+            "en": "a person who can refund",
+            "ko": "환불을 맡을 사람"
+          },
+          "activity": {
+            "en": "Gives every ticket a named owner, shows the reply time in the app and hands that owner a refund tool.",
+            "ko": "모든 문의에 담당자를 붙이고 응답 시간을 앱에 보여 주며, 담당자에게 환불 도구를 줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "owner-assign",
+            "name": {
+              "en": "Owner assign",
+              "ko": "담당자 배정"
+            },
+            "activity": {
+              "en": "Assigns each new ticket to a named person at the start of the day.",
+              "ko": "새 문의를 시작할 때 담당자에게 배정합니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "reply-clock",
+            "name": {
+              "en": "Reply clock",
+              "ko": "응답 시계"
+            },
+            "activity": {
+              "en": "Shows the owner name and the one-business-day deadline on the ticket card.",
+              "ko": "문의 카드에 담당자 이름과 하루 마감 시각을 표시합니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "refund-screen",
+            "name": {
+              "en": "Refund screen",
+              "ko": "환불 화면"
+            },
+            "activity": {
+              "en": "Lets the owner refund a charge or extend a plan from one screen.",
+              "ko": "담당자가 한 화면에서 환불하거나 플랜을 연장합니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "reply-mail",
+            "name": {
+              "en": "Reply email",
+              "ko": "답변 메일"
+            },
+            "activity": {
+              "en": "Sends the reply from the owner's name with the fix already applied.",
+              "ko": "고침을 적용한 뒤 담당자 이름으로 답변 메일을 보냅니다."
+            },
+            "integration": "gmail"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A named owner, a visible reply time and a refund tool.",
+              "ko": "담당자 이름, 보이는 응답 시간, 한 화면 환불 도구입니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Week 3–5",
+              "ko": "3–5주차"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Owner on tickets",
+              "ko": "문의 담당자"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Each ticket shows its owner's name",
+                  "ko": "문의마다 담당자 이름 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "One-business-day reply time in the app",
+                  "ko": "앱에 하루 응답 시간 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Refund and plan change on one screen",
+                  "ko": "환불·플랜 변경 한 화면 처리"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "A shared inbox for weekends",
+                  "ko": "주말 공용 메일함"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of tickets answered by a person within one business day.",
+              "ko": "하루 안 사람이 답한 문의 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "9 in 10 tickets in a day",
+              "ko": "문의 10개 중 9개 하루 응답"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "One-day replies",
+              "ko": "하루 응답률"
+            },
+            "cardDesc": {
+              "en": "One number, one rule",
+              "ko": "지표 하나, 규칙 하나"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "9 of 10 tickets answered in one day",
+                  "ko": "문의 10개 중 9개 하루 내 답변"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Count only replies from a named person",
+                  "ko": "사람이 이름을 걸고 답한 것만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Read it weekly and after any outage",
+                  "ko": "주간과 장애 때마다 확인합니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Run two weeks of tickets with and without the promise line.",
+              "ko": "약속 문구를 넣은 문의와 뺀 문의를 2주간 운영합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2-week reply pilot",
+              "ko": "2주 응답 파일럿"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Promise-line test",
+              "ko": "약속 문구 실험"
+            },
+            "cardDesc": {
+              "en": "Two weeks, two inbox rules",
+              "ko": "2주, 두 가지 분류"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Half the tickets show the reply promise",
+                  "ko": "절반 문의에 응답 약속 표시"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Compare reply time and reopened tickets",
+                  "ko": "응답 시간과 재문의 수를 비교합니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Keep it if reopened tickets stay lower",
+                  "ko": "재문의가 더 적으면 약속을 유지합니다"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "One owner cannot take all tickets",
+              "ko": "한 사람이 모든 문의를 감당 못 함"
+            },
+            "fix": {
+              "en": "Cap daily intake and show the wait time",
+              "ko": "일일 문의 한도를 정하고 대기 시간을 표시합니다"
+            }
+          },
+          {
+            "risk": {
+              "en": "Refunds used without a check",
+              "ko": "환불이 확인 없이 처리됨"
+            },
+            "fix": {
+              "en": "Require a reason before a refund",
+              "ko": "환불 전에 사유 입력을 받도록 합니다"
+            }
+          },
+          {
+            "risk": {
+              "en": "Promise slips during an outage",
+              "ko": "장애 때 응답 약속을 못 지킴"
+            },
+            "fix": {
+              "en": "Post one note on the status page instead",
+              "ko": "상태 페이지에 공지 한 건으로 대신합니다"
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "A user who writes to support hears back from a named person within one business day.",
+          "ko": "고객 지원에 글을 남긴 사용자가 하루 안에 담당자에게 답을 받습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Ticket opened",
+              "ko": "문의 접수"
+            },
+            "description": {
+              "en": "A user writes from the app or the support page and sees the name of the person who owns the ticket with the reply deadline.",
+              "ko": "사용자가 앱이나 지원 페이지에서 문의를 남기고, 담당자 이름과 답변 마감 시각을 봅니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Owner takes it",
+              "ko": "담당자 처리"
+            },
+            "description": {
+              "en": "The named owner opens the refund and plan screen, applies the fix and answers from their own name, not from a bot.",
+              "ko": "담당자가 환불·플랜 화면을 열어 고침을 적용하고 봇이 아닌 본인 이름으로 답합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Reply sent or escalated",
+              "ko": "답변 완료 또는 상위 전달"
+            },
+            "description": {
+              "en": "The reply closes the ticket within one business day; if the owner cannot fix it, the ticket moves to a person who can and restarts the clock.",
+              "ko": "답변이 하루 안에 문의를 닫고, 담당자가 못 고치면 처리할 수 있는 사람에게 넘겨 시계를 다시 시작합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Ticket opened",
+              "ko": "문의 접수"
+            },
+            "note": {
+              "en": "From app or support page",
+              "ko": "앱·지원 페이지"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q1",
+            "type": "logic",
+            "label": {
+              "en": "Owner assigned?",
+              "ko": "담당자 배정?"
+            },
+            "note": {
+              "en": "Name shown to user",
+              "ko": "이름 표시됨"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Replied in a day",
+              "ko": "하루 내 응답"
+            },
+            "note": {
+              "en": "Ticket closed by owner",
+              "ko": "담당자가 닫음"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Reply clock",
+              "ko": "응답 시계"
+            },
+            "note": {
+              "en": "Reminds the owner",
+              "ko": "담당자에게 알림"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side1",
+            "type": "page",
+            "label": {
+              "en": "Owner desk",
+              "ko": "담당자 화면"
+            },
+            "note": {
+              "en": "Refund and plan tool",
+              "ko": "환불·플랜 도구"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "side2",
+            "type": "action",
+            "label": {
+              "en": "Apply the fix",
+              "ko": "고침 적용"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "side3",
+            "type": "logic",
+            "label": {
+              "en": "Fixed?",
+              "ko": "해결됨?"
+            },
+            "note": {
+              "en": "Question answered",
+              "ko": "질문에 답함"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "fallback",
+            "type": "page",
+            "label": {
+              "en": "Escalate",
+              "ko": "상위 전달"
+            },
+            "note": {
+              "en": "New owner, new clock",
+              "ko": "새 담당자·새 시계"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "q1"
+          },
+          {
+            "from": "q1",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "q1",
+            "to": "side1",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side1",
+            "to": "side2"
+          },
+          {
+            "from": "side2",
+            "to": "side3"
+          },
+          {
+            "from": "side2",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          },
+          {
+            "from": "side3",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "side3",
+            "to": "fallback",
+            "tone": "fail",
+            "mark": "no"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-named-human-reply",
+          "name": {
+            "en": "Replies in one day",
+            "ko": "하루 내 응답률"
+          },
+          "activity": {
+            "en": "Share of tickets that get a human reply in one day.",
+            "ko": "문의 중 하루 안 사람 답변을 받은 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-first-reply",
+            "name": {
+              "en": "First reply time",
+              "ko": "첫 응답 시간"
+            },
+            "activity": {
+              "en": "Record the time from ticket open to the first human reply.",
+              "ko": "문의 접수부터 첫 사람 답변까지의 시간을 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-reopened",
+            "name": {
+              "en": "Reopened tickets",
+              "ko": "재문의"
+            },
+            "activity": {
+              "en": "Count tickets that come back after a reply.",
+              "ko": "답변 뒤 다시 열린 문의를 셉니다."
+            },
+            "icon": "retry"
+          },
+          {
+            "id": "tr-refunds",
+            "name": {
+              "en": "Refunds settled",
+              "ko": "환불 처리"
+            },
+            "activity": {
+              "en": "Track refunds finished by the owner without escalation.",
+              "ko": "담당자가 상위 보고 없이 끝낸 환불을 셉니다."
+            },
+            "icon": "wallet"
+          },
+          {
+            "id": "tr-ab-promise",
+            "name": {
+              "en": "Promise wording A/B",
+              "ko": "약속 문구 A/B"
+            },
+            "activity": {
+              "en": "Test the reply promise line with and without a time for two weeks.",
+              "ko": "응답 약속 문구를 시간 포함·미포함으로 2주간 비교합니다."
+            },
+            "icon": "flask"
+          },
+          {
+            "id": "tr-weekly-support",
+            "name": {
+              "en": "Weekly support note",
+              "ko": "주간 지원 노트"
+            },
+            "activity": {
+              "en": "Post reply times and reopened tickets to the team channel every Friday.",
+              "ko": "매주 금요일 응답 시간과 재문의 수를 팀 채널에 올립니다."
+            },
+            "integration": "slack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pin-answer-queue",
+      "topic": {
+        "en": "Live answer reading",
+        "ko": "실시간 답변 읽기"
+      },
+      "title": {
+        "en": "Pin the answer you are reading",
+        "ko": "읽던 답변을 고정합니다"
+      },
+      "problem": {
+        "en": "In a live call the copilot replaces the answer on screen with a newer one, so users lose their line.",
+        "ko": "실전 통화 중 코파일럿이 화면 답변을 새것으로 바꿔, 읽던 문장을 놓칩니다."
+      },
+      "feature": {
+        "en": "A Pin button locks the current answer on screen and lines new answers up underneath it.",
+        "ko": "고정 버튼이 지금 답변을 화면에 붙잡고, 새 답변은 아래에 차례로 쌓습니다."
+      },
+      "how": [
+        {
+          "en": "Add a Pin button on every answer; a pinned answer stays on top until unpinned.",
+          "ko": "모든 답변에 고정 버튼을 달아, 해제할 때까지 맨 위에 남깁니다."
+        },
+        {
+          "en": "Queue new answers below the pinned one with a count, so nothing is lost.",
+          "ko": "새 답변은 고정된 답변 아래에 개수와 함께 쌓아 아무것도 잃지 않게 합니다."
+        }
+      ],
+      "flow": {
+        "en": "New answer arrives → Pin current → New ones queue below",
+        "ko": "새 답변 도착 → 읽던 답변 고정 → 새 답변은 아래 대기"
+      },
+      "success": {
+        "en": "Pinned answers kept",
+        "ko": "고정 답변 유지율"
+      },
+      "validation": {
+        "en": "Pin pilot, 10 users, 2 weeks",
+        "ko": "사용자 10명 고정 파일럿 2주"
+      },
+      "planTask": {
+        "id": "pm-pin-answer-queue",
+        "en": "Let users pin an answer while new ones queue below",
+        "ko": "읽던 답변 고정, 새 답변은 아래 대기",
+        "kind": "building",
+        "phase": 0,
+        "start": 18,
+        "end": 32,
+        "stepsEn": [
+          "Add a Pin button to the answer box.",
+          "Hold the pinned answer on top and stack new answers below it.",
+          "Show a count of queued answers so nothing is missed."
+        ],
+        "stepsKo": [
+          "답변 상자에 고정 버튼을 답니다.",
+          "고정 답변은 위에 두고 새 답변은 아래에 쌓습니다.",
+          "대기 중인 답변 수를 보여 아무것도 놓치지 않게 합니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Pin the answer you read",
+          "ko": "읽던 답변 고정"
+        },
+        "problem": {
+          "en": "New answers replace the one on screen before it is read.",
+          "ko": "다 읽기 전에 새 답변이 화면의 답변을 덮어씁니다."
+        },
+        "opportunity": {
+          "en": "Pin the answer in use and queue new ones below it.",
+          "ko": "쓰던 답변을 고정하고 새 답변은 아래에 쌓습니다."
+        },
+        "detail": {
+          "en": "Reviewers say the live view jumps to a new answer before they finish reading. With a Pin button that holds the answer, they can finish their sentence.",
+          "ko": "유저들은 읽던 답변이 끝나기 전에 화면이 새 답변으로 넘어간다고 게시했습니다. 이에 따라, 답변을 화면에 붙잡고 새 답변을 아래에 쌓는 해결책을 통해 하던 말을 끝까지 이어갈 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-checklist.svg",
+      "competitors": [
+        {
+          "name": "Final Round AI",
+          "domain": "finalroundai.com",
+          "logo": ""
+        },
+        {
+          "name": "LockedIn AI",
+          "domain": "lockedinai.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Pinned answers",
+            "ko": "답변 고정"
+          },
+          "sub": {
+            "en": "the answer being read now",
+            "ko": "지금 읽는 답변"
+          },
+          "activity": {
+            "en": "Locks the current answer on screen when the user pins it and lines new answers up underneath with a count.",
+            "ko": "사용자가 고정하면 현재 답변을 화면에 붙잡고, 새 답변은 개수와 함께 아래에 쌓습니다."
+          }
+        },
+        "children": [
+          {
+            "id": "pin-button",
+            "name": {
+              "en": "Pin button",
+              "ko": "고정 버튼"
+            },
+            "activity": {
+              "en": "Adds one Pin control to every answer card that holds it until unpinned.",
+              "ko": "모든 답변 카드에 해제할 때까지 붙잡는 고정 버튼을 답니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "answer-queue",
+            "name": {
+              "en": "Answer queue",
+              "ko": "답변 대기열"
+            },
+            "activity": {
+              "en": "Stacks new answers under the pinned one and shows how many are waiting.",
+              "ko": "새 답변을 고정 답변 아래에 쌓고 대기 개수를 보여 줍니다."
+            },
+            "icon": "file"
+          },
+          {
+            "id": "jump-warning",
+            "name": {
+              "en": "Jump warning",
+              "ko": "넘김 알림"
+            },
+            "activity": {
+              "en": "When nothing is pinned, marks a new answer as new instead of replacing silently.",
+              "ko": "고정이 없으면 조용히 바꾸지 않고 새 답변이라고 표시합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "pin-times",
+            "name": {
+              "en": "Pinned seconds",
+              "ko": "고정 시간"
+            },
+            "activity": {
+              "en": "Records how long each answer stayed pinned during a session.",
+              "ko": "세션 중 답변이 고정된 시간을 기록합니다."
+            },
+            "icon": "chart"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A Pin button, a queue under it and a new-answer mark.",
+              "ko": "고정 버튼, 아래 대기열, 고정이 없을 때 새 답변 표시입니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Week 2–4",
+              "ko": "2–4주차"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Hold what you read",
+              "ko": "읽던 답변 붙잡기"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Pin button on every answer card",
+                  "ko": "모든 답변 카드에 고정 버튼"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "New answers queue below the pinned one",
+                  "ko": "새 답변은 고정 답변 아래 대기"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Queued answers show a count",
+                  "ko": "대기 답변 개수 표시"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Pin up to three answers at once",
+                  "ko": "답변 세 개까지 동시 고정"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of pinned answers that stay until the user moves on.",
+              "ko": "고정한 답변이 사용자가 넘길 때까지 남아 있는 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "9 in 10 pins kept",
+              "ko": "고정 10개 중 9개 유지"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Pins kept",
+              "ko": "고정 유지율"
+            },
+            "cardDesc": {
+              "en": "One number, one rule",
+              "ko": "지표 하나, 규칙 하나"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "9 of 10 pins stay until the user unpins",
+                  "ko": "고정 10개 중 9개가 유지됨"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Count a pin kept after 30 seconds",
+                  "ko": "30초 뒤에도 남은 고정만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Read it weekly with session length",
+                  "ko": "주간 세션 길이와 함께 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Compare read rate with the Pin button shown and hidden.",
+              "ko": "고정 버튼을 보여 준 경우와 숨긴 경우의 읽기 비율을 비교합니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2-week pin pilot",
+              "ko": "2주 고정 파일럿"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Pin on or off",
+              "ko": "고정 켜기·끄기"
+            },
+            "cardDesc": {
+              "en": "10 users, two builds",
+              "ko": "사용자 10명, 빌드 두 가지"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Ten users practise with Pin on",
+                  "ko": "사용자 10명이 고정 켜고 연습"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "The same users practise with it off",
+                  "ko": "같은 사용자가 끄고 연습합니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship when first-sentence read rises a third",
+                  "ko": "첫 문장 읽기가 3분의 1 늘면 배포"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Pinned answer hides a newer one",
+              "ko": "고정 답변이 더 나은 새 답변을 가림"
+            },
+            "fix": {
+              "en": "Show the newest queued answer as a preview",
+              "ko": "대기 중 최신 답변을 미리보기로 표시"
+            }
+          },
+          {
+            "risk": {
+              "en": "Several pins clutter the screen",
+              "ko": "고정이 쌓여 화면이 복잡해짐"
+            },
+            "fix": {
+              "en": "Allow one pinned answer at a time in v1",
+              "ko": "v1에서는 한 번에 하나만 고정하게 합니다"
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "The answer a user is reading stays on screen, and newer answers wait in order below it.",
+          "ko": "읽고 있는 답변이 화면에 그대로 있고, 새 답변은 아래에 순서대로 기다립니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "A new answer arrives",
+              "ko": "새 답변 도착"
+            },
+            "description": {
+              "en": "The copilot produces a new answer while the user is still reading the current one.",
+              "ko": "사용자가 현재 답변을 읽는 동안 코파일럿이 새 답변을 만듭니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Pinned or replaced",
+              "ko": "고정 여부"
+            },
+            "description": {
+              "en": "If the user pressed Pin, the new answer waits in a queue below and the pinned text stays put. If not, the new answer is marked new instead of replacing it.",
+              "ko": "고정을 눌렀으면 새 답변은 아래 대기열로 가고 고정한 글은 움직이지 않습니다. 누르지 않았으면 조용히 바꾸지 않고 새 답변이라고 표시합니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Read it through",
+              "ko": "끝까지 읽기"
+            },
+            "description": {
+              "en": "The user finishes the sentence, then moves to the next queued answer when ready, and every pin time is logged for the team.",
+              "ko": "사용자가 문장을 마치고 준비되면 다음 대기 답변으로 넘어가며, 고정 시간이 기록됩니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "New answer lands",
+              "ko": "새 답변 도착"
+            },
+            "note": {
+              "en": "While user reads",
+              "ko": "읽는 중 도착"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q1",
+            "type": "logic",
+            "label": {
+              "en": "Answer pinned?",
+              "ko": "답변 고정됨?"
+            },
+            "note": {
+              "en": "Pin button pressed",
+              "ko": "고정 버튼 눌림"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Read to the end",
+              "ko": "답변 다 읽음"
+            },
+            "note": {
+              "en": "Next answer opened",
+              "ko": "다음 답변 열림"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Pin timer",
+              "ko": "고정 타이머"
+            },
+            "note": {
+              "en": "Logs pinned seconds",
+              "ko": "고정 시간 기록"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side1",
+            "type": "page",
+            "label": {
+              "en": "New answer mark",
+              "ko": "새 답변 표시"
+            },
+            "note": {
+              "en": "No silent replace",
+              "ko": "조용한 교체 없음"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "side2",
+            "type": "action",
+            "label": {
+              "en": "Press Pin",
+              "ko": "고정 누르기"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "side3",
+            "type": "logic",
+            "label": {
+              "en": "Pinned?",
+              "ko": "고정됨?"
+            },
+            "note": {
+              "en": "Stays on top",
+              "ko": "맨 위 유지"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "fallback",
+            "type": "page",
+            "label": {
+              "en": "Answer queue",
+              "ko": "답변 대기열"
+            },
+            "note": {
+              "en": "Next answer waits",
+              "ko": "다음 답변 대기"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "q1"
+          },
+          {
+            "from": "q1",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "q1",
+            "to": "side1",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side1",
+            "to": "side2"
+          },
+          {
+            "from": "side2",
+            "to": "side3"
+          },
+          {
+            "from": "side2",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          },
+          {
+            "from": "side3",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "side3",
+            "to": "fallback",
+            "tone": "fail",
+            "mark": "no"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-pin-answer-queue",
+          "name": {
+            "en": "Pinned answers kept",
+            "ko": "고정 답변 유지율"
+          },
+          "activity": {
+            "en": "Share of pins the user keeps until they move on.",
+            "ko": "고정한 답변을 사용자가 스스로 넘길 때까지 유지한 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-pin-clicks",
+            "name": {
+              "en": "Pin clicks",
+              "ko": "고정 클릭"
+            },
+            "activity": {
+              "en": "Count pin clicks per session and per answer.",
+              "ko": "세션별·답변별 고정 클릭을 셉니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-queue-depth",
+            "name": {
+              "en": "Queue depth",
+              "ko": "대기 깊이"
+            },
+            "activity": {
+              "en": "Track how many answers wait behind a pinned one.",
+              "ko": "고정 답변 뒤에 몇 개가 대기하는지 봅니다."
+            },
+            "icon": "funnel"
+          },
+          {
+            "id": "tr-first-sentence",
+            "name": {
+              "en": "First sentence read",
+              "ko": "첫 문장 도달"
+            },
+            "activity": {
+              "en": "Measure how often users reach the end of the first sentence.",
+              "ko": "첫 문장 끝까지 읽은 비율을 측정합니다."
+            },
+            "icon": "chart"
+          },
+          {
+            "id": "tr-ab-pin",
+            "name": {
+              "en": "Pin button A/B",
+              "ko": "고정 버튼 A/B"
+            },
+            "activity": {
+              "en": "Test the Pin button against auto-replace on read rate for two weeks.",
+              "ko": "고정 버튼과 자동 교체를 2주간 읽기 비율로 비교합니다."
+            },
+            "icon": "flask"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wait-for-question-end",
+      "topic": {
+        "en": "When to answer",
+        "ko": "답변 시점"
+      },
+      "title": {
+        "en": "Answer after the question ends",
+        "ko": "질문이 끝난 뒤에만 답합니다"
+      },
+      "problem": {
+        "en": "Copilots answer too early, talk over the interviewer and treat small talk as a question.",
+        "ko": "코파일럿이 너무 빨리 답하고, 면접관 말이 끝나기 전에 끼어들며 잡담도 질문으로 받아들입니다."
+      },
+      "feature": {
+        "en": "The app waits for a finished question, shows it is listening and answers at a tap.",
+        "ko": "질문이 끝날 때까지 기다리고, 듣는 중임을 표시하며, 짧게 누르면 언제든 답합니다."
+      },
+      "how": [
+        {
+          "en": "Detect the end of a question from pauses and question words before calling AI.",
+          "ko": "질문 끝을 쉼의 길이와 의문사로 판단한 뒤에만 AI를 부릅니다."
+        },
+        {
+          "en": "Show a Listening state and a tap-anytime button for when the detection is wrong.",
+          "ko": "듣는 중 상태와, 판단이 틀렸을 때 누르는 버튼을 보여 줍니다."
+        }
+      ],
+      "flow": {
+        "en": "Speech heard → Question finished → Answer shown",
+        "ko": "음성 인식 → 질문 끝 판정 → 답변 표시"
+      },
+      "success": {
+        "en": "Answers to real questions",
+        "ko": "실제 질문 응답률"
+      },
+      "validation": {
+        "en": "Turn-taking test, 2 weeks",
+        "ko": "발화 차례 실험 2주"
+      },
+      "planTask": {
+        "id": "pm-wait-for-question-end",
+        "en": "Answer only after the interviewer finishes the question",
+        "ko": "면접관 질문이 끝난 뒤에 답하기",
+        "kind": "building",
+        "phase": 0,
+        "start": 20,
+        "end": 36,
+        "stepsEn": [
+          "Measure how long interviewers pause at the end of a question.",
+          "Hold the answer until a question ending is detected.",
+          "Add a tap-anytime button when detection is wrong."
+        ],
+        "stepsKo": [
+          "면접관이 질문 끝에서 쉬는 길이를 측정합니다.",
+          "질문 끝이 감지될 때까지 답변을 미룹니다.",
+          "감지가 틀리면 누를 수 있는 버튼을 답니다."
+        ]
+      },
+      "opportunity": {
+        "heading": {
+          "en": "Wait for the full question",
+          "ko": "질문이 끝날 때까지"
+        },
+        "problem": {
+          "en": "The copilot fires too early and answers small talk.",
+          "ko": "코파일럿이 너무 일찍 답하고 잡담도 질문처럼 받아들입니다."
+        },
+        "opportunity": {
+          "en": "Wait for the full question; a tap answers sooner.",
+          "ko": "질문이 끝날 때까지 기다리고, 누르면 바로 답합니다."
+        },
+        "detail": {
+          "en": "Reviewers posted the copilot answered too early and missed the question end. With a wait for the full question and a tap button, they can get one clear answer.",
+          "ko": "유저들은 코파일럿이 너무 빨리 답하고 질문이 끝난 때를 놓친다고 게시했습니다. 이에 따라, 질문이 끝날 때까지 기다리고 누르면 답하는 해결책을 통해 실제 질문에 한 번에 답할 수 있습니다."
+        }
+      },
+      "icon": "/brands/pm/icon-shield.svg",
+      "competitors": [
+        {
+          "name": "Final Round AI",
+          "domain": "finalroundai.com",
+          "logo": ""
+        },
+        {
+          "name": "LockedIn AI",
+          "domain": "lockedinai.com",
+          "logo": ""
+        }
+      ],
+      "crew": {
+        "root": {
+          "id": "lead",
+          "name": {
+            "en": "Answer on time",
+            "ko": "때에 맞는 답변"
+          },
+          "sub": {
+            "en": "one answer per real question",
+            "ko": "질문 하나에 답 하나"
+          },
+          "activity": {
+            "en": "Waits until a question ends before calling the AI and shows a Listening state the user can tap past.",
+            "ko": "질문이 끝날 때까지 기다렸다가 AI를 부르고, 눌러서 넘길 수 있는 듣는 중 상태를 보여 줍니다."
+          }
+        },
+        "children": [
+          {
+            "id": "pause-detect",
+            "name": {
+              "en": "Pause detect",
+              "ko": "쉼 감지"
+            },
+            "activity": {
+              "en": "Measures the pause and question words to decide when a question has ended.",
+              "ko": "쉼의 길이와 의문사를 재서 질문이 끝났는지 판단합니다."
+            },
+            "icon": "shield"
+          },
+          {
+            "id": "listen-state",
+            "name": {
+              "en": "Listening state",
+              "ko": "듣는 중 상태"
+            },
+            "activity": {
+              "en": "Shows a small Listening label so the user knows the app hears speech but is waiting.",
+              "ko": "듣는 중 표시를 띄워 앱이 듣고 있지만 기다리는 중임을 알립니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "tap-now",
+            "name": {
+              "en": "Tap to answer",
+              "ko": "눌러서 답하기"
+            },
+            "activity": {
+              "en": "Lets the user ask for an answer at once when the detection waits too long.",
+              "ko": "감지가 오래 걸리면 사용자가 바로 답을 요청하게 합니다."
+            },
+            "icon": "send"
+          },
+          {
+            "id": "smalltalk-skip",
+            "name": {
+              "en": "Skip small talk",
+              "ko": "잡담 건너뛰기"
+            },
+            "activity": {
+              "en": "Drops greetings and side remarks so they never trigger an answer.",
+              "ko": "인사와 곁말을 걸러 답변을 만들지 않습니다."
+            },
+            "icon": "agent"
+          }
+        ]
+      },
+      "brief": {
+        "cards": [
+          {
+            "id": "scope",
+            "title": {
+              "en": "Scope",
+              "ko": "범위"
+            },
+            "sub": {
+              "en": "What ships in v1",
+              "ko": "v1에 들어가는 것"
+            },
+            "desc": {
+              "en": "A question-end check, a Listening state and a tap button.",
+              "ko": "질문 끝 판정, 듣는 중 상태, 언제든 누르는 버튼입니다."
+            },
+            "pillLabel": {
+              "en": "Now",
+              "ko": "이번"
+            },
+            "pillValue": {
+              "en": "Week 3–5",
+              "ko": "3–5주차"
+            },
+            "listLabel": {
+              "en": "Ships in v1",
+              "ko": "v1 포함"
+            },
+            "cardTitle": {
+              "en": "Wait for the end",
+              "ko": "끝날 때까지 대기"
+            },
+            "cardDesc": {
+              "en": "3 must-haves · 1 later",
+              "ko": "필수 3개 · 나중 1개"
+            },
+            "items": [
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Hold the answer until a question ends",
+                  "ko": "질문이 끝날 때까지 답변 보류"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Listening label while it waits",
+                  "ko": "기다리는 동안 듣는 중 표시"
+                }
+              },
+              {
+                "kind": "must",
+                "label": {
+                  "en": "Tap-anytime button to answer now",
+                  "ko": "지금 답하는 누름 버튼"
+                }
+              },
+              {
+                "kind": "later",
+                "label": {
+                  "en": "Per-language pause settings",
+                  "ko": "언어별 쉼 설정"
+                }
+              }
+            ]
+          },
+          {
+            "id": "metric",
+            "title": {
+              "en": "Success metric",
+              "ko": "성공 지표"
+            },
+            "sub": {
+              "en": "How we know it worked",
+              "ko": "효과를 아는 방법"
+            },
+            "desc": {
+              "en": "Share of answers that came after a finished question.",
+              "ko": "끝난 질문 뒤에 나와 남은 답변의 비율입니다."
+            },
+            "pillLabel": {
+              "en": "Target",
+              "ko": "목표"
+            },
+            "pillValue": {
+              "en": "8 in 10 answers kept",
+              "ko": "답변 10개 중 8개 유지"
+            },
+            "listLabel": {
+              "en": "Measures",
+              "ko": "측정"
+            },
+            "cardTitle": {
+              "en": "Useful answers",
+              "ko": "유용 답변률"
+            },
+            "cardDesc": {
+              "en": "One number, one rule",
+              "ko": "지표 하나, 규칙 하나"
+            },
+            "items": [
+              {
+                "kind": "target",
+                "label": {
+                  "en": "8 of 10 answers follow a finished question",
+                  "ko": "답변 10개 중 8개가 끝난 질문 뒤"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Count an answer kept if it stays 10 seconds",
+                  "ko": "10초 이상 남은 답변만 셉니다"
+                }
+              },
+              {
+                "kind": "note",
+                "label": {
+                  "en": "Read it weekly with tap-to-answer use",
+                  "ko": "주간 누름 버튼 사용과 함께 봅니다"
+                }
+              }
+            ]
+          },
+          {
+            "id": "validation",
+            "title": {
+              "en": "Validation",
+              "ko": "검증"
+            },
+            "sub": {
+              "en": "How we test it",
+              "ko": "어떻게 확인할까"
+            },
+            "desc": {
+              "en": "Play the same recorded interview with two pause thresholds.",
+              "ko": "같은 녹음 면접을 쉼 기준 두 가지로 돌려 봅니다."
+            },
+            "pillLabel": {
+              "en": "Test",
+              "ko": "실험"
+            },
+            "pillValue": {
+              "en": "2-week turn test",
+              "ko": "2주 발화 차례 실험"
+            },
+            "listLabel": {
+              "en": "Test plan",
+              "ko": "실험 계획"
+            },
+            "cardTitle": {
+              "en": "Recorded interview",
+              "ko": "녹음 면접 시험"
+            },
+            "cardDesc": {
+              "en": "20 clips, two thresholds",
+              "ko": "클립 20개, 기준 두 가지"
+            },
+            "items": [
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Play 20 recorded interview clips to the app",
+                  "ko": "녹음 면접 클립 20개를 들려줍니다"
+                }
+              },
+              {
+                "kind": "step",
+                "label": {
+                  "en": "Log answers that cut in early",
+                  "ko": "질문이 끝나기 전 답변을 기록합니다"
+                }
+              },
+              {
+                "kind": "rule",
+                "label": {
+                  "en": "Ship when cut-ins fall under one in ten",
+                  "ko": "끼어든 답변 10% 미만이면 배포"
+                }
+              }
+            ]
+          }
+        ],
+        "risks": [
+          {
+            "risk": {
+              "en": "Pauses mid-question delay answers",
+              "ko": "질문 중 긴 쉼이 답을 늦춤"
+            },
+            "fix": {
+              "en": "Let the user tap to answer immediately",
+              "ko": "사용자가 눌러 바로 답하게 합니다"
+            }
+          },
+          {
+            "risk": {
+              "en": "Detection misses fast speakers",
+              "ko": "빠른 말투를 감지 못 함"
+            },
+            "fix": {
+              "en": "Wake on question words after a short pause",
+              "ko": "짧은 쉼 뒤에도 의문사가 들리면 깨웁니다"
+            }
+          }
+        ]
+      },
+      "userFlow": {
+        "width": 622,
+        "height": 532,
+        "outcome": {
+          "en": "The app answers once, after the interviewer has finished asking, and the user can ask for it sooner with a tap.",
+          "ko": "면접관이 질문을 마친 뒤 앱이 한 번 답하고, 사용자가 누르면 더 빨리 받을 수 있습니다."
+        },
+        "steps": [
+          {
+            "title": {
+              "en": "Speech is heard",
+              "ko": "음성 인식"
+            },
+            "description": {
+              "en": "The app transcribes the interviewer's voice and shows a Listening label while it waits.",
+              "ko": "앱이 면접관 음성을 받아 적고, 기다리는 동안 듣는 중 표시를 보여 줍니다."
+            }
+          },
+          {
+            "title": {
+              "en": "Question finished or not",
+              "ko": "질문 끝 판정"
+            },
+            "description": {
+              "en": "Pause length and question words decide whether the question has ended. Greetings and side remarks are skipped, and a tap overrides the wait at any time.",
+              "ko": "쉼의 길이와 의문사로 질문이 끝났는지 정합니다. 인사와 곁말은 걸러지고, 누르면 언제든 대기를 넘길 수 있습니다."
+            }
+          },
+          {
+            "title": {
+              "en": "One answer shown",
+              "ko": "답변 한 번 표시"
+            },
+            "description": {
+              "en": "When the question is complete the answer appears once, and the team logs how often answers follow a finished question.",
+              "ko": "질문이 완성되면 답변이 한 번 나타나고, 팀은 끝난 질문 뒤에 답한 비율을 기록합니다."
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "id": "start",
+            "type": "page",
+            "label": {
+              "en": "Speech heard",
+              "ko": "음성 인식"
+            },
+            "note": {
+              "en": "Mic or system audio",
+              "ko": "마이크·시스템 소리"
+            },
+            "x": 26,
+            "y": 0,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "q1",
+            "type": "logic",
+            "label": {
+              "en": "Question ended?",
+              "ko": "질문 끝?"
+            },
+            "note": {
+              "en": "Pause plus question word",
+              "ko": "쉼·의문사 확인"
+            },
+            "x": 55,
+            "y": 108,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "done",
+            "type": "page",
+            "label": {
+              "en": "Answer shown",
+              "ko": "답변 한 번"
+            },
+            "note": {
+              "en": "User keeps or edits",
+              "ko": "유지 또는 수정"
+            },
+            "x": 26,
+            "y": 322,
+            "w": 270,
+            "h": 68
+          },
+          {
+            "id": "auto",
+            "type": "automation",
+            "label": {
+              "en": "Question check",
+              "ko": "질문 판정"
+            },
+            "note": {
+              "en": "Scores pause length",
+              "ko": "쉼 길이 계산"
+            },
+            "x": 352,
+            "y": 1,
+            "w": 244,
+            "h": 66
+          },
+          {
+            "id": "side1",
+            "type": "page",
+            "label": {
+              "en": "Listening label",
+              "ko": "듣는 중 표시"
+            },
+            "note": {
+              "en": "Still hearing speech",
+              "ko": "아직 말하는 중"
+            },
+            "x": 352,
+            "y": 116,
+            "w": 244,
+            "h": 68
+          },
+          {
+            "id": "side2",
+            "type": "action",
+            "label": {
+              "en": "Tap to answer",
+              "ko": "눌러서 답하기"
+            },
+            "x": 376,
+            "y": 232,
+            "w": 196,
+            "h": 42
+          },
+          {
+            "id": "side3",
+            "type": "logic",
+            "label": {
+              "en": "Answer ready?",
+              "ko": "답변 준비?"
+            },
+            "note": {
+              "en": "Question complete",
+              "ko": "질문 완성됨"
+            },
+            "x": 368,
+            "y": 314,
+            "w": 212,
+            "h": 84
+          },
+          {
+            "id": "fallback",
+            "type": "page",
+            "label": {
+              "en": "Skip remark",
+              "ko": "말 건너뛰기"
+            },
+            "note": {
+              "en": "Small talk ignored",
+              "ko": "잡담 무시"
+            },
+            "x": 352,
+            "y": 438,
+            "w": 244,
+            "h": 68
+          }
+        ],
+        "edges": [
+          {
+            "from": "start",
+            "to": "q1"
+          },
+          {
+            "from": "q1",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "q1",
+            "to": "side1",
+            "tone": "fail",
+            "mark": "no"
+          },
+          {
+            "from": "side1",
+            "to": "side2"
+          },
+          {
+            "from": "side2",
+            "to": "side3"
+          },
+          {
+            "from": "side2",
+            "to": "auto",
+            "fs": "r",
+            "ts": "r",
+            "via": [
+              [
+                622,
+                253
+              ],
+              [
+                622,
+                34
+              ]
+            ],
+            "tone": "sync"
+          },
+          {
+            "from": "side3",
+            "to": "done",
+            "mark": "yes"
+          },
+          {
+            "from": "side3",
+            "to": "fallback",
+            "tone": "fail",
+            "mark": "no"
+          }
+        ]
+      },
+      "tracking": {
+        "root": {
+          "id": "track-wait-for-question-end",
+          "name": {
+            "en": "Answers to real questions",
+            "ko": "실제 질문 응답률"
+          },
+          "activity": {
+            "en": "Share of answers that followed a finished question.",
+            "ko": "끝난 질문 뒤에 나와 실제로 쓰인 답변 비율입니다."
+          },
+          "icon": "chart"
+        },
+        "children": [
+          {
+            "id": "tr-question-end",
+            "name": {
+              "en": "Question-end detected",
+              "ko": "질문 끝 감지"
+            },
+            "activity": {
+              "en": "Log each detected question ending and the pause length used.",
+              "ko": "감지된 질문 끝과 사용한 쉼 길이를 기록합니다."
+            },
+            "integration": "posthog"
+          },
+          {
+            "id": "tr-tap-now",
+            "name": {
+              "en": "Tap-to-answer use",
+              "ko": "눌러서 답하기 사용"
+            },
+            "activity": {
+              "en": "Count how often users override the wait with a tap.",
+              "ko": "대기를 건너뛰려고 누른 횟수를 셉니다."
+            },
+            "icon": "play"
+          },
+          {
+            "id": "tr-skipped-talk",
+            "name": {
+              "en": "Small talk skipped",
+              "ko": "걸러진 잡담"
+            },
+            "activity": {
+              "en": "Count remarks that were heard but not answered.",
+              "ko": "들렸지만 답하지 않은 말을 셉니다."
+            },
+            "icon": "funnel"
+          },
+          {
+            "id": "tr-ab-pause",
+            "name": {
+              "en": "Pause length A/B",
+              "ko": "쉼 길이 A/B"
+            },
+            "activity": {
+              "en": "Compare two pause thresholds on useful-answer rate for two weeks.",
+              "ko": "쉼 기준 두 가지를 2주간 유용 답변 비율로 비교합니다."
+            },
+            "icon": "flask"
+          }
+        ]
+      }
+    }
+  ]
+}

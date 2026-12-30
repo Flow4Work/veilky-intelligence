@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-30",
+  "ratings": [
+    {
+      "companyId": "veilky",
+      "company": "Veilky",
+      "platform": "Trustpilot",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.trustpilot.com/review/veilky.com",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "companyId": "veilky",
+      "company": "Veilky",
+      "platform": "SourceForge",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://sourceforge.net/software/product/Veilky/#reviews",
+      "collectedAt": "2026-12-30"
+    },
+    {
+      "companyId": "veilky",
+      "company": "Veilky",
+      "platform": "Product Hunt",
+      "rating": 0,
+      "reviewCount": 0,
+      "url": "https://www.producthunt.com/products/veilky",
+      "collectedAt": "2026-12-30"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "sf-johnm-20261110",
+      "topic": "value",
+      "url": "https://sourceforge.net/software/product/Veilky/#reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Job Interview AI help",
+        "구직 면접에 AI 도움"
+      ],
+      "summary": [
+        "A software engineer says Veilky was very easy to use, super fast and accurate at answering from audio, and helped him pass his job interview, though he found the features limited and wished for a way to study with a partner.",
+        "한 소프트웨어 엔지니어는 Veilky가 쓰기 쉽고 오디오에서 빠르고 정확하게 답을 찾아 실제 면접 통과에 도움이 됐다고 하며, 다만 기능이 제한적이고 함께 공부할 파트너 기능이 있으면 좋겠다고 했다."
+      ]
+    }
+  ]
+}

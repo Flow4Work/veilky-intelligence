@@ -1,0 +1,230 @@
+{
+  "intro": {
+    "en": "Competitor reviews and bug reports show two problems our product opportunities do not cover yet.",
+    "ko": "경쟁 제품 리뷰와 버그 제보를 보면, 제품 기회가 아직 다루지 않은 문제가 두 가지 있습니다."
+  },
+  "question": {
+    "en": "What problems are users still hitting that our product opportunities miss?",
+    "ko": "제품 기회가 아직 다루지 못한 문제가 더 있을까요?"
+  },
+  "approachQuestion": {
+    "en": "How should we solve it? Pick a way below and I will draft the solution and blueprint.",
+    "ko": "이 문제, 어떤 방법으로 풀어볼까요? 아래에서 고르면 해결안과 설계안을 만듭니다."
+  },
+  "pickProblem": {
+    "en": "Pick the problem to solve first, and I will draft the solution and blueprint.",
+    "ko": "먼저 풀 문제를 고르면, 해결안과 실행 설계를 만들어 드립니다."
+  },
+  "otherApproach": {
+    "en": "Design with another approach",
+    "ko": "다른 해결 방법으로 설계해보기"
+  },
+  "sourceLabel": {
+    "en": "Original",
+    "ko": "원문"
+  },
+  "resultLead": {
+    "en": "Drafted the solution and the design in this direction. It is added to Product opportunities on the left and opened in the Execution blueprint.",
+    "ko": "이 방향으로 해결안과 설계안을 만들었습니다. 왼쪽 제품 기회에 추가했고, 가운데 실행 설계에 열어 두었습니다."
+  },
+  "another": {
+    "en": "Design for another problem",
+    "ko": "다른 문제점으로 설계해보기"
+  },
+  "findings": [
+    {
+      "id": "support-bot-loop",
+      "letter": "A",
+      "title": {
+        "en": "Support answers come from a bot that repeats itself",
+        "ko": "상담이 같은 말만 반복하는 봇에 갇힙니다"
+      },
+      "summary": {
+        "en": "Buyers with billing or access problems wait days and only get copied template replies.",
+        "ko": "결제·접속 문제를 겪는 구매자가 며칠을 기다려도 봇 문구만 받습니다."
+      },
+      "quote": {
+        "en": "No customer support person just an AI that keeps looping same instructions.",
+        "ko": "상담하는 사람은 없고 같은 안내만 반복하는 AI봇뿐입니다."
+      },
+      "source": {
+        "name": "Final Round AI",
+        "where": "Trustpilot",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        },
+        "date": "2026-12-01",
+        "url": "https://www.trustpilot.com/reviews/6b0e09fdde379046c7170a79",
+        "logo": "/brands/pm/logo-trustpilot-com.png"
+      },
+      "why": {
+        "en": "A yearly subscriber lost access after an update and wrote to support the same day; the reply came days later and blamed a bug. Others say the help channel is an AI that repeats the same steps and tickets get closed twice. Days of silence cost a user the offer.",
+        "ko": "연간 이용자가 업데이트 뒤 사용 권한을 잃고 당일 문의했지만 답은 며칠 뒤 버그 탓이라며 왔습니다. 다른 이용자들도 상담 창구가 같은 안내만 반복하는 AI이고 문의는 두 번 닫힌다고 말합니다. 면접을 앞둔 유료 도구의 며칠 침묵은 곧 탈락입니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "fix-it-before-ticket",
+          "title": {
+            "en": "Fix it in the app before opening a ticket",
+            "ko": "문의 전에 앱에서 먼저 고치기"
+          },
+          "rationale": {
+            "en": "Most of these tickets are simple known causes: a rejected key, an inactive plan, a blocked microphone. Naming the cause on an error card with one fix button solves them in a minute and is the cheapest build of the two.",
+            "ko": "이런 문의는 대부분 키 거부, 비활성 요금제, 막힌 마이크처럼 이미 아는 원인입니다. 오류 카드에 원인을 적고 고침 버튼 하나를 붙이면 답을 기다리지 않고 1분 만에 해결되며, 두 방법 중 가장 적은 개발이 듭니다."
+          },
+          "hint": {
+            "en": "Show the cause and a fix button where the error appears",
+            "ko": "오류가 난 자리에서 원인과 고침 버튼을 보여 줍니다"
+          },
+          "benchmark": [
+            {
+              "name": "LockedIn AI",
+              "text": {
+                "en": "A reviewer says a support agent sent clear step-by-step instructions to start the app from the invisible desktop icon and switch on stealth mode.",
+                "ko": "어떤 이용자는 상담원이 보이지 않는 바탕화면 아이콘으로 앱을 켜야 스텔스 모드가 켜진다고 단계별로 알려 줬다고 합니다."
+              }
+            },
+            {
+              "name": "OpenAI Help Center",
+              "text": {
+                "en": "OpenAI's help centre publishes self-serve steps to create, replace or delete an API key and warns that a deleted key stops the apps that rely on it.",
+                "ko": "OpenAI 도움말 센터는 API 키를 만들고 바꾸고 지우는 방법을 직접 안내하며, 지운 키를 쓰는 앱은 작동이 멈춘다고 경고합니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "named-human-reply",
+          "title": {
+            "en": "A named person answers within one business day",
+            "ko": "하루 안에 담당자가 직접 답합니다"
+          },
+          "rationale": {
+            "en": "Some failures cannot be fixed by the user, such as a wrong charge or a plan that was switched off. A named owner with the power to refund or unlock, a reply deadline and a one-screen tool turn days of bot loops into one day and one person.",
+            "ko": "잘못된 청구나 꺼진 요금제처럼 사용자가 스스로 고칠 수 없는 실패도 있습니다. 환불·잠금 해제 권한을 가진 담당자, 응답 마감, 한 화면 도구를 두면 며칠의 봇 반복이 하루·한 사람으로 줄어듭니다."
+          },
+          "hint": {
+            "en": "One named owner and a one-day reply promise per ticket",
+            "ko": "문의마다 담당자 한 명과 하루 응답 약속을 답니다"
+          },
+          "benchmark": [
+            {
+              "name": "LockedIn AI",
+              "text": {
+                "en": "Reviewers thank a named agent, Mikaela, for sorting out a billing issue and swapping their subscription type.",
+                "ko": "이용자들은 담당자 Mikaela가 결제 문제를 정리하고 구독 유형을 바꿔 줬다고 감사를 전합니다."
+              }
+            },
+            {
+              "name": "LockedIn AI",
+              "text": {
+                "en": "Another reviewer says support cancelled the wrong plan the same day and the refund arrived the next day.",
+                "ko": "또 다른 이용자는 상담이 같은 날 잘못 고른 플랜을 해지해 줬고 환불이 다음 날 들어왔다고 합니다."
+              }
+            },
+            {
+              "name": "Final Round AI",
+              "text": {
+                "en": "A reviewer says that after escalating there is no human support channel or supervisor and the ticket was closed twice.",
+                "ko": "어떤 이용자는 상위 보고를 요청해도 사람 상담 창구나 상사가 없었고 문의가 두 번 닫혔다고 합니다."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer-jumps-ahead",
+      "letter": "B",
+      "title": {
+        "en": "Live answers jump ahead before you finish reading",
+        "ko": "읽는 중에 답변이 넘어가 버립니다"
+      },
+      "summary": {
+        "en": "The copilot swaps in a newer answer mid-call, so users lose their place.",
+        "ko": "통화 중 코파일럿이 새 답변으로 바꿔 읽던 자리와 말하던 문장을 잃습니다."
+      },
+      "quote": {
+        "en": "The Go Live feature automatically jumps to newer responses before you're finished reading",
+        "ko": "읽기를 마치기 전에 새 답변으로 자동으로 넘어가 버립니다"
+      },
+      "source": {
+        "name": "Final Round AI",
+        "where": "Trustpilot",
+        "kind": {
+          "en": "Review",
+          "ko": "리뷰"
+        },
+        "date": "2026-10-08",
+        "url": "https://www.trustpilot.com/reviews/6ac7d4740b2d9bc308310374",
+        "logo": "/brands/pm/logo-trustpilot-com.png"
+      },
+      "why": {
+        "en": "A live copilot answers several times per call and each new answer lands on top of the last. With no way to pause or lock an answer, the text the user is reading disappears mid-sentence, and other reviewers report answers arriving before the question ends.",
+        "ko": "실전 코파일럿은 통화 중 여러 번 답하고 새 답변이 이전 답변 위에 덮입니다. 답변을 멈추거나 고정할 방법이 없어 말하던 도중 읽던 글자가 사라지고, 질문이 끝나기 전에 답한다는 제보도 있습니다. 가장 중요한 순간에 도우미가 방해물이 됩니다."
+      },
+      "approaches": [
+        {
+          "letter": "A",
+          "proposalId": "pin-answer-queue",
+          "title": {
+            "en": "Pin the answer being read, queue the new ones",
+            "ko": "읽던 답변은 고정, 새 답변은 대기"
+          },
+          "rationale": {
+            "en": "The user is mid-sentence and needs the words in front of them to stay put. A Pin button that holds the current answer and stacks later answers underneath keeps it usable and loses nothing, because every new answer waits one scroll below.",
+            "ko": "사용자는 말하던 중이고 눈앞의 문장이 그대로 있어야 합니다. 현재 답변을 붙잡고 뒤 답변을 아래에 쌓는 고정 버튼을 두면 그 순간에도 도움이 됩니다. 새 답변도 한 칸 아래에서 기다리므로 잃는 것이 없습니다."
+          },
+          "hint": {
+            "en": "A button holds the answer while new ones wait below",
+            "ko": "버튼을 누르면 답변이 화면에 남고 새 답변은 아래에서 기다립니다"
+          },
+          "benchmark": [
+            {
+              "name": "Final Round AI",
+              "text": {
+                "en": "A reviewer writes its Go Live view offers no way to pause or lock an answer in place and calls that a major flaw for live use.",
+                "ko": "어떤 이용자는 Go Live 화면에 답변을 멈추거나 고정하는 방법이 없고, 실전 사용에서는 큰 결함이라고 썼습니다."
+              }
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "proposalId": "wait-for-question-end",
+          "title": {
+            "en": "Answer only after the question is finished",
+            "ko": "질문이 끝난 뒤에만 답하기"
+          },
+          "rationale": {
+            "en": "Much of the jumping happens because the app answers too early, on a pause that was not the end of the question. Waiting for a finished question, with a Listening state and a tap-anytime button, stops interruptions before they reach the screen.",
+            "ko": "넘어가는 일의 절반은 앱이 질문 끝이 아닌 쉼에서 너무 일찍 답하기 때문에 생깁니다. 질문이 끝날 때까지 기다리고, 보이는 듣는 중 상태와 누르면 바로 답하는 버튼을 두면 화면에 닿기 전에 끼어들기를 막고, 녹음 클립으로 시험하기도 쉽습니다."
+          },
+          "hint": {
+            "en": "Wait for the full question, and let a tap answer sooner",
+            "ko": "질문 전체를 기다리고, 누르면 더 빨리 답합니다"
+          },
+          "benchmark": [
+            {
+              "name": "Final Round AI",
+              "text": {
+                "en": "A reviewer reports its copilot sometimes responded too quickly, had difficulty recognizing when the interviewer had finished speaking, and treated general conversation as a question.",
+                "ko": "어떤 이용자는 코파일럿이 너무 빨리 답하고 면접관이 말을 마쳤는지 알아채지 못했으며, 일반 대화도 질문으로 받아들였다고 합니다."
+              }
+            },
+            {
+              "name": "LockedIn AI",
+              "text": {
+                "en": "A reviewer notes that answers become tailored only once grounding information is added, so understanding the question first is what makes the reply useful.",
+                "ko": "어떤 이용자는 근거 정보를 넣어야 답변이 맞춰진다고 적었습니다. 질문을 먼저 제대로 이해하는 것이 쓸모 있는 답의 출발점입니다."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
