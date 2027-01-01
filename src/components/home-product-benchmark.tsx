@@ -8,8 +8,11 @@ type Benchmark = { columns: { id: string; name: string; own?: boolean; short?: b
 import styles from './home-product-benchmark.module.css';
 import shared from './home-profit-style.module.css';
 
-// Low-traffic Growth Overview (user, 2026-12-28): the 6127 top-right card, Product Benchmark slide only —
+// Overview top-right card (PM and Growth factories alike): the 6127 Product Benchmark slide only —
 // "what larger direct competitors offer on top of this company", one glance. No pager, no second slide.
+// User 2026-12-30 (6149 HUD): the 2 / 2 demand-bars slide repeated the top-middle Emerging Demand card
+// keyword for keyword ("지금 중앙 영역과 우측 상단의 2번째꺼가 동일합니다. 우측 상단은 1번만 하게 하고 없앱니다.").
+// The benchmark card is ONE slide everywhere; never re-add a demand slide here.
 // Same mapping as the 6127 lib: a cell is yes / partial when the evidence says so, anything else reads as "no".
 const benchmarkData: Benchmark = {
   columns: competition.benchmark.columns,

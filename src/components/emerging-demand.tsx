@@ -6,61 +6,18 @@ import overview from './home-profit-style.module.css';
 import styles from './emerging-demand.module.css';
 import trends from '../../public/data/developer-trends.json';
 
-type DemandField = { id: string; query: string; ko: string; prev: number; last: number; growth: number };
-type Localized = { en: string; ko: string };
-type Priority = {
- id: string;
- label: Localized;
- action: Localized;
- search?: { prior: number; recent: number; month: string; url: string };
-};
-type DemandPanel = {
- fields: DemandField[];
- source?: string;
- sourceUrl?: string;
- window?: { prev: string[]; last: string[] };
- title?: Localized;
- priorities?: Priority[];
-};
-
-const { fields, source, sourceUrl, window: period, title, priorities }: DemandPanel = trends;
+// Growth factory revision (2026-12-26): the Overview top-left tile is a Google Trends demand card.
+// All copy and numbers come from public/data/developer-trends.json (per clone); nothing is hard-coded here.
+const { fields, source, sourceUrl, window: period, title } = trends;
 const maxValue = Math.max(1, ...fields.flatMap(({ prev, last }) => [prev, last]));
 
 function formatGrowth(growth: number) {
- return `+${Math.round(growth)}%`;
+ return `${growth >= 0 ? '+' : ''}${growth.toFixed(Math.abs(growth) >= 10 ? 0 : 1)}%`;
 }
 
 export function EmergingDemand() {
  const { lang } = useApp();
  const ko = lang === 'ko';
- const chartReady = fields.length === 5 && source && sourceUrl && title && period?.last[1] &&
-  fields.every(({ prev, last, growth }) => [prev, last, growth].every(Number.isFinite) && prev > 0 && last > prev && growth >= 50);
- if (!chartReady) {
-  if (!title || priorities?.length !== 5) return null;
-  return (
-   <section className={`${overview.card} ${styles.card}`} data-emerging-demand data-market-priorities>
-    <header className={`${overview.head} ${styles.heading}`}>
-     <h2 id="emerging-demand-heading">{title[lang]}</h2>
-    </header>
-    <ul className={styles.priorityList} aria-labelledby="emerging-demand-heading">
-     {priorities.map(({ id, label, action, search }) => (
-      <li key={id}>
-       <div className={styles.priorityHeading}>
-        <strong>{label[lang]}</strong>
-        {search && search.prior > 0 && search.recent > search.prior && (
-         <a className={styles.change} href={search.url} target="_blank" rel="noreferrer"
-          aria-label={`${label[lang]} · ${search.month} · Google Trends ${formatGrowth((search.recent / search.prior - 1) * 100)}`}>
-          {formatGrowth((search.recent / search.prior - 1) * 100)}
-         </a>
-        )}
-       </div>
-       <span>{action[lang]}</span>
-      </li>
-     ))}
-    </ul>
-   </section>
-  );
- }
  const earlier = ko ? '직전 30일' : 'Previous 30 days';
  const recent = ko ? '최근 30일' : 'Last 30 days';
 
@@ -90,7 +47,7 @@ export function EmergingDemand() {
         <div
          key={label}
          className={`${styles.bar} ${color}`}
-         title={`${ko ? field.ko : field.query} · ${label}: ${value}`}
+         title={`${ko ? field.ko : field.en} · ${label}: ${value}`}
          style={{ height: `max(2px, ${value / maxValue * 100}%)` }}
         >
          <span>{value}</span>
@@ -101,12 +58,13 @@ export function EmergingDemand() {
     </div>
     <ul className={styles.labels} role="list">
      {fields.map(field => {
-      const growth = formatGrowth(field.growth);
-      const name = ko ? field.ko : field.query;
+      const growth = field.breakout || field.growth === null ? (ko ? '신규' : 'New') : formatGrowth(field.growth);
+      const name = ko ? field.ko : field.en;
+      const shortName = ko ? field.shortKo : field.shortEn;
 
       return (
        <li key={field.id} aria-label={`${name}, ${earlier}: ${field.prev}, ${recent}: ${field.last}, ${growth}`}>
-        <span className={styles.category}>{name}</span>
+        <span className={styles.category} title={name}>{shortName ?? name}</span>
         <span className={styles.change}>{growth}</span>
        </li>
       );
